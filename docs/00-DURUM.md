@@ -18,6 +18,7 @@ Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo k�
 | Satın alma imza doğrulaması | Kod hazır, lisans anahtarı boş olduğu için şu an atlanıyor (`billing_ayar.dart` > `playLisansAnahtari`) |
 | Sürüm etiketleri | Yok (yalnızca CI'ın "deneme-apk" etiketi var) |
 | Dal koruması (main) | Kapalı |
+| Depo görünürlüğü | Gizli (private), 28 Kasım 2026'da Tuncay değiştirdi (denetim bulgusu 1a) |
 
 ## Süren işler
 
@@ -53,6 +54,7 @@ Açık PR yok.
 
 | Tarih | Kim | Ne |
 |---|---|---|
+| 2026-11-28 | Tuncay | Depo gizli (private) yapıldı (denetim bulgusu 1a) |
 | 2026-11-28 | Code | Güvenlik denetimi Aşama 1: inceleme yapıldı, rapor Tuncay'a verildi (ayrıntılar depo herkese açık olduğu için buraya yazılmadı) |
 | 2026-11-28 | Sohbet | CLAUDE.md ve docs/00-DURUM.md oluşturuldu; Tuncay onayladı, main'e birleştirildi (PR #2) |
 | 2026-11-21 | Code | 1.1.4+7: dik ekran donanım özelliği zorunlu değil |
