@@ -1,6 +1,6 @@
 # LiD Koçu – Durum
 
-Son güncelleme: 28 Kasım 2026 (Code, ikinci güvenlik denetimi – PR bekliyor)
+Son güncelleme: 28 Kasım 2026 (Code, ikinci güvenlik denetimi main'e birleşti – PR #3)
 
 Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo kökündeki CLAUDE.md.
 
@@ -8,14 +8,14 @@ Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo k�
 
 | Konu | Durum |
 |---|---|
-| Depodaki son sürüm | main: 1.1.4+7 (versionCode 7). Güvenlik dalında 1.1.5+8 hazır, Tuncay onayı bekliyor |
+| Depodaki son sürüm | 1.1.5+8 (versionCode 8) – ikinci güvenlik denetimi. Play'e henüz yüklenmedi |
 | Play'deki durum | Kapalı test (12 Kasım 2026'dan beri, 13 Kasım'da 12 testçi). Üretim başvurusu yapıldı mı, onaylandı mı: [Tuncay'a sor] |
 | Play'e yüklenmiş son sürüm | [Tuncay'a sor] (1.1.4+7 yüklendi mi?) |
 | Diller | Türkçe, İngilizce, Almanca, Arapça |
 | Gelir modeli | Tek seferlik Premium (`premium`, reklamsız) + AdMob: isteğe bağlı ödüllü, sınav sonu geçiş, ana sayfa banner'ı (yalnız ücretsiz kullanıcı) |
 | AdMob | Gerçek kimlikler girildi (12 Kasım). Uygulamanın AdMob onayı ve mağazaya bağlanması: [Tuncay'a sor] |
 | Firebase | Analytics + Remote Config var (%50 reklamsız kontrol grubu). Crashlytics yok. |
-| Satın alma imza doğrulaması | Lisans anahtarı girildi (1.1.5+8, güvenlik dalı). main'de hâlâ boş; birleşince açılır. Dahili test kanalında satın alma denenmeli |
+| Satın alma imza doğrulaması | Açık (1.1.5+8, lisans anahtarı girildi). Dahili test kanalında satın alma denenmeli |
 | Sürüm etiketleri | Yok (yalnızca eski "deneme-apk" etiketi var; CI artık bu sürümü güncellemiyor, silinmedi) |
 | Dal koruması (main) | Kapalı (açılması önerildi, Tuncay yapar) |
 
@@ -23,13 +23,13 @@ Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo k�
 
 | İş | Kim | Dal | Durum |
 |---|---|---|---|
-| İkinci güvenlik denetimi + 1.1.5+8 | Code | claude/ecstatic-ride-gknn3s | Bitti, PR açık, Tuncay onayı bekliyor |
+| — | — | — | Şu an süren iş yok |
 
 ## Sıradaki işler
 
 | # | İş | Kim | Not |
 |---|---|---|---|
-| 1 | 1.1.5+8 PR'ını incele/birleştir, dahili test kanalında dene (satın alma + yedekten geri yükleme) | Tuncay | Test adımları PR açıklamasında |
+| 1 | 1.1.5+8 AAB'sini (Actions > Artifacts > lid-kocu-play-aab) dahili test kanalına yükle; satın alma ve yedekten geri yüklemeyi dene | Tuncay | Test adımları PR #3 açıklamasında; satın alma açılmazsa yayınlama |
 | 2 | Code: yayındaki sürüm için geriye dönük sürüm etiketi | Code | Play'deki sürüm netleşince (ör. v1.1.4); yalnızca etiket, kod değişikliği yok |
 | 3 | Üretim başvurusu / yayın takibi | Sohbet + Tuncay | Kapalı test 14 günü 27 Kasım civarı doldu |
 | 4 | AdMob'da rakip vatandaşlık testi ve dil kursu reklamlarını engelleme | Tuncay (sohbet yönlendirir) | Banner kararının ön şartı |
@@ -56,7 +56,7 @@ Açık PR yok.
 
 | Tarih | Kim | Ne |
 |---|---|---|
-| 2026-11-28 | Code | İkinci güvenlik denetimi, 1.1.5+8: pubspec.lock + CI kilidi, yedek kuralları daraltıldı, imza işinde temizlik, Dependabot, Deneme APK Releases'ten çıktı, lisans anahtarı girildi (dal: claude/ecstatic-ride-gknn3s, PR bekliyor) |
+| 2026-11-28 | Code | İkinci güvenlik denetimi, 1.1.5+8: pubspec.lock + CI kilidi, yedek kuralları daraltıldı, imza işinde temizlik, Dependabot, Deneme APK Releases'ten çıktı, lisans anahtarı girildi (PR #3, Tuncay onayıyla main'e birleşti) |
 | 2026-11-28 | Sohbet | CLAUDE.md ve docs/00-DURUM.md oluşturuldu; Tuncay onayladı, main'e birleştirildi (PR #2) |
 | 2026-11-21 | Code | 1.1.4+7: dik ekran donanım özelliği zorunlu değil |
 | 2026-11-21 | Code | 1.1.3+6: gizlilik bağlantısı, satın alma imza doğrulaması, CI sertleştirme |
