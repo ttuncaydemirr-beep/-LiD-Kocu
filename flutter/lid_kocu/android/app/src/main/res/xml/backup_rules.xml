@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Android 11 ve altı için otomatik yedekleme: çalışma ilerlemesi, ayarlar ve deneme geçmişi
-     shared_preferences (FlutterSharedPreferences.xml) içindedir. -->
+<!-- Android 11 ve altı için otomatik yedekleme: yalnızca uygulamanın kendi kaydı yedeklenir.
+     Çalışma ilerlemesi, ayarlar, deneme geçmişi ve Premium bilgisi shared_preferences'ın
+     FlutterSharedPreferences.xml dosyasındadır. Reklam/rıza (AdMob, UMP) ve Firebase'in kendi dosyaları
+     (cihaz ve reklam kimlikleri, rıza kaydı) yedeğe girmez; yeni telefonda yeniden oluşturulur. -->
 <full-backup-content>
-    <include domain="sharedpref" path="." />
+    <include domain="sharedpref" path="FlutterSharedPreferences.xml" />
 </full-backup-content>

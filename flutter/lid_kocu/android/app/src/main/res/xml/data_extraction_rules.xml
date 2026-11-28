@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Android 12+: çalışma ilerlemesi, ayarlar ve deneme geçmişi (shared_preferences) bulut yedeğine ve
-     cihaz aktarımına dahil. Böylece yeniden kurulumda/yeni telefonda ilerleme geri gelir. -->
+<!-- Android 12+: yalnızca uygulamanın kendi kaydı (FlutterSharedPreferences.xml: çalışma ilerlemesi, ayarlar,
+     deneme geçmişi, Premium bilgisi) bulut yedeğine ve cihaz aktarımına girer. Böylece yeniden kurulumda/yeni
+     telefonda ilerleme geri gelir. Reklam/rıza (AdMob, UMP) ve Firebase dosyaları (kimlikler, rıza kaydı) girmez. -->
 <data-extraction-rules>
     <cloud-backup>
-        <include domain="sharedpref" path="." />
+        <include domain="sharedpref" path="FlutterSharedPreferences.xml" />
     </cloud-backup>
     <device-transfer>
-        <include domain="sharedpref" path="." />
+        <include domain="sharedpref" path="FlutterSharedPreferences.xml" />
     </device-transfer>
 </data-extraction-rules>

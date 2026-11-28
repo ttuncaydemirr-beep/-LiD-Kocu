@@ -48,7 +48,8 @@ Mağaza metinleri (4 dil): `docs/magaza-kaydi.md`. Gizlilik: `docs/gizlilik.html
 ## Derleme (GitHub Actions)
 `main` dalına her gönderimde **Derle** iş akışı çalışır:
 1. Veri kontrolü, `flutter analyze`, `flutter test`
-2. **Deneme APK** → Releases > "Deneme APK". Telefona indirip kurulur (satın alma bu dosyada çalışmaz).
+2. **Deneme APK** → Actions > son çalışma > Artifacts > "lid-kocu-deneme-apk" (GitHub'a giriş gerekir; 14 gün saklanır).
+   İndirilen zip açılıp telefona kurulur (satın alma bu dosyada çalışmaz). Herkese açık Releases'e konmaz.
 3. İmza anahtarı ekliyse **Play AAB** → Actions > son çalışma > Artifacts > `lid-kocu-play-aab`
    (Play AAB yalnızca `main` dalına gönderimde üretilir; elle çalıştırma ve dallar AAB üretmez.)
 
@@ -72,6 +73,13 @@ saarland-4, brandenburg-1) resmî BAMF test merkezinde kontrol edildi, hepsi do�
 kapalı test sürümünde gerçek telefonda denendi, Premium açıldı. Mağaza kaydı 4 dilde hazır.
 
 ## Sürüm notları
+**1.1.5+8 (ikinci güvenlik denetimi, 28.11.2026)**
+- Satın alma imzası doğrulaması açık: Play lisans anahtarı `lib/services/billing_ayar.dart` içinde.
+- Telefon yedeğine ve cihaz aktarımına yalnızca uygulamanın kendi kaydı (`FlutterSharedPreferences.xml`) girer;
+  AdMob/UMP rıza kaydı ve Firebase kimlik dosyaları girmez.
+- CI: `pubspec.lock` güncel ve zorunlu (`--enforce-lockfile`); imza işinde anahtar dosyaları her durumda silinir;
+  Deneme APK herkese açık Releases'e konmaz (yalnız Artifacts); Dependabot haftalık öneri açar.
+
 **1.1.3+6 (güvenlik denetimi düzeltmeleri)**
 - Uygulama içi "Gizlilik politikası" bağlantısı (alt bilgi, 4 dil).
 - Satın alma imzası yerelde doğrulanır (`lib/services/imza_dogrula.dart`, saf Dart, `pointycastle`). Lisans anahtarı
