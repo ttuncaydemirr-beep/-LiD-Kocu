@@ -48,7 +48,8 @@ Mağaza metinleri (4 dil): `docs/magaza-kaydi.md`. Gizlilik: `docs/gizlilik.html
 ## Derleme (GitHub Actions)
 `main` dalına her gönderimde **Derle** iş akışı çalışır:
 1. Veri kontrolü, `flutter analyze`, `flutter test`
-2. **Deneme APK** → Releases > "Deneme APK". Telefona indirip kurulur (satın alma bu dosyada çalışmaz).
+2. **Deneme APK** → Actions > son çalışma > Artifacts > "lid-kocu-deneme-apk" (GitHub'a giriş gerekir; 14 gün saklanır).
+   İndirilen zip açılıp telefona kurulur (satın alma bu dosyada çalışmaz). Herkese açık Releases'e konmaz.
 3. İmza anahtarı ekliyse **Play AAB** → Actions > son çalışma > Artifacts > `lid-kocu-play-aab`
    (Play AAB yalnızca `main` dalına gönderimde üretilir; elle çalıştırma ve dallar AAB üretmez.)
 

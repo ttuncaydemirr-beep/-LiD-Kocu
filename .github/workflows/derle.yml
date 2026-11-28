@@ -1,5 +1,6 @@
 # LiD Koçu — her gönderimde: veri kontrolü, Flutter analiz + test, deneme APK ve (anahtar varsa) Play AAB.
-# Deneme APK: Releases > "Deneme APK" sayfasından telefona indirilir. Play Store'a yüklenmez.
+# Deneme APK: Actions > son çalışma > Artifacts > "lid-kocu-deneme-apk" (GitHub'a giriş gerekir). Play Store'a yüklenmez.
+# Herkese açık Releases'e konmaz: debug anahtarıyla imzalı ve paket adı Play sürümüyle aynı (kuran kişi Play güncellemesi alamaz).
 # Play AAB: Actions > son çalışma > Artifacts > "lid-kocu-play-aab" (GitHub'a giriş gerekir).
 # İmza için dört gizli değer (Settings > Secrets and variables > Actions):
 #   KEYSTORE_BASE64, KEYSTORE_PASSWORD, KEY_ALIAS, KEY_PASSWORD
@@ -7,7 +8,7 @@
 #   Yoksa uygulama Firebase'siz derlenir (Analytics/Remote Config sessizce kapalı).
 #
 # Güvenlik düzeni: iş akışı varsayılan olarak salt okunur. İmza anahtarı yalnızca "imza-aab" işinde (yalnızca main'e push) kullanılır;
-# test/emülatör işleri anahtara hiç erişmez. Deneme APK sürümünü yalnızca "deneme-apk-yayin" işi (contents: write) günceller.
+# test/emülatör işleri anahtara hiç erişmez. Hiçbir iş depoya yazma yetkisi almaz.
 # Üçüncü taraf action'lar tam commit SHA'sına bağlıdır; güncellerken etiketi ve SHA'yı birlikte değiştirin.
 name: Derle
 
@@ -139,32 +140,6 @@ jobs:
           emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -no-snapshot
           script: bash .github/scripts/acilis-testi.sh flutter/lid_kocu/build/app/outputs/flutter-apk/app-release.apk com.lidkocu.app
 
-
-  # Deneme APK sürümü: yalnızca main'den güncellenir (başka dallardaki denemeler Releases'teki APK'yı değiştirmez; APK yine Artifacts'ta).
-  # contents: write yalnızca bu işte. Depo kodu çalıştırılmaz, imza anahtarı yok.
-  deneme-apk-yayin:
-    name: Deneme APK sürümünü güncelle
-    needs: [veri, flutter]
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    env:
-      GH_TOKEN: ${{ github.token }}
-      GH_REPO: ${{ github.repository }}
-    steps:
-      - uses: actions/download-artifact@634f93cb2916e3fdff6788551b99b062d0335ce0 # v5.0.0
-        with:
-          name: lid-kocu-deneme-apk
-      - name: Releases > Deneme APK
-        run: |
-          NOTES="Telefonda denemek için otomatik derlenen APK (commit ${GITHUB_SHA::7}). Play Store'a yüklenmez; satın alma bu dosyada çalışmaz."
-          if gh release view deneme-apk >/dev/null 2>&1; then
-            gh release upload deneme-apk LiD-Kocu-deneme.apk --clobber
-            gh release edit deneme-apk --notes "$NOTES" --prerelease
-          else
-            gh release create deneme-apk LiD-Kocu-deneme.apk --title "Deneme APK" --notes "$NOTES" --prerelease --target "$GITHUB_SHA"
-          fi
 
   # Play AAB: imza anahtarını yalnızca bu iş çözer. Yalnızca main'e push'ta çalışır (PR, başka dal ve elle çalıştırma anahtara erişemez).
   # Anahtar sırları yoksa AAB üretilmez (uyarı). Varsa AAB imzalanır ve imzalayan keytool ile denetlenir: "Android Debug" çıkarsa iş kırmızı olur.
