@@ -1,6 +1,6 @@
 # LiD Koçu – Durum
 
-Son güncelleme: 28 Kasım 2026 (Code, ikinci güvenlik denetimi main'e birleşti – PR #3)
+Son güncelleme: 28 Kasım 2026 (Code, 1.1.5+8 kapalı test incelemesine gönderildi)
 
 Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo kökündeki CLAUDE.md.
 
@@ -8,9 +8,9 @@ Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo k�
 
 | Konu | Durum |
 |---|---|
-| Depodaki son sürüm | 1.1.5+8 (versionCode 8) – ikinci güvenlik denetimi. Play'e henüz yüklenmedi |
+| Depodaki son sürüm | 1.1.5+8 (versionCode 8) – ikinci güvenlik denetimi |
 | Play'deki durum | Kapalı test (12 Kasım 2026'dan beri, 13 Kasım'da 12 testçi). Üretim başvurusu yapıldı mı, onaylandı mı: [Tuncay'a sor] |
-| Play'e yüklenmiş son sürüm | [Tuncay'a sor] (1.1.4+7 yüklendi mi?) |
+| Play'e yüklenmiş son sürüm | 1.1.5+8: kapalı test kanalı, 28 Kasım'da Google incelemesine gönderildi. Önceki yüklenen sürüm: [Tuncay'a sor] |
 | Diller | Türkçe, İngilizce, Almanca, Arapça |
 | Gelir modeli | Tek seferlik Premium (`premium`, reklamsız) + AdMob: isteğe bağlı ödüllü, sınav sonu geçiş, ana sayfa banner'ı (yalnız ücretsiz kullanıcı) |
 | AdMob | Gerçek kimlikler girildi (12 Kasım). Uygulamanın AdMob onayı ve mağazaya bağlanması: [Tuncay'a sor] |
@@ -29,8 +29,8 @@ Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo k�
 
 | # | İş | Kim | Not |
 |---|---|---|---|
-| 1 | 1.1.5+8 AAB'sini (Actions > Artifacts > lid-kocu-play-aab) dahili test kanalına yükle; satın alma ve yedekten geri yüklemeyi dene | Tuncay | Test adımları PR #3 açıklamasında; satın alma açılmazsa yayınlama |
-| 2 | Code: yayındaki sürüm için geriye dönük sürüm etiketi | Code | Play'deki sürüm netleşince (ör. v1.1.4); yalnızca etiket, kod değişikliği yok |
+| 1 | 1.1.5+8 kapalı test onaylanınca: satın alma ve yedekten geri yüklemeyi dene | Tuncay | Test adımları PR #3 açıklamasında; satın alma açılmazsa üretime/kademeli yayına geçme |
+| 2 | Code: v1.1.5 sürüm etiketi | Code | 1.1.5+8 kapalı testte onaylanınca (main f8d56f6); yalnızca etiket |
 | 3 | Üretim başvurusu / yayın takibi | Sohbet + Tuncay | Kapalı test 14 günü 27 Kasım civarı doldu |
 | 4 | AdMob'da rakip vatandaşlık testi ve dil kursu reklamlarını engelleme | Tuncay (sohbet yönlendirir) | Banner kararının ön şartı |
 | 5 | Firebase API anahtarını Google Cloud'da kısıtla (Android uygulaması + SHA-1, yalnız Firebase API'leri); GitHub'da dal korumasını ve Dependabot uyarılarını aç | Tuncay | Güvenlik denetimi bulguları 4, 5, 7; kod değişikliği yok |
@@ -56,6 +56,7 @@ Açık PR yok.
 
 | Tarih | Kim | Ne |
 |---|---|---|
+| 2026-11-28 | Tuncay | 1.1.5+8 AAB kapalı test kanalına yüklendi, incelemeye gönderildi |
 | 2026-11-28 | Code | İkinci güvenlik denetimi, 1.1.5+8: pubspec.lock + CI kilidi, yedek kuralları daraltıldı, imza işinde temizlik, Dependabot, Deneme APK Releases'ten çıktı, lisans anahtarı girildi (PR #3, Tuncay onayıyla main'e birleşti) |
 | 2026-11-28 | Sohbet | CLAUDE.md ve docs/00-DURUM.md oluşturuldu; Tuncay onayladı, main'e birleştirildi (PR #2) |
 | 2026-11-21 | Code | 1.1.4+7: dik ekran donanım özelliği zorunlu değil |
