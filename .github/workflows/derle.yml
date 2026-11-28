@@ -95,7 +95,7 @@ jobs:
           flutter build apk --release --dart-define=TEST_REKLAM=true 2>&1 | tee apk.log || { tail -25 apk.log | sed 's/%/%25/g' | awk 'BEGIN{ORS="%0A"}{print}' | sed 's/^/::error title=APK derlemesi::/'; echo; exit 1; }
           cp build/app/outputs/flutter-apk/app-release.apk LiD-Kocu-deneme.apk
 
-      - uses: actions/upload-artifact@330a01c490aca151604b8cf639adc76d48f6c5d4 # v5.0.0
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: lid-kocu-deneme-apk
           path: flutter/lid_kocu/LiD-Kocu-deneme.apk
@@ -243,7 +243,7 @@ jobs:
           jarsigner -verify "$AAB" >/dev/null 2>&1 || { echo "::error title=İmza denetimi::jarsigner doğrulaması başarısız (AAB bütünlüğü bozuk)"; exit 1; }
           echo "İmza denetimi geçti: AAB debug olmayan bir anahtarla imzalı ve bütünlüğü doğrulandı."
 
-      - uses: actions/upload-artifact@330a01c490aca151604b8cf639adc76d48f6c5d4 # v5.0.0
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: steps.anahtar.outputs.var == 'true'
         with:
           name: lid-kocu-play-aab
