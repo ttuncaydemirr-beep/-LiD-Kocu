@@ -1,6 +1,6 @@
 # LiD Koçu – Durum
 
-Son güncelleme: 28 Kasım 2026 (proje sohbeti, çalışma düzeni kurulumu)
+Son güncelleme: 28 Kasım 2026 (Code, güvenlik denetimi Aşama 1)
 
 Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo kökündeki CLAUDE.md.
 
@@ -23,13 +23,13 @@ Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo k�
 
 | İş | Kim | Dal | Durum |
 |---|---|---|---|
-| — | — | — | Şu an süren iş yok |
+| Güvenlik denetimi (sıradaki iş #1) | Code | claude/epic-carson-d2a4r1 | Aşama 1 (inceleme) bitti, rapor Tuncay'a verildi; hangi düzeltmelerin yapılacağı için onay bekleniyor. Kodda değişiklik yok. |
 
 ## Sıradaki işler
 
 | # | İş | Kim | Not |
 |---|---|---|---|
-| 1 | Code: güvenlik denetimi (kurallar belgesindeki standart görevle) | Code | 21 Kasım'daki 1.1.3 denetiminin üzerine tam denetim; önce yalnız rapor |
+| 1 | Code: güvenlik denetimi – Aşama 2 (onaylanan düzeltmeler) | Code | Aşama 1 raporu verildi (28 Kasım); onay bekleniyor |
 | 2 | Code: yayındaki sürüm için geriye dönük sürüm etiketi | Code | Play'deki sürüm netleşince (ör. v1.1.4); yalnızca etiket, kod değişikliği yok |
 | 3 | Üretim başvurusu / yayın takibi | Sohbet + Tuncay | Kapalı test 14 günü 27 Kasım civarı doldu |
 | 4 | AdMob'da rakip vatandaşlık testi ve dil kursu reklamlarını engelleme | Tuncay (sohbet yönlendirir) | Banner kararının ön şartı |
@@ -53,6 +53,7 @@ Açık PR yok.
 
 | Tarih | Kim | Ne |
 |---|---|---|
+| 2026-11-28 | Code | Güvenlik denetimi Aşama 1: inceleme yapıldı, rapor Tuncay'a verildi (ayrıntılar depo herkese açık olduğu için buraya yazılmadı) |
 | 2026-11-28 | Sohbet | CLAUDE.md ve docs/00-DURUM.md oluşturuldu; Tuncay onayladı, main'e birleştirildi (PR #2) |
 | 2026-11-21 | Code | 1.1.4+7: dik ekran donanım özelliği zorunlu değil |
 | 2026-11-21 | Code | 1.1.3+6: gizlilik bağlantısı, satın alma imza doğrulaması, CI sertleştirme |
