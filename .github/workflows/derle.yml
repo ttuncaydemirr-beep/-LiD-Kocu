@@ -245,6 +245,11 @@ jobs:
           cp build/app/outputs/bundle/release/app-release.aab "LiD-Kocu-$V.aab"
           rm -f android/upload.jks android/key.properties android/app/google-services.json
 
+      # Derleme yarıda kalsa (hata, iptal) bile anahtar deposu ve şifre dosyası diskte bırakılmaz.
+      - name: Anahtar dosyalarını sil (her durumda)
+        if: always()
+        run: rm -f android/upload.jks android/key.properties android/app/google-services.json
+
       - name: İmzalayanı denetle (Android Debug ise kırmızı)
         if: steps.anahtar.outputs.var == 'true'
         run: |
