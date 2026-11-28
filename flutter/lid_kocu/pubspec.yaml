@@ -2,8 +2,8 @@ name: lid_kocu
 description: "LiD Koçu: Almanya vatandaşlık testine dört dilde hazırlık."
 publish_to: "none"
 
-# Play'e her yüklemede "+N" kısmını (versionCode) 1 artırın. +1 kapalı teste yüklendi. 1.1.0+3: reklam ve ölçüm. 1.1.1+4: erişilebilirlik, tutarlı tema, renk körü modu. 1.1.2+5: açılış çökmesi (R8 + WorkManager) düzeltildi. 1.1.3+6: güvenlik denetimi düzeltmeleri.
-version: 1.1.4+7
+# Play'e her yüklemede "+N" kısmını (versionCode) 1 artırın. +1 kapalı teste yüklendi. 1.1.0+3: reklam ve ölçüm. 1.1.1+4: erişilebilirlik, tutarlı tema, renk körü modu. 1.1.2+5: açılış çökmesi (R8 + WorkManager) düzeltildi. 1.1.3+6: güvenlik denetimi düzeltmeleri. 1.1.4+7: tablet uyumu. 1.1.5+8: ikinci güvenlik denetimi (yedek kuralları, imza doğrulaması açık).
+version: 1.1.5+8
 
 environment:
   sdk: ">=3.11.0 <4.0.0"

@@ -73,6 +73,13 @@ saarland-4, brandenburg-1) resmî BAMF test merkezinde kontrol edildi, hepsi do�
 kapalı test sürümünde gerçek telefonda denendi, Premium açıldı. Mağaza kaydı 4 dilde hazır.
 
 ## Sürüm notları
+**1.1.5+8 (ikinci güvenlik denetimi, 28.11.2026)**
+- Satın alma imzası doğrulaması açık: Play lisans anahtarı `lib/services/billing_ayar.dart` içinde.
+- Telefon yedeğine ve cihaz aktarımına yalnızca uygulamanın kendi kaydı (`FlutterSharedPreferences.xml`) girer;
+  AdMob/UMP rıza kaydı ve Firebase kimlik dosyaları girmez.
+- CI: `pubspec.lock` güncel ve zorunlu (`--enforce-lockfile`); imza işinde anahtar dosyaları her durumda silinir;
+  Deneme APK herkese açık Releases'e konmaz (yalnız Artifacts); Dependabot haftalık öneri açar.
+
 **1.1.3+6 (güvenlik denetimi düzeltmeleri)**
 - Uygulama içi "Gizlilik politikası" bağlantısı (alt bilgi, 4 dil).
 - Satın alma imzası yerelde doğrulanır (`lib/services/imza_dogrula.dart`, saf Dart, `pointycastle`). Lisans anahtarı
