@@ -1,0 +1,29 @@
+# LiD Koçu — Dependabot: haftalık güncelleme ÖNERİLERİ (PR). Hiçbiri kendiliğinden birleşmez.
+# CLAUDE.md: uyumluluğu doğrulanmayan güncelleme uygulanmaz; büyük sürüm atlamaları ayrı iş olarak test edilir.
+# Flutter paketleri: küçük/yama güncellemeleri tek PR'da toplanır, büyük sürümler ayrı PR olarak gelir.
+# GitHub Actions: action'lar commit SHA'sına bağlı; Dependabot SHA'yı ve yanındaki sürüm yorumunu birlikte günceller.
+version: 2
+updates:
+  - package-ecosystem: "pub"
+    directory: "/flutter/lid_kocu"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: "Paket"
+    groups:
+      flutter-kucuk:
+        update-types: ["minor", "patch"]
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 3
+    commit-message:
+      prefix: "CI"
+    groups:
+      actions:
+        update-types: ["minor", "patch"]
