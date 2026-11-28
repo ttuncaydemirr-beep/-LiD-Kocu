@@ -78,7 +78,8 @@ jobs:
             || { echo "::error::google-services.json geçersiz veya com.lidkocu.app paketi için değil"; exit 1; }
           echo "google-services.json yazıldı."
 
-      - run: flutter pub get
+      # Kilit dosyası (pubspec.lock) zorunlu: paket sürümleri depodakinden farklı çözülürse iş kırmızı olur.
+      - run: flutter pub get --enforce-lockfile
 
       - name: Analiz
         run: flutter analyze --no-fatal-infos
@@ -121,7 +122,7 @@ jobs:
       - name: Release APK (Play AAB ile aynı ayarlar, x86_64)
         working-directory: flutter/lid_kocu
         run: |
-          flutter pub get
+          flutter pub get --enforce-lockfile
           flutter build apk --release --target-platform android-x64
       - name: KVM
         run: |
@@ -232,7 +233,7 @@ jobs:
         if: steps.anahtar.outputs.var == 'true'
         run: |
           set -o pipefail
-          flutter pub get
+          flutter pub get --enforce-lockfile
           # AdMob kimlikleri boşsa uyar (derleme kırılmaz): bu AAB'de reklam yüklenmez.
           for k in admobUygulamaKimligi bannerBirimi gecisBirimi odulluBirimi; do
             if grep -Eq "const String $k = '\s*';" lib/services/reklam_ayar.dart; then

@@ -18,7 +18,7 @@ dependencies:
   # Doğrudan kullanılır (reklam.dart): UMP'nin Android varsayılan SharedPreferences'a yazdığı IABTCF_PurposeConsents okunur.
   shared_preferences_android: 2.5.5
   # Tam sürüm sabitlendi (^ yok): billing.dart, completePurchase'ın Android'de BillingResultWrapper Future'ı
-  # döndürmesine dayanır (_tekOnay) ve pubspec.lock depoda yok. Yeni sürüm bu davranışı sessizce
+  # döndürmesine dayanır (_tekOnay) ve CI kilit dosyasını (pubspec.lock) zorunlu tutar. Yeni sürüm bu davranışı sessizce
   # değiştirebilir; güncellerken billing.dart elle yeniden doğrulanmalı.
   in_app_purchase: 3.3.1
   # 0.5.x = Play Billing Library 8+ (0.5.5: BL 9.1). Play, BL7 içeren yüklemeleri kabul etmiyor.
@@ -27,7 +27,7 @@ dependencies:
   # Saf Dart RSA (imza_dogrula.dart: Play satın alma imzası, SHA256withRSA). Tam sürüm sabit.
   pointycastle: 3.9.1
   flutter_tts: ^4.2.0
-  # Reklam ve ölçüm: tam sürüm sabitlendi (pubspec.lock depoda yok). reklam.dart / olcum.dart bu sürümlerin
+  # Reklam ve ölçüm: tam sürüm sabitlendi (pubspec.lock da depoda). reklam.dart / olcum.dart bu sürümlerin
   # API'sine göre yazıldı; güncellerken elle yeniden doğrulayın.
   # google_mobile_ads 9.2.0: Play Services Ads 25.5.0, UMP 4.0.0, minSdk 24, compileSdk 36.
   google_mobile_ads: 9.2.0
