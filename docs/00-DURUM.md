@@ -23,7 +23,7 @@ Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo k�
 
 | İş | Kim | Dal | Durum |
 |---|---|---|---|
-| Çalışma ve güvenlik düzeni kurulumu (CLAUDE.md, bu dosya) | Sohbet | docs/kurulum | Tuncay'ın onayını bekliyor |
+| — | — | — | Şu an süren iş yok |
 
 ## Sıradaki işler
 
@@ -53,7 +53,7 @@ Açık PR yok.
 
 | Tarih | Kim | Ne |
 |---|---|---|
-| 2026-11-28 | Sohbet | CLAUDE.md ve docs/00-DURUM.md oluşturuldu (docs/kurulum dalı) |
+| 2026-11-28 | Sohbet | CLAUDE.md ve docs/00-DURUM.md oluşturuldu; Tuncay onayladı, main'e birleştirildi (PR #2) |
 | 2026-11-21 | Code | 1.1.4+7: dik ekran donanım özelliği zorunlu değil |
 | 2026-11-21 | Code | 1.1.3+6: gizlilik bağlantısı, satın alma imza doğrulaması, CI sertleştirme |
 | 2026-11-17 | Sohbet | Gizlilik adresi stüdyo sitesine taşındı (privacy/lid-kocu) |
