@@ -47,7 +47,9 @@ abstract final class Yazi {
   static const baslik = TextStyle(fontSize: 18, fontWeight: FontWeight.w700, height: 1.3);
   static const secenek = TextStyle(fontSize: 17, height: 1.4);
   static const eyalet = TextStyle(fontSize: 17);
-  static const dugme = TextStyle(fontSize: 16, fontWeight: FontWeight.w700);
+  // Düğme temaları textStyle'ı olduğu gibi kullanır (genel temayla birleştirmez); aile burada verilmezse
+  // düğme yazısı Cairo yerine cihazın varsayılan yazı tipiyle çizilir.
+  static const dugme = TextStyle(fontFamily: _yaziAilesi, fontSize: 16, fontWeight: FontWeight.w700);
   static const govde = TextStyle(fontSize: 16, height: 1.5);
   static const soluk = TextStyle(fontSize: 15, height: 1.4);
   static const altBilgi = TextStyle(fontSize: 14, height: 1.4);
