@@ -73,6 +73,11 @@ saarland-4, brandenburg-1) resmî BAMF test merkezinde kontrol edildi, hepsi do�
 kapalı test sürümünde gerçek telefonda denendi, Premium açıldı. Mağaza kaydı 4 dilde hazır.
 
 ## Sürüm notları
+**1.1.6+9 (29.11.2026)**
+- Vurgu rengi sarıdan orkideye, yeni simge.
+- İşaret rengi #d9a9f0, üstündeki yazı #2a0f3a (`tasarim/tokens.json`). Simge `tasarim/lid-kocu-simge.svg`'den
+  `node tasarim/simge-uret.js` ile üretilir; Play simgesi `tasarim/lid-kocu-simge-512.png`.
+
 **1.1.5+8 (ikinci güvenlik denetimi, 28.11.2026)**
 - Satın alma imzası doğrulaması açık: Play lisans anahtarı `lib/services/billing_ayar.dart` içinde.
 - Telefon yedeğine ve cihaz aktarımına yalnızca uygulamanın kendi kaydı (`FlutterSharedPreferences.xml`) girer;
