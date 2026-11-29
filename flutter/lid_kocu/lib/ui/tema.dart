@@ -136,7 +136,7 @@ class Kart extends StatelessWidget {
   }
 }
 
-/// Sarı işaret etiketi (ör. güncel bilgi uyarısı).
+/// İşaret (orkide) etiketi (ör. güncel bilgi uyarısı).
 class Etiket extends StatelessWidget {
   const Etiket(this.metin, {super.key, this.zemin, this.yazi, this.kucuk = false});
   final String metin;

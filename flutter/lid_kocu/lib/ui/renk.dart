@@ -22,9 +22,9 @@ class Renk extends ThemeExtension<Renk> {
   final Color vurgu;
   /// vurgu dolgusu üzerindeki metin ve simgeler (onPrimary). Açıkta beyaz; koyuda lacivert, çünkü koyu temada vurgu açık renktir.
   final Color vurguUstu;
-  /// İşaret sarısı (secondary): Etiket'ler, logo yazısındaki 'Koçu' etiketi, açıklamanın yanındaki 4 px başlangıç çizgisi. İki temada aynı. Açık zeminde asla metin olarak kullanma (kagit üzerinde 1,4:1).
+  /// İşaret orkidesi (secondary): Etiket'ler, logo yazısındaki 'Koçu' etiketi, açıklamanın yanındaki 4 px başlangıç çizgisi. Dört temada aynı. Açık zeminde asla metin olarak kullanma (kagit #f3f6fb üzerinde 1,78:1, beyaz üzerinde 1,93:1); koyu kart #182235 üzerinde 8,25:1..
   final Color isaret;
-  /// isaret üzerindeki metin (10,3:1).
+  /// isaret üzerindeki metin (8,86:1).
   final Color isaretUstu;
   /// Doğru: doğru şıkkın çerçevesi ve check_circle simgesi, 'Doğru.' geri bildirimi, verified simgeleri, doğru şerit kutuları. Açıkta dogruZemin üzerinde 4,7:1. dogru ve yanlis yalnızca renk tonuyla ayrılır (aralarında 1,2:1); yanına simge, kelime ya da açıklık farkı ekle. Renk körü temalarında mavi (#0066a8 / #7cc4f5): yanlış turuncusundan döteranopi ve protanopide de açıkça ayrılır.
   final Color dogru;
@@ -61,8 +61,8 @@ class Renk extends ThemeExtension<Renk> {
     secenekKenar: Color(0xFF6E7F9B),
     vurgu: Color(0xFF1A47A8),
     vurguUstu: Color(0xFFFFFFFF),
-    isaret: Color(0xFFFFC83D),
-    isaretUstu: Color(0xFF2A2100),
+    isaret: Color(0xFFD9A9F0),
+    isaretUstu: Color(0xFF2A0F3A),
     dogru: Color(0xFF0D7A4F),
     dogruZemin: Color(0xFFDFF5EA),
     yanlis: Color(0xFFB3261E),
@@ -78,8 +78,8 @@ class Renk extends ThemeExtension<Renk> {
     secenekKenar: Color(0xFF7D8EAB),
     vurgu: Color(0xFF8AABF0),
     vurguUstu: Color(0xFF0B1630),
-    isaret: Color(0xFFFFC83D),
-    isaretUstu: Color(0xFF2A2100),
+    isaret: Color(0xFFD9A9F0),
+    isaretUstu: Color(0xFF2A0F3A),
     dogru: Color(0xFF5FD6A4),
     dogruZemin: Color(0xFF12382A),
     yanlis: Color(0xFFFF9D94),
@@ -96,8 +96,8 @@ class Renk extends ThemeExtension<Renk> {
     secenekKenar: Color(0xFF6E7F9B),
     vurgu: Color(0xFF1A47A8),
     vurguUstu: Color(0xFFFFFFFF),
-    isaret: Color(0xFFFFC83D),
-    isaretUstu: Color(0xFF2A2100),
+    isaret: Color(0xFFD9A9F0),
+    isaretUstu: Color(0xFF2A0F3A),
     dogru: Color(0xFF0066A8),
     dogruZemin: Color(0xFFE1EEFA),
     yanlis: Color(0xFFA64400),
@@ -114,8 +114,8 @@ class Renk extends ThemeExtension<Renk> {
     secenekKenar: Color(0xFF7D8EAB),
     vurgu: Color(0xFF8AABF0),
     vurguUstu: Color(0xFF0B1630),
-    isaret: Color(0xFFFFC83D),
-    isaretUstu: Color(0xFF2A2100),
+    isaret: Color(0xFFD9A9F0),
+    isaretUstu: Color(0xFF2A0F3A),
     dogru: Color(0xFF7CC4F5),
     dogruZemin: Color(0xFF0F2C45),
     yanlis: Color(0xFFFFAE5E),
