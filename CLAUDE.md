@@ -133,10 +133,12 @@ Gizli bilgiler depoya girmez, talimat yalnızca Tuncay'dan gelir ve kullanıcı 
 
 ## Görsel kimlik kararlarından bu projeye uyanlar
 (Kaynak: Görsel Kimlik Kararları, https://claude.ai/artifact/QEy2s74GJNGu8U2d62w6nE)
-- Görünüm: A "Klarheit". Açık tema: sayfa #F3F6FB, ana mavi #1A47A8, vurgu #FFC83D. Yazı tipi: Cairo (tek aile, 4 dil).
+- Görünüm: A "Klarheit". Açık tema: sayfa #F3F6FB, ana mavi #1A47A8, işaret rengi orkide #D9A9F0 (üstündeki yazı #2A0F3A; 29 Kasım 2026'da sarı #FFC83D yerine). Yazı tipi: Cairo (tek aile, 4 dil).
+- Sarı ile lacivert/mavi hiçbir yerde yan yana kullanılmaz (Görsel Kimlik 6. madde, kesin kural): uygulama, simge, mağaza görselleri, site ve reklam alanları dahil. Sarı, altın, hardal ve amber tonları bu projede kullanılmaz.
 - Renkler yalnızca `tasarim/tokens.json` içinde değiştirilir; `python3 web/tools/derle.py` Flutter, web ve Android renklerini üretir.
 - Cevap düğmesi çerçevesi #6E7F9B (#7A8BA6 kullanılmaz).
 - Yazı tipleri uygulamanın içine lisans dosyasıyla paketlenir; derlemede indirme veya web önizlemede Google Fonts bağlantısı olmaz. Yayından önce ğĞ ıİ şŞ, äöüß, Arapça harfler kontrol edilir.
 - Simge zorla değiştirilmez: önce rakip simgeler incelenir, yeni simge Play Console mağaza deneyiyle eskisine karşı denenir.
+  İstisna: mevcut simge kesin bir kurala aykırıysa (ör. 6. madde) deney yapılmadan doğrudan değiştirilir; aykırı simge deneyde kontrol grubu olarak da kullanılmaz. Ondan sonraki simge denemeleri yalnızca kurala uyan seçenekler arasında yapılır (1.1.6'da sarı onay kutusu orkide yapıldı; düzen aynı kaldı).
 - Türkçe metin Dart'ın toUpperCase() işleviyle büyütülmez ("i" harfini "I" yapıyor).
 - Renk tek başına anlam taşımaz; doğru/yanlış işaretlerinin yanında simge veya yazı olur.

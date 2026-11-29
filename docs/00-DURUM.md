@@ -1,6 +1,6 @@
 # LiD Koçu – Durum
 
-Son güncelleme: 28 Kasım 2026 (Code, 1.1.5+8 kapalı test incelemesine gönderildi)
+Son güncelleme: 29 Kasım 2026 (Code, 1.1.6+9 Orkide – PR açık, Tuncay onayı bekliyor)
 
 Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo kökündeki CLAUDE.md.
 
@@ -8,7 +8,7 @@ Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo k�
 
 | Konu | Durum |
 |---|---|
-| Depodaki son sürüm | 1.1.5+8 (versionCode 8) – ikinci güvenlik denetimi |
+| Depodaki son sürüm | main: 1.1.5+8 (versionCode 8). renk-orkide dalında 1.1.6+9 hazır (vurgu orkide, yeni simge, düğme yazı tipi Cairo), Tuncay onayı bekliyor |
 | Play'deki durum | Kapalı test (12 Kasım 2026'dan beri, 13 Kasım'da 12 testçi). Üretim başvurusu yapıldı mı, onaylandı mı: [Tuncay'a sor] |
 | Play'e yüklenmiş son sürüm | 1.1.5+8: kapalı test kanalı, 28 Kasım'da Google incelemesine gönderildi. Önceki yüklenen sürüm: [Tuncay'a sor] |
 | Diller | Türkçe, İngilizce, Almanca, Arapça |
@@ -23,7 +23,7 @@ Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo k�
 
 | İş | Kim | Dal | Durum |
 |---|---|---|---|
-| — | — | — | Şu an süren iş yok |
+| 1.1.6+9: sarı vurgu yerine Orkide, yeni simge | Code | renk-orkide | Bitti, PR açık, Tuncay onayı bekliyor |
 
 ## Sıradaki işler
 
@@ -31,7 +31,7 @@ Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo k�
 |---|---|---|---|
 | 1 | 1.1.5+8 kapalı test onaylanınca: satın alma ve yedekten geri yüklemeyi dene | Tuncay | Test adımları PR #3 açıklamasında; satın alma açılmazsa üretime/kademeli yayına geçme |
 | 2 | Code: v1.1.5 sürüm etiketi | Code | 1.1.5+8 kapalı testte onaylanınca (main f8d56f6); yalnızca etiket |
-| 3 | Üretim başvurusu / yayın takibi | Sohbet + Tuncay | Kapalı test 14 günü 27 Kasım civarı doldu |
+| 3 | Üretim başvurusu / yayın takibi | Sohbet + Tuncay | 29 Kasım: Play Console'da kapalı test şartları tamam, "Üretime başvur" açık |
 | 4 | AdMob'da rakip vatandaşlık testi ve dil kursu reklamlarını engelleme | Tuncay (sohbet yönlendirir) | Banner kararının ön şartı |
 | 5 | Firebase API anahtarını Google Cloud'da kısıtla (Android uygulaması + SHA-1, yalnız Firebase API'leri); GitHub'da dal korumasını ve Dependabot uyarılarını aç | Tuncay | Güvenlik denetimi bulguları 4, 5, 7; kod değişikliği yok |
 | 6 | Türkçe ve Arapça metinleri anadil konuşuruna okutma | Tuncay | README'deki yayın öncesi açık iş |
@@ -39,6 +39,8 @@ Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo k�
 | 8 | Veri güvenliği formunu 1.1.5 ile karşılaştırma | Sohbet | Code'un hazır mesajı Tuncay'da |
 | 9 | Firebase küçük güncellemeleri (core 5.2, analytics 13.1, remote_config 7.1) ve pointycastle 4 (büyük sürüm) | Code | Ayrı iş; Dependabot önerisi gelince test edilerek |
 | 10 | Releases'teki eski "Deneme APK" sayfası (herkese açık, debug imzalı) | Tuncay | Silinmedi; silinmesi Tuncay'ın açık onayıyla. Etiket silme kural gereği yapılmaz |
+| 11 | Mağaza görselleri (16 adet) ve stüdyo sitesi kartı yeni renkle yenilenecek | Sohbet | 1.1.6 Orkide; yeni Play simgesi tasarim/lid-kocu-simge-512.png |
+| 12 | Renk körü temasındaki amber/turuncu "yanlış" rengi (cvd-light #a64400, cvd-dark #ffae5e) Görsel Kimlik 6. maddeyle çelişiyor mu: karar | Sohbet | Karar sonrası renk tokens.json'da değişir (Code) |
 
 ## Dallar (28 Kasım 2026)
 
@@ -56,6 +58,8 @@ Açık PR yok.
 
 | Tarih | Kim | Ne |
 |---|---|---|
+| 2026-11-29 | Code | 1.1.6+9 (renk-orkide): işaret rengi #d9a9f0, simge yenilendi (+ Play 512 PNG, tasarim/simge-uret.js), düğme yazıları Cairo, ekran görüntüleri docs/ekran/1.1.6; PR açık |
+| 2026-11-29 | Sohbet | CLAUDE.md: orkide, Görsel Kimlik 6. madde, simge istisnası (renk-orkide dalında) |
 | 2026-11-28 | Tuncay | 1.1.5+8 AAB kapalı test kanalına yüklendi, incelemeye gönderildi |
 | 2026-11-28 | Code | İkinci güvenlik denetimi, 1.1.5+8: pubspec.lock + CI kilidi, yedek kuralları daraltıldı, imza işinde temizlik, Dependabot, Deneme APK Releases'ten çıktı, lisans anahtarı girildi (PR #3, Tuncay onayıyla main'e birleşti) |
 | 2026-11-28 | Sohbet | CLAUDE.md ve docs/00-DURUM.md oluşturuldu; Tuncay onayladı, main'e birleştirildi (PR #2) |
