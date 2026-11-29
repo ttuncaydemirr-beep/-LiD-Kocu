@@ -30,9 +30,9 @@ class Renk extends ThemeExtension<Renk> {
   final Color dogru;
   /// Doğru şıkkın ya da doğru şerit kutusunun arkasındaki açık ton; 'Geçtin' etiketinin zemini. Renk körü temalarında açık mavi ton.
   final Color dogruZemin;
-  /// Yanlış (ColorScheme.error): yanlış şıkkın çerçevesi ve cancel simgesi, 'Yanlış.' geri bildirimi, kalınan sınavın teklif kartı çerçevesi, sonuç şeridinde yanlış ya da boş kutunun dolu zemini (numara sayfa renginde, açıkta 6,5:1, koyuda 8,0:1). Açıkta yanlisZemin üzerinde 5,5:1, koyuda 7,0:1. Renk körü temalarında turuncu (#a64400 / #ffae5e).
+  /// Yanlış (ColorScheme.error): yanlış şıkkın çerçevesi ve cancel simgesi, 'Yanlış.' geri bildirimi, kalınan sınavın teklif kartı çerçevesi, sonuç şeridinde yanlış ya da boş kutunun dolu zemini (numara sayfa renginde, açıkta 6,5:1, koyuda 8,0:1). Açıkta yanlisZemin üzerinde 5,5:1, koyuda 7,0:1. Renk körü temalarında turuncu: açıkta #a64400, koyuda kiremit #ff8f66 (sayfa #182235 üzerinde 7,11:1, yanlisZemin üzerinde 5,93:1).
   final Color yanlis;
-  /// Yanlış şıkkın arkasındaki açık ton, kalınan sınavdan sonraki teklif kartı ve 'Bu sefer olmadı' etiketinin zemini. Renk körü temalarında açık turuncu ton.
+  /// Yanlış şıkkın arkasındaki açık ton, kalınan sınavdan sonraki teklif kartı ve 'Bu sefer olmadı' etiketinin zemini. Renk körü temalarında turuncu ton: açıkta #fde9d6, koyuda kiremit #4d2418 (üzerinde yazi #e9eef6 11,40:1).
   final Color yanlisZemin;
 
   const Renk({
@@ -118,8 +118,8 @@ class Renk extends ThemeExtension<Renk> {
     isaretUstu: Color(0xFF2A0F3A),
     dogru: Color(0xFF7CC4F5),
     dogruZemin: Color(0xFF0F2C45),
-    yanlis: Color(0xFFFFAE5E),
-    yanlisZemin: Color(0xFF4A2A0E),
+    yanlis: Color(0xFFFF8F66),
+    yanlisZemin: Color(0xFF4D2418),
   );
 
   /// Parlaklık ve renk körü ayarına göre palet.
