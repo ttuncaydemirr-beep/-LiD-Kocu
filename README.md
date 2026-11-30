@@ -73,6 +73,10 @@ saarland-4, brandenburg-1) resmî BAMF test merkezinde kontrol edildi, hepsi do�
 kapalı test sürümünde gerçek telefonda denendi, Premium açıldı. Mağaza kaydı 4 dilde hazır.
 
 ## Sürüm notları
+**1.1.7+10 (29.11.2026)**
+- Renk körü koyu temada yanlış rengi kiremit (#ff8f66).
+- Zemini #4d2418 (`tasarim/tokens.json`, yalnızca cvd-dark). Renk körü açık tema ve diğer temalar değişmedi.
+
 **1.1.6+9 (29.11.2026)**
 - Vurgu rengi sarıdan orkideye, yeni simge.
 - İşaret rengi #d9a9f0, üstündeki yazı #2a0f3a (`tasarim/tokens.json`). Simge `tasarim/lid-kocu-simge.svg`'den
