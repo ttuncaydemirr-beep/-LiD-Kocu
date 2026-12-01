@@ -15,7 +15,7 @@ import 'services/reklam.dart';
 import 'services/reklam_karar.dart';
 
 const List<String> diller = ['tr', 'en', 'de', 'ar'];
-const String destekEposta = 'nilkaren.tuncay.demir@gmail.com';
+const String destekEposta = 'destek@demirgamesstudio.com';
 const String kaynakUrl =
     'https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Einbuergerung/gesamtfragenkatalog-lebenindeutschland.pdf';
 const String gizlilikUrl = 'https://ttuncaydemirr-beep.github.io/privacy/lid-kocu/';
