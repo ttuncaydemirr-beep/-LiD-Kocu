@@ -73,6 +73,9 @@ saarland-4, brandenburg-1) resmî BAMF test merkezinde kontrol edildi, hepsi do�
 kapalı test sürümünde gerçek telefonda denendi, Premium açıldı. Mağaza kaydı 4 dilde hazır.
 
 ## Sürüm notları
+**1.1.8+11 (01.12.2026)**
+- Destek e-postası destek@demirgamesstudio.com oldu.
+
 **1.1.7+10 (29.11.2026)**
 - Renk körü koyu temada yanlış rengi kiremit (#ff8f66).
 - Zemini #4d2418 (`tasarim/tokens.json`, yalnızca cvd-dark). Renk körü açık tema ve diğer temalar değişmedi.
