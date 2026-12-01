@@ -80,7 +80,7 @@ Premium (einmal zahlen, kein Abo):
 Wichtig:
 LiD Koçu ist eine Lernhilfe. Für Anmeldung und Testtermin wende dich bitte an die zuständige Stelle.
 
-Kontakt: nilkaren.tuncay.demir@gmail.com
+Kontakt: destek@demirgamesstudio.com
 Datenschutz: https://ttuncaydemirr-beep.github.io/privacy/lid-kocu/
 ```
 
@@ -144,7 +144,7 @@ Premium (tek ödeme, abonelik yok):
 Önemli:
 LiD Koçu bir hazırlık yardımcısıdır. Sınava başvuru ve sınav tarihi için yetkili kuruma başvurmalısın.
 
-İletişim: nilkaren.tuncay.demir@gmail.com
+İletişim: destek@demirgamesstudio.com
 Gizlilik: https://ttuncaydemirr-beep.github.io/privacy/lid-kocu/
 ```
 
@@ -208,7 +208,7 @@ LiD Koçu: اختبار الجنسية
 مهم:
 LiD Koçu أداة مساعدة للتحضير. للتسجيل في الاختبار وتحديد موعده، تواصل مع الجهة المختصة.
 
-للتواصل: nilkaren.tuncay.demir@gmail.com
+للتواصل: destek@demirgamesstudio.com
 الخصوصية: https://ttuncaydemirr-beep.github.io/privacy/lid-kocu/
 ```
 
@@ -272,7 +272,7 @@ Premium (pay once, no subscription):
 Important:
 LiD Koçu is a study aid. For registration and the test date, please contact the responsible authority.
 
-Contact: nilkaren.tuncay.demir@gmail.com
+Contact: destek@demirgamesstudio.com
 Privacy: https://ttuncaydemirr-beep.github.io/privacy/lid-kocu/
 ```
 
@@ -392,7 +392,7 @@ Pay once, no subscription: ad-free, plain explanations for all questions, unlimi
 - **460 / 310 sayıları**: Başlıkta ve kısa açıklamada kullanılmadı; yalnızca tam açıklamada "300 genel + 16 eyalet x 10" ve "310 soru" olarak açıklandı. Katalog sürümünü (Stand 07.05.2025) yayından önce bamf.de'de yeniden kontrol et (rapor P1.5).
 - **Cevabı doğrulanmamış 9 soru** (README açık işler) yayından önce kontrol edilmeli; mağaza metni içerik doğruluğuna dair iddia içermiyor.
 - **Geçme iddiası**: Metinlerde "geçersin" ifadesi yalnızca sınav kuralını (17 doğru) anlatıyor; geçiş garantisi ya da başarı oranı yok. Böyle kalmalı.
-- **İletişim e-postası**: Mağaza kaydındaki iletişim e-postası, gizlilik politikasındaki adresle aynı olmalı (nilkaren.tuncay.demir@gmail.com).
+- **İletişim e-postası**: Mağaza kaydındaki iletişim e-postası, gizlilik politikasındaki adresle aynı olmalı (destek@demirgamesstudio.com).
 - **Hedef kitle**: 18+ seç (rapor P5). **App access** formunda "bazı işlevler kısıtlı" seç ve promosyon kodunu ver (rapor P2).
 
 ## Kaynaklar

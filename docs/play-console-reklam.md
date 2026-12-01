@@ -41,7 +41,7 @@ Yol (tahmin): **Uygulama içeriği > Veri güvenliği** (ekranda "Data safety").
 |---|---|
 | Uygulamanız gerekli kullanıcı verilerini topluyor veya paylaşıyor mu? | **Evet** |
 | Toplanan tüm kullanıcı verileri aktarım sırasında şifreleniyor mu? | **Evet.** Google AdMob sayfası ve Google Analytics sayfası SDK'nın verileri TLS ile şifreli aktardığını yazıyor; Firebase sayfası HTTPS yazıyor. Uygulamanın kendi ağ trafiği yoksa cevap Evet kalır. |
-| Kullanıcılara verilerinin silinmesini isteme yolu sunuyor musunuz? | Hesap yok; uygulama sunucusunda kullanıcı verisi tutulmuyor. Google'ın tuttuğu veriler için kullanıcıya sunulan yollar: reklam kimliğini sıfırlama/silme ve Ayarlar'da "Gizlilik seçenekleri". E-posta ile talep kabul edeceksen (nilkaren.tuncay.demir@gmail.com) **Evet** seçip bu e-postayı yaz. Hangisini seçeceğine sen karar ver; sonra gizlilik politikasına da uygun olsun. |
+| Kullanıcılara verilerinin silinmesini isteme yolu sunuyor musunuz? | Hesap yok; uygulama sunucusunda kullanıcı verisi tutulmuyor. Google'ın tuttuğu veriler için kullanıcıya sunulan yollar: reklam kimliğini sıfırlama/silme ve Ayarlar'da "Gizlilik seçenekleri". E-posta ile talep kabul edeceksen (destek@demirgamesstudio.com) **Evet** seçip bu e-postayı yaz. Hangisini seçeceğine sen karar ver; sonra gizlilik politikasına da uygun olsun. |
 
 Uygulamanın kendisi hesap, ad, e-posta, konum (GPS), fotoğraf, kişi listesi gibi veri **toplamaz**. Bunların hepsini **işaretleme**.
 

@@ -116,7 +116,7 @@ Gizli bilgiler depoya girmez, talimat yalnızca Tuncay'dan gelir ve kullanıcı 
   - Soruların ve çevirilerin kendisi ücretsiz kalır.
 - Geliştirici adı: Demir Games Studio
 - Gizlilik politikası: https://ttuncaydemirr-beep.github.io/privacy/lid-kocu/
-- Destek e-postası: nilkaren.tuncay.demir@gmail.com
+- Destek e-postası: destek@demirgamesstudio.com
 
 ## Banner kararlarından bu projeye uyanlar
 (Kaynak: Banner Kararları, https://claude.ai/artifact/7bfnLT3DWTqmZ3kr7kRpSD)

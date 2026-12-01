@@ -1,7 +1,7 @@
 # LiD Koçu
 
 Almanya vatandaşlık testine ("Leben in Deutschland") Türkçe, İngilizce, Almanca ve Arapça hazırlık uygulaması.
-Resmî değildir; BAMF veya başka bir devlet kurumunu temsil etmez. Destek: nilkaren.tuncay.demir@gmail.com
+Resmî değildir; BAMF veya başka bir devlet kurumunu temsil etmez. Destek: destek@demirgamesstudio.com
 
 | Klasör | İçerik |
 |---|---|
