@@ -43,6 +43,18 @@ Kod Claude Code'da, kararlar proje sohbetinde verilir. İki taraf birbirine doğ
 - Acil durum: Tuncay açıkça "bunu sen yap" derse kural esner, yine de DURUM.md'ye not düşülür.
 - Her yeni iş için yeni Code oturumu açılır. Code bitişinde proje sohbetine "Code işlemlerini raporla" denir.
 
+## Sohbet devri
+
+Oturum uzayınca veya büyük bir iş bitince bilgi docs/00-DURUM.md'ye yazılır ve iş yeni oturumda kaldığı yerden sürer.
+(Kaynak: Ekip Yapısı, "Sohbet devri kuralı", https://claude.ai/artifact/B8P7njW81mZjt3oxEkZtTK; 3 Aralık 2026'dan itibaren.)
+
+1. Ne zaman: büyük bir sürüm veya iş bittiğinde, sohbet/oturum çok uzadığında ya da en geç ayda bir. Proje sohbeti (Code oturumunda Code) bunu Tuncay'a kendisi söyler.
+2. Devir notu: docs/00-DURUM.md güncellenir: ne bitti, ne açık, sıradaki adım, açık dallar. Yarım kalan iş, açık dal veya onay bekleyen birleştirme varsa açıkça yazılır.
+3. Açılış mesajı: Tuncay'a yeni oturuma yapıştıracağı tek satırlık mesaj verilir.
+   - Proje sohbeti için: "LiD Koçu, docs/00-DURUM.md'yi oku ve devam et."
+   - Code için: "docs/00-DURUM.md'yi ve CLAUDE.md'yi oku, kaldığın yerden devam et."
+4. Yeni oturum notu okuyup devam eder; kurallar CLAUDE.md'den gelir. Eski sohbet silinmez, arşiv olarak kalır.
+
 ## Yayın ve geri dönüş
 
 Her yayın kademeli açılır ve etiketlenir. Geri dönüş, eski kodun daha yüksek sürüm numarasıyla yeniden yayınlanmasıyla yapılır.
