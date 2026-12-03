@@ -19,6 +19,7 @@ Yeni proje sohbeti buradan devam eder. Açılış mesajı: "LiD Koçu, docs/00-D
 | Play'e yüklenmiş son sürüm | 1.1.8 (11): kapalı test kanalına 3 Aralık'ta yüklendi, Google incelemesinde (1.1.7 (10) 1 Aralık'ta yüklenmişti; 1.1.8 onun yerine geçer) |
 | Testçiler | "Test Ekibimiz" listesi 34 kişi; 1 Aralık'ta her birine ayrı test ricası e-postası gönderildi (haftada 2-3 açma, 1 deneme sınavı, "Geri bildirim gönder"). 3 Aralık'ta Tuncay ücretli test ekibi tuttu, bağlantıları verdi; ekibin Google Grubu/Gmail adreslerinin listeye eklendiği doğrulanmalı |
 | Mağaza kaydı | İletişim e-postası destek@demirgamesstudio.com; 4 dilde tam açıklamanın iletişim satırı 3 Aralık'ta değiştirildi (incelemede). Mağaza görselleri hâlâ eski sarı-mavi (kurala aykırı, 2. madde) |
+| %15 hizmet ücreti | Geliştirici hesabı düzeyinde başka uygulama için yapılmıştı; LiD Koçu için de geçerli (3 Aralık, Tuncay) |
 | Veri güvenliği formu | 28 Kasım'da Code'un envanteriyle karşılaştırıldı, uyumlu; değişiklik gerekmedi |
 | Diller | Türkçe, İngilizce, Almanca, Arapça |
 | Gelir modeli | Tek seferlik Premium (`premium`, reklamsız) + AdMob: isteğe bağlı ödüllü, sınav sonu geçiş, ana sayfa banner'ı (yalnız ücretsiz kullanıcı) |
@@ -40,9 +41,8 @@ Yeni proje sohbeti buradan devam eder. Açılış mesajı: "LiD Koçu, docs/00-D
 |---|---|---|---|---|
 | 1 | 1.1.8 onaylanınca telefonda deneme: satın alma, yedekten geri yükleme (PR #3), yeni simge ve orkide (PR #9), renk körü kiremit (PR #10), alt bilgide yeni destek adresi (PR #11) | Tuncay | Küçük | Satın alma açılmazsa üretime geçilmez |
 | 2 | Mağaza görselleri: 4 dilde 3'er ekran görüntüsü + 1'er özellik grafiği (16), 512 px simge (tasarim/lid-kocu-simge-512.png) ve stüdyo sitesi kartı yeni renklerle | Sohbet (ekip) | Orta-büyük | Yayından önce bitmeli; sarı-mavi yasak (CLAUDE.md) |
-| 3 | Ücretli test ekibinin listeye girdiğini doğrulamak (Google Grubu ya da Gmail listesi Play Console'a) ve ekibe İngilizce görev metni vermek | Tuncay + Sohbet | Küçük | 14 günlük süre buna bağlı |
+| 3 | Ücretli test ekibinin listeye girdiğini doğrulamak (Google Grubu ya da Gmail listesi Play Console'a) ve ekibe İngilizce görev metnini iletmek | Tuncay | Küçük | 14 günlük süre buna bağlı. İngilizce görev metni 3 Aralık'ta sohbette hazırlandı |
 | 4 | 7. gün kontrolü (~8 Aralık): Play Console'da testçi sayısı ve geri bildirimler; gerekirse kişiye özel hatırlatma e-postası | Sohbet + Tuncay | Küçük | Toplu e-posta yok |
-| 5 | %15 hizmet ücreti programına katılım | Tuncay, Sohbet adım adım | Küçük | Onay beklemeden yapılabilir |
 | 6 | Üretim başvurusunu yeniden yapmak (~15 Aralık): somut sayılar, geri bildirim örnekleri, yapılan değişiklikler; ücretli test hizmeti dürüstçe yazılır | Sohbet + Tuncay | Orta, kritik | Önceki cevaplar sohbet arşivinde |
 | 7 | Yayın: %20 kademeli, ardından Code sürüm etiketi | Tuncay + Code | Küçük | |
 | 8 | AdMob: uygulamayı mağazaya bağlama, rakip vatandaşlık testi ve dil kursu reklamlarını engelleme | Tuncay, Sohbet adım adım | Küçük | Banner kararının ön şartı |
@@ -67,6 +67,7 @@ Açık PR: yalnızca Dependabot #4–#8.
 
 | Tarih | Kim | Ne |
 |---|---|---|
+| 2026-12-03 | Sohbet | %15 hizmet ücreti maddesi kapandı (hesap düzeyinde zaten yapılmış); ücretli test ekibi için İngilizce görev metni hazırlandı |
 | 2026-12-03 | Code | PR #11 (1.1.8+11 destek e-postası) Tuncay'ın talimatıyla main'e birleştirildi |
 | 2026-12-01 | Code | 1.1.8+11 (destek-eposta): destek e-postası destek@demirgamesstudio.com (uygulama, web önizleme, CLAUDE.md, README, docs); ekran görüntüsü docs/ekran/1.1.8; PR #11 |
 | 2026-11-30 | Code | PR #10 (1.1.7+10 Kiremit) Tuncay'ın talimatıyla main'e birleştirildi |
