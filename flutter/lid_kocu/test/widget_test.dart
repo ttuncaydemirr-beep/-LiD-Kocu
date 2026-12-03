@@ -67,6 +67,21 @@ void main() {
     expect(gizlilikUrl, 'https://ttuncaydemirr-beep.github.io/privacy/lid-kocu/');
   });
 
+  testWidgets('alt bilgide destek e-postasi gorunur (4 dil)', (t) async {
+    _genisYuzey(t);
+    final s = await _kur(t);
+    await t.pumpWidget(LidKocuApp(state: s));
+    await t.pumpAndSettle();
+    expect(destekEposta, 'destek@demirgamesstudio.com');
+    for (final d in diller) {
+      await t.tap(find.byKey(ValueKey('dil-$d')));
+      await t.pumpAndSettle();
+      final m = find.textContaining('destek@demirgamesstudio.com');
+      await t.ensureVisible(m);
+      expect(m, findsOneWidget, reason: d);
+    }
+  });
+
   testWidgets('arapcada rtl, Almanca soru ltr', (t) async {
     _genisYuzey(t);
     final s = await _kur(t);
