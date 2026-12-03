@@ -1,6 +1,6 @@
 # LiD Koçu – Durum
 
-Son güncelleme: 1 Aralık 2026 (Code, 1.1.8+11 destek e-postası – PR açık, Tuncay onayı bekliyor)
+Son güncelleme: 3 Aralık 2026 (Code, 1.1.8+11 main'e birleşti – PR #11)
 
 Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo kökündeki CLAUDE.md.
 
@@ -8,7 +8,7 @@ Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo k�
 
 | Konu | Durum |
 |---|---|
-| Depodaki son sürüm | main: 1.1.7+10 (versionCode 10). destek-eposta dalında 1.1.8+11 hazır (destek e-postası destek@demirgamesstudio.com), Tuncay onayı bekliyor. Play'e henüz yüklenmedi |
+| Depodaki son sürüm | 1.1.8+11 (versionCode 11) – Orkide (1.1.6) + renk körü Kiremit (1.1.7) + destek e-postası destek@demirgamesstudio.com (1.1.8). Play'e henüz yüklenmedi |
 | Play'deki durum | Kapalı test (12 Kasım 2026'dan beri, 13 Kasım'da 12 testçi). Üretim başvurusu yapıldı mı, onaylandı mı: [Tuncay'a sor] |
 | Play'e yüklenmiş son sürüm | 1.1.5+8: kapalı test kanalı, 28 Kasım'da Google incelemesine gönderildi. Önceki yüklenen sürüm: [Tuncay'a sor] |
 | Diller | Türkçe, İngilizce, Almanca, Arapça |
@@ -23,7 +23,7 @@ Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo k�
 
 | İş | Kim | Dal | Durum |
 |---|---|---|---|
-| 1.1.8+11: destek e-postası destek@demirgamesstudio.com | Code | destek-eposta | Bitti, PR açık, Tuncay onayı bekliyor |
+| — | — | — | Şu an süren iş yok |
 
 ## Sıradaki işler
 
@@ -41,7 +41,7 @@ Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo k�
 | 10 | Releases'teki eski "Deneme APK" sayfası (herkese açık, debug imzalı) | Tuncay | Silinmedi; silinmesi Tuncay'ın açık onayıyla. Etiket silme kural gereği yapılmaz |
 | 11 | Mağaza görselleri (16 adet) ve stüdyo sitesi kartı yeni renkle yenilenecek | Sohbet | 1.1.6 Orkide; yeni Play simgesi tasarim/lid-kocu-simge-512.png |
 | 12 | Renk körü temasındaki amber/turuncu "yanlış" rengi | Sohbet → Code | Karar verildi: Kiremit (Tuncay onayı, A). Uygulandı: cvd-dark yanlis #ff8f66, yanlisZemin #4d2418; cvd-light değişmedi (1.1.7+10, cvd-kiremit) |
-| 13 | 1.1.7+10 Play AAB'sini (Actions > Derle > PR #10 birleşmesi > Artifacts > lid-kocu-play-aab) kapalı teste yükle; PR #3, #9 ve #10'daki telefon adımlarını dene | Tuncay | 1.1.5 incelemesi bittikten sonra. 1.1.6 ayrıca yüklenmez (1.1.7 içinde) |
+| 13 | 1.1.8+11 Play AAB'sini (Actions > Derle > PR #11 birleşmesi > Artifacts > lid-kocu-play-aab) kapalı teste yükle; PR #3, #9, #10 ve #11'deki telefon adımlarını dene | Tuncay | 1.1.5 incelemesi bittikten sonra. 1.1.6 ve 1.1.7 ayrıca yüklenmez (1.1.8 içinde) |
 | 14 | Play Console mağaza kaydı: 4 dilde tam açıklamadaki iletişim satırı ve Mağaza ayarlarındaki iletişim e-postası yeni adrese (destek@demirgamesstudio.com) çevrilecek | Tuncay, Sohbet adım adım | Metinler docs/magaza-kaydi.md'de güncel (1.1.8) |
 
 ## Dallar (28 Kasım 2026)
@@ -60,7 +60,8 @@ Açık PR yok.
 
 | Tarih | Kim | Ne |
 |---|---|---|
-| 2026-12-01 | Code | 1.1.8+11 (destek-eposta): destek e-postası destek@demirgamesstudio.com (uygulama, web önizleme, CLAUDE.md, README, docs); ekran görüntüsü docs/ekran/1.1.8; PR açık |
+| 2026-12-03 | Code | PR #11 (1.1.8+11 destek e-postası) Tuncay'ın talimatıyla main'e birleştirildi |
+| 2026-12-01 | Code | 1.1.8+11 (destek-eposta): destek e-postası destek@demirgamesstudio.com (uygulama, web önizleme, CLAUDE.md, README, docs); ekran görüntüsü docs/ekran/1.1.8; PR #11 |
 | 2026-11-30 | Code | PR #10 (1.1.7+10 Kiremit) Tuncay'ın talimatıyla main'e birleştirildi |
 | 2026-11-29 | Code | 1.1.7+10 (cvd-kiremit): renk körü koyu temada yanlis #ffae5e → #ff8f66, yanlisZemin #4a2a0e → #4d2418; ekran görüntüleri docs/ekran/1.1.7; PR #10 |
 | 2026-11-29 | Code | PR #9 (1.1.6+9 Orkide) Tuncay'ın talimatıyla main'e birleştirildi |
