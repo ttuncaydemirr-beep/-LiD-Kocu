@@ -1,23 +1,32 @@
 # LiD Koçu – Durum
 
-Son güncelleme: 3 Aralık 2026 (Code, 1.1.8+11 main'e birleşti – PR #11)
+Son güncelleme: 3 Aralık 2026 (Sohbet – devir notu)
 
 Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo kökündeki CLAUDE.md.
+
+## Devir notu (3 Aralık 2026, proje sohbeti)
+
+Yeni proje sohbeti buradan devam eder. Açılış mesajı: "LiD Koçu, docs/00-DURUM.md'yi oku ve devam et."
+- Açık dal / onay bekleyen birleştirme: yok (sohbet tarafı). Açık PR'lar yalnızca Dependabot #4–#8 (birleştirilmeyecek; 12. maddede ayrı iş).
+- Görsel önizleme sayfası (orkide ve kiremit seçenekleri): https://claude.ai/artifact/Ku7w7GSnQaHLQACzEc6xXV
 
 ## Şu anki durum
 
 | Konu | Durum |
 |---|---|
-| Depodaki son sürüm | 1.1.8+11 (versionCode 11) – Orkide (1.1.6) + renk körü Kiremit (1.1.7) + destek e-postası destek@demirgamesstudio.com (1.1.8). Play'e henüz yüklenmedi |
-| Play'deki durum | Kapalı test (12 Kasım 2026'dan beri, 13 Kasım'da 12 testçi). Üretim başvurusu yapıldı mı, onaylandı mı: [Tuncay'a sor] |
-| Play'e yüklenmiş son sürüm | 1.1.5+8: kapalı test kanalı, 28 Kasım'da Google incelemesine gönderildi. Önceki yüklenen sürüm: [Tuncay'a sor] |
+| Depodaki son sürüm | 1.1.8+11 (versionCode 11) – Orkide (1.1.6) + renk körü Kiremit (1.1.7) + destek e-postası destek@demirgamesstudio.com (1.1.8) |
+| Play'deki durum | Kapalı test. 29 Kasım'da üretim başvurusu yapıldı; Google 1 Aralık'ta reddetti ("test yetersiz") ve 14 gün daha kapalı test istedi. Yeni 14 gün ~1 Aralık'ta başladı, ~15 Aralık'ta dolar |
+| Play'e yüklenmiş son sürüm | 1.1.8 (11): kapalı test kanalına 3 Aralık'ta yüklendi, Google incelemesinde (1.1.7 (10) 1 Aralık'ta yüklenmişti; 1.1.8 onun yerine geçer) |
+| Testçiler | "Test Ekibimiz" listesi 34 kişi; 1 Aralık'ta her birine ayrı test ricası e-postası gönderildi (haftada 2-3 açma, 1 deneme sınavı, "Geri bildirim gönder"). 3 Aralık'ta Tuncay ücretli test ekibi tuttu, bağlantıları verdi; ekibin Google Grubu/Gmail adreslerinin listeye eklendiği doğrulanmalı |
+| Mağaza kaydı | İletişim e-postası destek@demirgamesstudio.com; 4 dilde tam açıklamanın iletişim satırı 3 Aralık'ta değiştirildi (incelemede). Mağaza görselleri hâlâ eski sarı-mavi (kurala aykırı, 2. madde) |
+| Veri güvenliği formu | 28 Kasım'da Code'un envanteriyle karşılaştırıldı, uyumlu; değişiklik gerekmedi |
 | Diller | Türkçe, İngilizce, Almanca, Arapça |
 | Gelir modeli | Tek seferlik Premium (`premium`, reklamsız) + AdMob: isteğe bağlı ödüllü, sınav sonu geçiş, ana sayfa banner'ı (yalnız ücretsiz kullanıcı) |
-| AdMob | Gerçek kimlikler girildi (12 Kasım). Uygulamanın AdMob onayı ve mağazaya bağlanması: [Tuncay'a sor] |
-| Firebase | Analytics + Remote Config var (%50 reklamsız kontrol grubu). Crashlytics yok. |
-| Satın alma imza doğrulaması | Açık (1.1.5+8, lisans anahtarı girildi). Dahili test kanalında satın alma denenmeli |
-| Sürüm etiketleri | Yok (yalnızca eski "deneme-apk" etiketi var; CI artık bu sürümü güncellemiyor, silinmedi) |
-| Dal koruması (main) | Kapalı (açılması önerildi, Tuncay yapar) |
+| AdMob | Gerçek kimlikler girildi (12 Kasım). Uygulama yayınlanınca mağazaya bağlanacak |
+| Firebase | Analytics + Remote Config (%50 reklamsız kontrol grubu). Crashlytics yok. Storage/Firestore yok, ücretsiz plan. API anahtarı kısıtlı |
+| Satın alma imza doğrulaması | 1.1.5'ten beri kodda; telefonda denenmeli (1. madde) |
+| Sürüm etiketleri | Yok. 1.1.5–1.1.7 hiç yayınlanmadı; yayınlanan ilk sürüm etiketlenecek |
+| Dal koruması (main) | Açık (ruleset "main-koruma": silme ve force push engelli). Yalnızca DURUM.md doğrudan main'e gidebilir |
 
 ## Süren işler
 
@@ -25,24 +34,22 @@ Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo k�
 |---|---|---|---|
 | — | — | — | Şu an süren iş yok |
 
-## Sıradaki işler
+## Sıradaki işler (öncelik sırasıyla)
 
-| # | İş | Kim | Not |
-|---|---|---|---|
-| 1 | 1.1.5+8 kapalı test onaylanınca: satın alma ve yedekten geri yüklemeyi dene | Tuncay | Test adımları PR #3 açıklamasında; satın alma açılmazsa üretime/kademeli yayına geçme |
-| 2 | Code: v1.1.5 sürüm etiketi | Code | 1.1.5+8 kapalı testte onaylanınca (main f8d56f6); yalnızca etiket |
-| 3 | Üretim başvurusu / yayın takibi | Sohbet + Tuncay | 29 Kasım: Play Console'da kapalı test şartları tamam, "Üretime başvur" açık |
-| 4 | AdMob'da rakip vatandaşlık testi ve dil kursu reklamlarını engelleme | Tuncay (sohbet yönlendirir) | Banner kararının ön şartı |
-| 5 | Firebase API anahtarını Google Cloud'da kısıtla (Android uygulaması + SHA-1, yalnız Firebase API'leri); GitHub'da dal korumasını ve Dependabot uyarılarını aç | Tuncay | Güvenlik denetimi bulguları 4, 5, 7; kod değişikliği yok |
-| 6 | Türkçe ve Arapça metinleri anadil konuşuruna okutma | Tuncay | README'deki yayın öncesi açık iş |
-| 7 | Eski dalları temizleme kararı | Tuncay | Aşağıdaki listeye bak; silme yalnız onayla |
-| 8 | Veri güvenliği formunu 1.1.5 ile karşılaştırma | Sohbet | Code'un hazır mesajı Tuncay'da |
-| 9 | Firebase küçük güncellemeleri (core 5.2, analytics 13.1, remote_config 7.1) ve pointycastle 4 (büyük sürüm) | Code | Ayrı iş; Dependabot önerisi gelince test edilerek |
-| 10 | Releases'teki eski "Deneme APK" sayfası (herkese açık, debug imzalı) | Tuncay | Silinmedi; silinmesi Tuncay'ın açık onayıyla. Etiket silme kural gereği yapılmaz |
-| 11 | Mağaza görselleri (16 adet) ve stüdyo sitesi kartı yeni renkle yenilenecek | Sohbet | 1.1.6 Orkide; yeni Play simgesi tasarim/lid-kocu-simge-512.png |
-| 12 | Renk körü temasındaki amber/turuncu "yanlış" rengi | Sohbet → Code | Karar verildi: Kiremit (Tuncay onayı, A). Uygulandı: cvd-dark yanlis #ff8f66, yanlisZemin #4d2418; cvd-light değişmedi (1.1.7+10, cvd-kiremit) |
-| 13 | 1.1.8+11 Play AAB'sini (Actions > Derle > PR #11 birleşmesi > Artifacts > lid-kocu-play-aab) kapalı teste yükle; PR #3, #9, #10 ve #11'deki telefon adımlarını dene | Tuncay | 1.1.5 incelemesi bittikten sonra. 1.1.6 ve 1.1.7 ayrıca yüklenmez (1.1.8 içinde) |
-| 14 | Play Console mağaza kaydı: 4 dilde tam açıklamadaki iletişim satırı ve Mağaza ayarlarındaki iletişim e-postası yeni adrese (destek@demirgamesstudio.com) çevrilecek | Tuncay, Sohbet adım adım | Metinler docs/magaza-kaydi.md'de güncel (1.1.8) |
+| # | İş | Kim | Büyüklük | Not |
+|---|---|---|---|---|
+| 1 | 1.1.8 onaylanınca telefonda deneme: satın alma, yedekten geri yükleme (PR #3), yeni simge ve orkide (PR #9), renk körü kiremit (PR #10), alt bilgide yeni destek adresi (PR #11) | Tuncay | Küçük | Satın alma açılmazsa üretime geçilmez |
+| 2 | Mağaza görselleri: 4 dilde 3'er ekran görüntüsü + 1'er özellik grafiği (16), 512 px simge (tasarim/lid-kocu-simge-512.png) ve stüdyo sitesi kartı yeni renklerle | Sohbet (ekip) | Orta-büyük | Yayından önce bitmeli; sarı-mavi yasak (CLAUDE.md) |
+| 3 | Ücretli test ekibinin listeye girdiğini doğrulamak (Google Grubu ya da Gmail listesi Play Console'a) ve ekibe İngilizce görev metni vermek | Tuncay + Sohbet | Küçük | 14 günlük süre buna bağlı |
+| 4 | 7. gün kontrolü (~8 Aralık): Play Console'da testçi sayısı ve geri bildirimler; gerekirse kişiye özel hatırlatma e-postası | Sohbet + Tuncay | Küçük | Toplu e-posta yok |
+| 5 | %15 hizmet ücreti programına katılım | Tuncay, Sohbet adım adım | Küçük | Onay beklemeden yapılabilir |
+| 6 | Üretim başvurusunu yeniden yapmak (~15 Aralık): somut sayılar, geri bildirim örnekleri, yapılan değişiklikler; ücretli test hizmeti dürüstçe yazılır | Sohbet + Tuncay | Orta, kritik | Önceki cevaplar sohbet arşivinde |
+| 7 | Yayın: %20 kademeli, ardından Code sürüm etiketi | Tuncay + Code | Küçük | |
+| 8 | AdMob: uygulamayı mağazaya bağlama, rakip vatandaşlık testi ve dil kursu reklamlarını engelleme | Tuncay, Sohbet adım adım | Küçük | Banner kararının ön şartı |
+| 9 | Ücretli test ekibi ve yayın sonrası ilk yayın e-postası (her alıcıya ayrı) | Sohbet | Küçük | Yayın e-postası yalnız ilk yayında, sonra her 5 güncellemede bir |
+| 10 | Dependabot PR'ları #4–#8 (actions; flutter-kucuk; pointycastle 4 büyük sürüm, satın alma doğrulamasını etkiler) | Code | Orta | Yayından sonra, ayrı iş olarak test edilerek |
+| 11 | Türkçe ve Arapça metinleri anadil konuşuruna okutma | Tuncay | Orta | |
+| 12 | Eski dalları ve Releases'teki eski "Deneme APK" sayfasını temizleme | Tuncay onayıyla | Küçük | Aşağıdaki listeye bak |
 
 ## Dallar (28 Kasım 2026)
 
@@ -54,7 +61,7 @@ Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo k�
 | yedek-kod-calismasi | main'de olmayan 1 yedek kayıt (10 Kasım, "tamamlanmadı") |
 | docs/kurulum, claude/design-system-extraction-qo5pjx, cokme-duzelt, gorunum, metin, reklam, surum-1.1.0, surum-1.1.3 | Tamamen main'e girmiş, silinebilir (onayla) |
 
-Açık PR yok.
+Açık PR: yalnızca Dependabot #4–#8.
 
 ## Değişiklik günlüğü
 
