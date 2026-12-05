@@ -12,12 +12,12 @@ CIKTI = KOK / 'cikti'
 MAVI, ORKIDE, ORKIDE_YAZI, KAGIT, YAZI = '#1A47A8', '#D9A9F0', '#2A0F3A', '#F3F6FB', '#14233B'
 
 # Başlıklar: docs/magaza-kaydi.md 6. bölüm (1, 3 ve 4. satırlar). Vurgu: [köşeli parantez] orkide şeritle işaretlenir.
-EKRANLAR = ['soru', 'sinav', 'sonuc']
+EKRANLAR = ['soru', 'sinav', 'sonuc', 'ana']  # 'ana' ham çekimi yoksa atlanır
 BASLIK = {
-    'tr': {'soru': 'Almanca soru, [kendi dilinde]', 'sinav': '33 soru, [60 dakika]', 'sonuc': '[Yanlışlarını] tekrar çalış'},
-    'en': {'soru': 'German question, [your language]', 'sinav': '33 questions, [60 minutes]', 'sonuc': 'Review your [mistakes]'},
-    'de': {'soru': '[Verstehen] statt auswendig lernen', 'sinav': '33 Fragen, [60 Minuten]', 'sonuc': '[Fehler] gezielt wiederholen'},
-    'ar': {'soru': 'السؤال بالألمانية [والفهم بلغتك]', 'sinav': '33 سؤالا، [60 دقيقة]', 'sonuc': '[راجع أخطاءك] وتدرّب عليها'},
+    'tr': {'soru': 'Almanca soru, [kendi dilinde]', 'sinav': '33 soru, [60 dakika]', 'sonuc': '[Yanlışlarını] tekrar çalış', 'ana': 'Ne kadar [hazırsın], gör'},
+    'en': {'soru': 'German question, [your language]', 'sinav': '33 questions, [60 minutes]', 'sonuc': 'Review your [mistakes]', 'ana': 'See how [ready] you are'},
+    'de': {'soru': '[Verstehen] statt auswendig lernen', 'sinav': '33 Fragen, [60 Minuten]', 'sonuc': '[Fehler] gezielt wiederholen', 'ana': 'Sieh, wie [weit] du bist'},
+    'ar': {'soru': 'السؤال بالألمانية [والفهم بلغتك]', 'sinav': '33 سؤالا، [60 دقيقة]', 'sonuc': '[راجع أخطاءك] وتدرّب عليها', 'ana': 'تعرّف على [مدى استعدادك]'},
 }
 # Özellik grafiği: docs/magaza-kaydi.md 7. bölüm.
 GRAFIK = {
@@ -116,6 +116,8 @@ if __name__ == '__main__':
     for dil in (['tr', 'en', 'de', 'ar']):
         for i, e in enumerate(EKRANLAR, 1):
             ham = KOK / 'ham-cekim' / f'{dil}-{e}.png'
+            if not ham.exists() and e == 'ana':
+                continue
             if not ham.exists():
                 ham = KOK / 'ham' / f"tr-{ {'sinav': 'ana'}.get(e, e) }.png"  # taslak: Türkçe gerçek ekran yer tutucu
             isler.append((f'{dil}-{i}-{e}.png', ekran_html(dil, e, ham), (1080, 1920)))
