@@ -40,7 +40,7 @@ Yeni proje sohbeti buradan devam eder. Açılış mesajı: "LiD Koçu, docs/00-D
 | # | İş | Kim | Büyüklük | Not |
 |---|---|---|---|---|
 | 1 | 1.1.8 onaylanınca telefonda deneme: satın alma, yedekten geri yükleme (PR #3), yeni simge ve orkide (PR #9), renk körü kiremit (PR #10), alt bilgide yeni destek adresi (PR #11) | Tuncay | Küçük | Satın alma açılmazsa üretime geçilmez |
-| 2 | Mağaza görselleri: 4 dilde 3'er ekran görüntüsü + 1'er özellik grafiği (16), 512 px simge (tasarim/lid-kocu-simge-512.png) ve stüdyo sitesi kartı yeni renklerle | Sohbet (ekip) | Orta-büyük | 16 görsel hazır ve bağımsız denetimden geçti (dal sohbet/magaza-gorselleri, tasarim/magaza/play). de/ar yeniden çekildi; LiD PR #12 ve site PR #2 ana dala birleştirildi (5 Aralık), site yayında. tr/en de yeniden çekildi, 16 görsel kesin (PR #13, site PR #3 birleştirildi). Tuncay 5 Aralık'ta 4 dilde Play Console'a yükledi (orkide simge dahil) ve incelemeye gönderdi. Kalan: Google onayı; isteğe bağlı 4. ekran görüntüsü (Play tanıtım için en az 4 öneriyor, Code'dan ana sayfa çekimi) |
+| 2 | Mağaza görselleri: 4 dilde 3'er ekran görüntüsü + 1'er özellik grafiği (16), 512 px simge (tasarim/lid-kocu-simge-512.png) ve stüdyo sitesi kartı yeni renklerle | Sohbet (ekip) | Orta-büyük | 16 görsel hazır ve bağımsız denetimden geçti (dal sohbet/magaza-gorselleri, tasarim/magaza/play). de/ar yeniden çekildi; LiD PR #12 ve site PR #2 ana dala birleştirildi (5 Aralık), site yayında. tr/en de yeniden çekildi, 16 görsel kesin (PR #13, site PR #3 birleştirildi). Tuncay 5 Aralık'ta 4 dilde Play Console'a yükledi (orkide simge dahil) ve incelemeye gönderdi. Kalan: Google onayı ve 4. ekran (Play tanıtım için en az 4 istiyor): Code'dan 4 dilde `ana` çekimi istendi → `sohbet/magaza-4-ekran` dalı, `tasarim/magaza/ham-cekim/<dil>-ana.png`. Çekim gelince Sohbet: `python3 tasarim/magaza/uret.py`, `cikti/*-4-ana.png` dosyalarını RGB olarak `play/` klasörüne koy, kontrol et, birleştirme onayı al; Tuncay 4 dile yükleyip incelemeye gönderir. Başlıklar araçta hazır (magaza-kaydi.md 6. tablo, 6. satır) |
 | 4 | 7. gün kontrolü (~8 Aralık): Play Console'da testçi sayısı ve geri bildirimler; gerekirse kişiye özel hatırlatma e-postası | Sohbet + Tuncay | Küçük | Toplu e-posta yok |
 | 6 | Üretim başvurusunu yeniden yapmak (~15 Aralık): somut sayılar, geri bildirim örnekleri, yapılan değişiklikler; ücretli test hizmeti dürüstçe yazılır | Sohbet + Tuncay | Orta, kritik | Önceki cevaplar sohbet arşivinde |
 | 7 | Yayın: %20 kademeli, ardından Code sürüm etiketi | Tuncay + Code | Küçük | |
@@ -66,6 +66,7 @@ Açık PR: yalnızca Dependabot #4–#8.
 
 | Tarih | Kim | Ne |
 |---|---|---|
+| 2026-12-05 | Sohbet | 4. mağaza ekranı (ana sayfa/hazırlık) için Code'a çekim mesajı verildi; araç desteği `sohbet/magaza-4-ekran` dalında. Sohbet devri: yeni proje sohbeti bu notla devam eder |
 | 2026-12-05 | Tuncay + Sohbet | Mağaza görselleri ve orkide simge 4 dilde Play Console'a yüklendi, incelemeye gönderildi |
 | 2026-12-05 | Sohbet | 16 mağaza görseli kesinleşti; LiD PR #13 ve site PR #3 birleştirildi. Sırada Play Console'a yükleme |
 | 2026-12-05 | Sohbet | Tuncay onayıyla mağaza görselleri (PR #12) ve site kartı (site PR #2) ana dala birleştirildi; site yayında |
