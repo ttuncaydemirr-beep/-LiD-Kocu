@@ -16,7 +16,7 @@ EKRANLAR = ['soru', 'sinav', 'sonuc']
 BASLIK = {
     'tr': {'soru': 'Almanca soru, [kendi dilinde]', 'sinav': '33 soru, 60 dakika, [17 doğru]', 'sonuc': '[Yanlışlarını] tekrar çalış'},
     'en': {'soru': 'German question, [your language]', 'sinav': '33 questions, [60 minutes]', 'sonuc': 'Review your [mistakes]'},
-    'de': {'soru': 'Deutsche Frage, [deine Sprache]', 'sinav': '33 Fragen, [60 Minuten]', 'sonuc': '[Fehler] gezielt wiederholen'},
+    'de': {'soru': '[Verstehen] statt auswendig lernen', 'sinav': '33 Fragen, [60 Minuten]', 'sonuc': '[Fehler] gezielt wiederholen'},
     'ar': {'soru': 'السؤال بالألمانية [والفهم بلغتك]', 'sinav': '33 سؤالاً، 60 دقيقة، [17 صحيحة]', 'sonuc': '[راجع أخطاءك] وتدرّب عليها'},
 }
 # Özellik grafiği: docs/magaza-kaydi.md 7. bölüm.
@@ -63,10 +63,10 @@ body{{width:1080px;height:1920px}}
 .rozet{{display:inline-flex;align-items:center;gap:14px;font-weight:700;font-size:34px;color:{MAVI};margin-bottom:28px}}
 .rozet b{{background:{ORKIDE};color:{ORKIDE_YAZI};border-radius:12px;padding:0 14px;font-weight:800}}
 h1{{font-weight:800;font-size:{80 if rtl else 84}px;line-height:1.28;letter-spacing:-.5px}}
-.telefon{{left:150px;top:520px;width:780px;height:1600px;border-radius:72px}}
-.telefon img{{border-radius:56px}}
+.telefon{{left:205px;top:470px;width:670px;height:1410px;border-radius:64px}}
+.telefon img{{border-radius:48px}}  /* ekranın tamamı görünür (1080x2340 = 634x1374) */
 </style></head><body>
-<div class="daire" style="width:900px;height:900px;background:{ORKIDE};opacity:.35;right:-380px;top:760px"></div>
+<div class="daire" style="width:900px;height:900px;background:{ORKIDE};opacity:.35;right:-420px;top:700px"></div>
 <div class="daire" style="width:700px;height:700px;background:{MAVI};opacity:.10;left:-320px;top:1180px"></div>
 <div class="ust" dir="{'rtl' if rtl else 'ltr'}"><div class="rozet" dir="ltr">LiD <b>Koçu</b></div><h1>{vurgu(BASLIK[dil][ekran])}</h1></div>
 <div class="telefon"><img src="{uri(ham)}"></div>
@@ -115,10 +115,10 @@ if __name__ == '__main__':
     isler = []
     for dil in (['tr', 'en', 'de', 'ar']):
         for i, e in enumerate(EKRANLAR, 1):
-            ham = KOK / 'ham' / f'{dil}-{e}.png'
+            ham = KOK / 'ham-cekim' / f'{dil}-{e}.png'
             if not ham.exists():
                 ham = KOK / 'ham' / f"tr-{ {'sinav': 'ana'}.get(e, e) }.png"  # taslak: Türkçe gerçek ekran yer tutucu
             isler.append((f'{dil}-{i}-{e}.png', ekran_html(dil, e, ham), (1080, 1920)))
-        g = KOK / 'ham' / f'{dil}-soru.png'
+        g = KOK / 'ham-cekim' / f'{dil}-sinav.png'  # üstünde uygulama başlığı var
         isler.append((f'{dil}-ozellik-grafigi.png', grafik_html(dil, g if g.exists() else KOK / 'ham/tr-soru.png'), (1024, 500)))
     uret(isler)
