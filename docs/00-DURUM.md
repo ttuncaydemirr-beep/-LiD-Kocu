@@ -1,6 +1,6 @@
 # LiD Koçu – Durum
 
-Son güncelleme: 5 Aralık 2026 (Sohbet – 4. ekran Play'e yüklendi; 1.1.8 testçilere açık, telefon denemesi sırada)
+Son güncelleme: 6 Aralık 2026 (Sohbet – 1.1.8 telefon denemesi 6/6 başarılı)
 
 Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo kökündeki CLAUDE.md.
 
@@ -25,7 +25,7 @@ Yeni proje sohbeti buradan devam eder. Açılış mesajı: "LiD Koçu, docs/00-D
 | Gelir modeli | Tek seferlik Premium (`premium`, reklamsız) + AdMob: isteğe bağlı ödüllü, sınav sonu geçiş, ana sayfa banner'ı (yalnız ücretsiz kullanıcı) |
 | AdMob | Gerçek kimlikler girildi (12 Kasım). Uygulama yayınlanınca mağazaya bağlanacak |
 | Firebase | Analytics + Remote Config (%50 reklamsız kontrol grubu). Crashlytics yok. Storage/Firestore yok, ücretsiz plan. API anahtarı kısıtlı |
-| Satın alma imza doğrulaması | 1.1.5'ten beri kodda; telefonda denenmeli (1. madde) |
+| Satın alma imza doğrulaması | 1.1.5'ten beri kodda; 6 Aralık'ta 1.1.8 ile telefonda test kartıyla denendi, çalışıyor |
 | Sürüm etiketleri | Yok. 1.1.5–1.1.7 hiç yayınlanmadı; yayınlanan ilk sürüm etiketlenecek |
 | Dal koruması (main) | Açık (ruleset "main-koruma": silme ve force push engelli). Yalnızca DURUM.md doğrudan main'e gidebilir |
 
@@ -39,7 +39,6 @@ Yeni proje sohbeti buradan devam eder. Açılış mesajı: "LiD Koçu, docs/00-D
 
 | # | İş | Kim | Büyüklük | Not |
 |---|---|---|---|---|
-| 1 | 1.1.8 testçilere açık (3 Aralık); Sohbet 5 Aralık'ta adım adım talimat verdi, Tuncay telefonda deneyecek: satın alma, yedekten geri yükleme (PR #3), yeni simge ve orkide (PR #9), renk körü kiremit (PR #10), alt bilgide yeni destek adresi (PR #11) | Tuncay | Küçük | Satın alma açılmazsa üretime geçilmez |
 | 2 | Mağaza görselleri: 4 dilde 3'er ekran görüntüsü + 1'er özellik grafiği (16), 512 px simge (tasarim/lid-kocu-simge-512.png) ve stüdyo sitesi kartı yeni renklerle | Sohbet (ekip) | Orta-büyük | 16 görsel hazır ve bağımsız denetimden geçti (dal sohbet/magaza-gorselleri, tasarim/magaza/play). de/ar yeniden çekildi; LiD PR #12 ve site PR #2 ana dala birleştirildi (5 Aralık), site yayında. tr/en de yeniden çekildi, 16 görsel kesin (PR #13, site PR #3 birleştirildi). Tuncay 5 Aralık'ta 4 dilde Play Console'a yükledi (orkide simge dahil) ve incelemeye gönderdi. 16 görsel + 4. ekran (4 dil, PR #14) Play Console'a yüklendi, incelemede (5 Aralık). Kalan: yalnızca Google onayı |
 | 4 | 7. gün kontrolü (~8 Aralık): Play Console'da testçi sayısı ve geri bildirimler; gerekirse kişiye özel hatırlatma e-postası | Sohbet + Tuncay | Küçük | Toplu e-posta yok |
 | 6 | Üretim başvurusunu yeniden yapmak (~15 Aralık): somut sayılar, geri bildirim örnekleri, yapılan değişiklikler; ücretli test hizmeti dürüstçe yazılır | Sohbet + Tuncay | Orta, kritik | Önceki cevaplar sohbet arşivinde |
@@ -66,6 +65,7 @@ Açık PR: yalnızca Dependabot #4–#8.
 
 | Tarih | Kim | Ne |
 |---|---|---|
+| 2026-12-06 | Tuncay | 1.1.8 Android telefonda denendi, 6/6 başarılı: orkide simge ve vurgular, destek adresi, renk körü kiremit (koyu tema), satın alma (lisans testi kartı; reklamlar ve Premium kartı kalktı, yeniden açınca kaldı), silip yükleyince Premium geri geldi, Google yedeğinden ilerleme ve eyalet geri geldi. 1. madde kapandı. Not: kapalı teste ücretli ekibin Google Grubu yanında "Test Ekibimiz" e-posta listesi de seçili olmalı |
 | 2026-12-05 | Tuncay + Sohbet | 4. mağaza ekranı 4 dilde Play Console'a yüklendi, incelemeye gönderildi; 1.1.8'in testçilere açık olduğu doğrulandı, telefon deneme talimatı verildi |
 | 2026-12-05 | Sohbet | Tuncay onayıyla PR #14 (4. mağaza ekranı) ana dala birleştirildi; sırada Play Console'a yükleme |
 | 2026-12-05 | Sohbet | 4. mağaza ekranı 4 dilde üretildi (`tasarim/magaza/play/<dil>-4-ana.png`, 1080×1920 RGB), kontrol edildi; PR #14 açıldı, birleştirme onayı bekliyor |
