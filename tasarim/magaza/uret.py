@@ -14,17 +14,17 @@ MAVI, ORKIDE, ORKIDE_YAZI, KAGIT, YAZI = '#1A47A8', '#D9A9F0', '#2A0F3A', '#F3F6
 # Başlıklar: docs/magaza-kaydi.md 6. bölüm (1, 3 ve 4. satırlar). Vurgu: [köşeli parantez] orkide şeritle işaretlenir.
 EKRANLAR = ['soru', 'sinav', 'sonuc']
 BASLIK = {
-    'tr': {'soru': 'Almanca soru, [kendi dilinde]', 'sinav': '33 soru, 60 dakika, [17 doğru]', 'sonuc': '[Yanlışlarını] tekrar çalış'},
+    'tr': {'soru': 'Almanca soru, [kendi dilinde]', 'sinav': '33 soru, [60 dakika]', 'sonuc': '[Yanlışlarını] tekrar çalış'},
     'en': {'soru': 'German question, [your language]', 'sinav': '33 questions, [60 minutes]', 'sonuc': 'Review your [mistakes]'},
     'de': {'soru': '[Verstehen] statt auswendig lernen', 'sinav': '33 Fragen, [60 Minuten]', 'sonuc': '[Fehler] gezielt wiederholen'},
-    'ar': {'soru': 'السؤال بالألمانية [والفهم بلغتك]', 'sinav': '33 سؤالاً، 60 دقيقة، [17 صحيحة]', 'sonuc': '[راجع أخطاءك] وتدرّب عليها'},
+    'ar': {'soru': 'السؤال بالألمانية [والفهم بلغتك]', 'sinav': '33 سؤالا، [60 دقيقة]', 'sonuc': '[راجع أخطاءك] وتدرّب عليها'},
 }
 # Özellik grafiği: docs/magaza-kaydi.md 7. bölüm.
 GRAFIK = {
     'tr': ('Almanya vatandaşlık testine [anadilinde] hazırlan', 'Sade açıklamalar, gerçek sınav biçimi'),
     'en': ('German citizenship test, [in your language]', 'Plain explanations, real exam format'),
     'de': ('Einbürgerungstest [verständlich] üben', 'Mit Erklärungen in deiner Sprache'),
-    'ar': ('استعد لاختبار الجنسية الألمانية [بلغتك]', 'شروح مبسّطة وتدريب بشكل الاختبار الحقيقي'),
+    'ar': ('استعد لاختبار الجنسية الألمانية [بلغتك]', 'شروح مبسّطة وتدريب بصيغة الاختبار الحقيقي'),
 }
 UYARI = {'tr': 'Resmî uygulama değildir', 'en': 'Not an official app', 'de': 'Keine amtliche App', 'ar': 'تطبيق غير رسمي'}
 
@@ -85,7 +85,7 @@ mark{{background:none;color:{ORKIDE}}}
 .rozet{{font-weight:700;font-size:30px;margin-bottom:18px}} .rozet b{{background:{ORKIDE};color:{ORKIDE_YAZI};border-radius:10px;padding:0 12px;font-weight:800}}
 h1{{font-weight:800;font-size:{46 if len(ana) > 40 else 52}px;line-height:1.3}}
 p{{font-size:26px;font-weight:600;margin-top:16px;opacity:.92}}
-small{{font-size:17px;opacity:.75;margin-top:22px;font-weight:600}}
+small{{font-size:20px;opacity:.85;margin-top:22px;font-weight:600}}
 .telefon{{{karsi}:70px;top:46px;width:300px;height:620px;border-radius:40px;padding:10px;background:#0F1726}}
 .telefon img{{border-radius:31px}}
 </style></head><body>
