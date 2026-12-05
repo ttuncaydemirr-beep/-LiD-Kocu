@@ -1,13 +1,13 @@
 # LiD Koçu – Durum
 
-Son güncelleme: 5 Aralık 2026 (Sohbet – 4. mağaza ekranı üretildi, PR #14 onay bekliyor)
+Son güncelleme: 5 Aralık 2026 (Sohbet – PR #14 birleştirildi)
 
 Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo kökündeki CLAUDE.md.
 
 ## Devir notu (3 Aralık 2026, proje sohbeti)
 
 Yeni proje sohbeti buradan devam eder. Açılış mesajı: "LiD Koçu, docs/00-DURUM.md'yi oku ve devam et."
-- Açık dal / onay bekleyen birleştirme: PR #14 `sohbet/magaza-4-ekran` (4. mağaza ekranı, onay bekliyor). Açık PR'lar yalnızca Dependabot #4–#8 (birleştirilmeyecek; 12. maddede ayrı iş).
+- Açık dal / onay bekleyen birleştirme: yok (sohbet tarafı). Açık PR'lar yalnızca Dependabot #4–#8 (birleştirilmeyecek; 12. maddede ayrı iş).
 - Görsel önizleme sayfası (orkide ve kiremit seçenekleri): https://claude.ai/artifact/Ku7w7GSnQaHLQACzEc6xXV
 
 ## Şu anki durum
@@ -40,7 +40,7 @@ Yeni proje sohbeti buradan devam eder. Açılış mesajı: "LiD Koçu, docs/00-D
 | # | İş | Kim | Büyüklük | Not |
 |---|---|---|---|---|
 | 1 | 1.1.8 onaylanınca telefonda deneme: satın alma, yedekten geri yükleme (PR #3), yeni simge ve orkide (PR #9), renk körü kiremit (PR #10), alt bilgide yeni destek adresi (PR #11) | Tuncay | Küçük | Satın alma açılmazsa üretime geçilmez |
-| 2 | Mağaza görselleri: 4 dilde 3'er ekran görüntüsü + 1'er özellik grafiği (16), 512 px simge (tasarim/lid-kocu-simge-512.png) ve stüdyo sitesi kartı yeni renklerle | Sohbet (ekip) | Orta-büyük | 16 görsel hazır ve bağımsız denetimden geçti (dal sohbet/magaza-gorselleri, tasarim/magaza/play). de/ar yeniden çekildi; LiD PR #12 ve site PR #2 ana dala birleştirildi (5 Aralık), site yayında. tr/en de yeniden çekildi, 16 görsel kesin (PR #13, site PR #3 birleştirildi). Tuncay 5 Aralık'ta 4 dilde Play Console'a yükledi (orkide simge dahil) ve incelemeye gönderdi. Kalan: Google onayı ve 4. ekran (Play tanıtım için en az 4 istiyor): Code ham çekimleri bitirdi, Sohbet 4 dilde `play/<dil>-4-ana.png` üretti ve kontrol etti → PR #14 (`sohbet/magaza-4-ekran`) Tuncay'ın birleştirme onayını bekliyor. Birleşince Tuncay 4 dilde 4. ekran olarak Play Console'a yükleyip incelemeye gönderir |
+| 2 | Mağaza görselleri: 4 dilde 3'er ekran görüntüsü + 1'er özellik grafiği (16), 512 px simge (tasarim/lid-kocu-simge-512.png) ve stüdyo sitesi kartı yeni renklerle | Sohbet (ekip) | Orta-büyük | 16 görsel hazır ve bağımsız denetimden geçti (dal sohbet/magaza-gorselleri, tasarim/magaza/play). de/ar yeniden çekildi; LiD PR #12 ve site PR #2 ana dala birleştirildi (5 Aralık), site yayında. tr/en de yeniden çekildi, 16 görsel kesin (PR #13, site PR #3 birleştirildi). Tuncay 5 Aralık'ta 4 dilde Play Console'a yükledi (orkide simge dahil) ve incelemeye gönderdi. Kalan: Google onayı ve 4. ekran (Play tanıtım için en az 4 istiyor): Code ham çekimleri bitirdi, Sohbet 4 dilde `play/<dil>-4-ana.png` üretti ve kontrol etti → PR #14 Tuncay onayıyla ana dala birleştirildi (5 Aralık). Sırada: Tuncay 4 dilde 4. ekran olarak Play Console'a yükleyip incelemeye gönderir |
 | 4 | 7. gün kontrolü (~8 Aralık): Play Console'da testçi sayısı ve geri bildirimler; gerekirse kişiye özel hatırlatma e-postası | Sohbet + Tuncay | Küçük | Toplu e-posta yok |
 | 6 | Üretim başvurusunu yeniden yapmak (~15 Aralık): somut sayılar, geri bildirim örnekleri, yapılan değişiklikler; ücretli test hizmeti dürüstçe yazılır | Sohbet + Tuncay | Orta, kritik | Önceki cevaplar sohbet arşivinde |
 | 7 | Yayın: %20 kademeli, ardından Code sürüm etiketi | Tuncay + Code | Küçük | |
@@ -66,6 +66,7 @@ Açık PR: yalnızca Dependabot #4–#8.
 
 | Tarih | Kim | Ne |
 |---|---|---|
+| 2026-12-05 | Sohbet | Tuncay onayıyla PR #14 (4. mağaza ekranı) ana dala birleştirildi; sırada Play Console'a yükleme |
 | 2026-12-05 | Sohbet | 4. mağaza ekranı 4 dilde üretildi (`tasarim/magaza/play/<dil>-4-ana.png`, 1080×1920 RGB), kontrol edildi; PR #14 açıldı, birleştirme onayı bekliyor |
 | 2026-12-05 | Code | 4. mağaza ekranı ham çekimleri: `<dil>-ana.png` (tr, en, de, ar; ana sayfa, eyalet tr/en/ar NRW, de Bayern; örnek ilerleme 190/310 doğru, hazırlık %65; banner yok; 1080×2340) `sohbet/magaza-4-ekran` dalına, `tasarim/magaza/ham-cekim/`; kod değişikliği yok, main'e birleştirilmedi |
 | 2026-12-05 | Sohbet | 4. mağaza ekranı (ana sayfa/hazırlık) için Code'a çekim mesajı verildi; araç desteği `sohbet/magaza-4-ekran` dalında. Sohbet devri: yeni proje sohbeti bu notla devam eder |
