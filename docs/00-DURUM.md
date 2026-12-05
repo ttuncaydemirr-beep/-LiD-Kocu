@@ -40,7 +40,7 @@ Yeni proje sohbeti buradan devam eder. Açılış mesajı: "LiD Koçu, docs/00-D
 | # | İş | Kim | Büyüklük | Not |
 |---|---|---|---|---|
 | 1 | 1.1.8 onaylanınca telefonda deneme: satın alma, yedekten geri yükleme (PR #3), yeni simge ve orkide (PR #9), renk körü kiremit (PR #10), alt bilgide yeni destek adresi (PR #11) | Tuncay | Küçük | Satın alma açılmazsa üretime geçilmez |
-| 2 | Mağaza görselleri: 4 dilde 3'er ekran görüntüsü + 1'er özellik grafiği (16), 512 px simge (tasarim/lid-kocu-simge-512.png) ve stüdyo sitesi kartı yeni renklerle | Sohbet (ekip) | Orta-büyük | Yayından önce bitmeli; sarı-mavi yasak (CLAUDE.md). Tuncay onayıyla 5 Aralık 20:00'de otomatik başlayacak |
+| 2 | Mağaza görselleri: 4 dilde 3'er ekran görüntüsü + 1'er özellik grafiği (16), 512 px simge (tasarim/lid-kocu-simge-512.png) ve stüdyo sitesi kartı yeni renklerle | Sohbet (ekip) | Orta-büyük | Yayından önce bitmeli; sarı-mavi yasak (CLAUDE.md). 5 Aralık'ta başladı: tasarım onaylandı (dal sohbet/magaza-gorselleri, araç tasarim/magaza/uret.py); Code'dan 4 dilde gerçek ham çekimler bekleniyor (tasarim/magaza/ham-cekim/). Site kartı: dal sohbet/lid-kocu-orkide (site deposu) birleştirme onayı bekliyor |
 | 4 | 7. gün kontrolü (~8 Aralık): Play Console'da testçi sayısı ve geri bildirimler; gerekirse kişiye özel hatırlatma e-postası | Sohbet + Tuncay | Küçük | Toplu e-posta yok |
 | 6 | Üretim başvurusunu yeniden yapmak (~15 Aralık): somut sayılar, geri bildirim örnekleri, yapılan değişiklikler; ücretli test hizmeti dürüstçe yazılır | Sohbet + Tuncay | Orta, kritik | Önceki cevaplar sohbet arşivinde |
 | 7 | Yayın: %20 kademeli, ardından Code sürüm etiketi | Tuncay + Code | Küçük | |
@@ -66,6 +66,7 @@ Açık PR: yalnızca Dependabot #4–#8.
 
 | Tarih | Kim | Ne |
 |---|---|---|
+| 2026-12-05 | Sohbet | Mağaza görselleri tasarımı onaylandı, Code'a ham çekim mesajı verildi; stüdyo sitesinde LiD Koçu simgesi orkideye çevrildi, sarı çizgili görüntü gizlendi (birleştirme bekliyor) |
 | 2026-12-03 | Tuncay | Ücretli test ekibinin listede olduğu doğrulandı, görev metni iletildi |
 | 2026-12-03 | Sohbet | %15 hizmet ücreti maddesi kapandı (hesap düzeyinde zaten yapılmış); ücretli test ekibi için İngilizce görev metni hazırlandı |
 | 2026-12-03 | Code | PR #11 (1.1.8+11 destek e-postası) Tuncay'ın talimatıyla main'e birleştirildi |
