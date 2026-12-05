@@ -40,7 +40,7 @@ Yeni proje sohbeti buradan devam eder. Açılış mesajı: "LiD Koçu, docs/00-D
 | # | İş | Kim | Büyüklük | Not |
 |---|---|---|---|---|
 | 1 | 1.1.8 onaylanınca telefonda deneme: satın alma, yedekten geri yükleme (PR #3), yeni simge ve orkide (PR #9), renk körü kiremit (PR #10), alt bilgide yeni destek adresi (PR #11) | Tuncay | Küçük | Satın alma açılmazsa üretime geçilmez |
-| 2 | Mağaza görselleri: 4 dilde 3'er ekran görüntüsü + 1'er özellik grafiği (16), 512 px simge (tasarim/lid-kocu-simge-512.png) ve stüdyo sitesi kartı yeni renklerle | Sohbet (ekip) | Orta-büyük | 16 görsel hazır ve bağımsız denetimden geçti (dal sohbet/magaza-gorselleri, tasarim/magaza/play). Kalan: Code'dan de/ar soru ekranının yeniden çekimi (üst kenarda yarım satır), ardından Tuncay Play Console'a yükler; iki dal (LiD + site sohbet/lid-kocu-orkide) birleştirme onayı bekliyor |
+| 2 | Mağaza görselleri: 4 dilde 3'er ekran görüntüsü + 1'er özellik grafiği (16), 512 px simge (tasarim/lid-kocu-simge-512.png) ve stüdyo sitesi kartı yeni renklerle | Sohbet (ekip) | Orta-büyük | 16 görsel hazır ve bağımsız denetimden geçti (dal sohbet/magaza-gorselleri, tasarim/magaza/play). de/ar yeniden çekildi; LiD PR #12 ve site PR #2 ana dala birleştirildi (5 Aralık), site yayında. Kalan: Code'dan tr/en soru yeniden çekimi (aynı dal), sonra Tuncay Play Console'a yükler |
 | 4 | 7. gün kontrolü (~8 Aralık): Play Console'da testçi sayısı ve geri bildirimler; gerekirse kişiye özel hatırlatma e-postası | Sohbet + Tuncay | Küçük | Toplu e-posta yok |
 | 6 | Üretim başvurusunu yeniden yapmak (~15 Aralık): somut sayılar, geri bildirim örnekleri, yapılan değişiklikler; ücretli test hizmeti dürüstçe yazılır | Sohbet + Tuncay | Orta, kritik | Önceki cevaplar sohbet arşivinde |
 | 7 | Yayın: %20 kademeli, ardından Code sürüm etiketi | Tuncay + Code | Küçük | |
@@ -66,6 +66,7 @@ Açık PR: yalnızca Dependabot #4–#8.
 
 | Tarih | Kim | Ne |
 |---|---|---|
+| 2026-12-05 | Sohbet | Tuncay onayıyla mağaza görselleri (PR #12) ve site kartı (site PR #2) ana dala birleştirildi; site yayında |
 | 2026-12-05 | Sohbet | Mağaza görselleri: 12 ekran görüntüsü + 4 özellik grafiği Code'un gerçek çekimleriyle üretildi, bağımsız denetim düzeltmeleri yapıldı; site kartına 4 dilde yeni görüntüler kondu |
 | 2026-12-05 | Code | Mağaza görselleri için 12 ham ekran görüntüsü (4 dil × soru/sinav/sonuc, 1080×2340) `sohbet/magaza-gorselleri` dalına, `tasarim/magaza/ham-cekim/`; kod değişikliği yok, main'e birleştirilmedi |
 | 2026-12-05 | Sohbet | Mağaza görselleri tasarımı onaylandı, Code'a ham çekim mesajı verildi; stüdyo sitesinde LiD Koçu simgesi orkideye çevrildi, sarı çizgili görüntü gizlendi (birleştirme bekliyor) |
