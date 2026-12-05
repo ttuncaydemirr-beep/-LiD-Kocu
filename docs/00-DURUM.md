@@ -1,6 +1,6 @@
 # LiD Koçu – Durum
 
-Son güncelleme: 5 Aralık 2026 (Code – mağaza görselleri için ham ekran görüntüleri)
+Son güncelleme: 5 Aralık 2026 (Code – 4. mağaza ekranı ham çekimleri)
 
 Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo kökündeki CLAUDE.md.
 
@@ -66,6 +66,7 @@ Açık PR: yalnızca Dependabot #4–#8.
 
 | Tarih | Kim | Ne |
 |---|---|---|
+| 2026-12-05 | Code | 4. mağaza ekranı ham çekimleri: `<dil>-ana.png` (tr, en, de, ar; ana sayfa, eyalet tr/en/ar NRW, de Bayern; örnek ilerleme 190/310 doğru, hazırlık %65; banner yok; 1080×2340) `sohbet/magaza-4-ekran` dalına, `tasarim/magaza/ham-cekim/`; kod değişikliği yok, main'e birleştirilmedi |
 | 2026-12-05 | Sohbet | 4. mağaza ekranı (ana sayfa/hazırlık) için Code'a çekim mesajı verildi; araç desteği `sohbet/magaza-4-ekran` dalında. Sohbet devri: yeni proje sohbeti bu notla devam eder |
 | 2026-12-05 | Tuncay + Sohbet | Mağaza görselleri ve orkide simge 4 dilde Play Console'a yüklendi, incelemeye gönderildi |
 | 2026-12-05 | Sohbet | 16 mağaza görseli kesinleşti; LiD PR #13 ve site PR #3 birleştirildi. Sırada Play Console'a yükleme |
