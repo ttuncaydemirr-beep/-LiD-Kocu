@@ -1,6 +1,6 @@
 # LiD Koçu – Durum
 
-Son güncelleme: 6 Aralık 2026 (Sohbet – 1.1.8 telefon denemesi 6/6 başarılı)
+Son güncelleme: 7 Aralık 2026 (Code – eski dal temizliği listesi, silme Tuncay'da)
 
 Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo kökündeki CLAUDE.md.
 
@@ -48,24 +48,28 @@ Yeni proje sohbeti buradan devam eder. Açılış mesajı: "LiD Koçu, docs/00-D
 | 10 | Dependabot PR'ları #4–#8 (actions; flutter-kucuk; pointycastle 4 büyük sürüm, satın alma doğrulamasını etkiler) | Code | Orta | Yayından sonra, ayrı iş olarak test edilerek |
 | 11 | Türkçe ve Arapça metinleri anadil konuşuruna okutma | Tuncay | Orta | |
 | 13 | Üretim onayından sonraki ilk güncelleme: gerçek AdMob kimlikleri (uygulama kimliği + banner, geçiş, ödüllü birim) `reklam_ayar.dart`'tan GitHub Secrets'a taşınır; Play AAB'si kimlikleri oradan alır | Code (+ Tuncay Secrets'a girer) | Orta | Bilinen, planlı; başvurudan sonra (stüdyo kararı, 7 Aralık). Secrets adımları iş başlarken Tuncay'a verilir. Kimlikler depo geçmişinde kalır (geçmiş silinmez); kimlikler şifre değildir |
-| 12 | Eski dalları ve Releases'teki eski "Deneme APK" sayfasını temizleme | Tuncay onayıyla | Küçük | Aşağıdaki listeye bak |
+| 12 | Eski dalları ve Releases'teki eski "Deneme APK" sayfasını temizleme | Tuncay (GitHub sitesinden) | Küçük | Tuncay 7 Aralık'ta onayladı: aşağıdaki listede "silinecek" yazan 16 dal + Deneme APK sayfası ve deneme-apk etiketi. Code oturumu silemiyor (GitHub silmeye izin vermiyor), Tuncay siteden siler |
 
-## Dallar (28 Kasım 2026)
+## Dallar (7 Aralık 2026, Code kontrol etti)
 
 | Dal | Durum |
 |---|---|
-| main | Asıl dal, son kayıt 21 Kasım (1.1.4) |
-| lid-kocu-yeniden-kurulum | main'de olmayan 7 kayıt (7 Kasım); eski çalışma, büyük ihtimalle gereksiz |
-| surum-1.1.1 | main'de olmayan 1 kayıt; aynı değişiklik main'e farklı kayıtla girmiş görünüyor |
-| yedek-kod-calismasi | main'de olmayan 1 yedek kayıt (10 Kasım, "tamamlanmadı") |
-| docs/kurulum, claude/design-system-extraction-qo5pjx, cokme-duzelt, gorunum, metin, reklam, surum-1.1.0, surum-1.1.3 | Tamamen main'e girmiş, silinebilir (onayla) |
+| main | Asıl dal |
+| gorunum, metin, reklam, surum-1.1.0, surum-1.1.3, cokme-duzelt, docs/kurulum, cvd-kiremit, renk-orkide, destek-eposta, claude/design-system-extraction-qo5pjx, claude/ecstatic-ride-gknn3s, claude/google-ads-skills, sohbet/devir-kurali, sohbet/magaza-gorselleri, sohbet/magaza-4-ekran | **Silinecek (16 dal, Tuncay onayladı).** Bütün kayıtları main'de, silinince bir şey kaybolmaz |
+| claude/youthful-planck-fziqq8 | 7 Aralık Code oturumu (bu DURUM güncellemesi). Birleştirilince silinebilir |
+| surum-1.1.1 | Kalıyor. main'de olmayan 1 kayıt (tema düzeltmesi; aynısı main'e başka biçimde girmiş) |
+| claude/epic-carson-d2a4r1 | Kalıyor. main'de olmayan 2 eski DURUM notu (28 Kasım) |
+| lid-kocu-yeniden-kurulum | Kalıyor. main'de olmayan 8 kayıt (8 Kasım, ilk kurulum çalışması) |
+| yedek-kod-calismasi | Kalıyor. main'de olmayan 9 kayıt (11 Kasım, "tamamlanmadı" yedeği; eski mağaza metinleri, gizlilik taslağı) |
+| dependabot/... (5 dal) | Açık PR #4–#8'e ait, dokunulmaz (10. iş) |
 
-Açık PR: yalnızca Dependabot #4–#8.
+Releases: "Deneme APK" ön sürümü (LiD-Kocu-deneme.apk) ve deneme-apk etiketi silinecek (Tuncay onayladı).
 
 ## Değişiklik günlüğü
 
 | Tarih | Kim | Ne |
 |---|---|---|
+| 2026-12-07 | Code | 12. iş: dallar yeniden kontrol edildi (21 eski dal). Tuncay onayıyla 16 dal (tamamı main'de) ve Deneme APK sayfası + deneme-apk etiketi silinecek; main'de olmayan kayıt taşıyan 4 dal kalıyor. Code oturumu silemedi (GitHub silmeye izin vermiyor); silme Tuncay'a adım adım verildi |
 | 2026-12-07 | Code | Tuncay onayıyla PR #15 (Google reklam skill'leri + reklam denetimi notu) ana dala birleştirildi; CI yeşil. Kararlar: gerçek AdMob kimliklerinin Secrets'a taşınması bilinen, planlı; başvurudan sonra (13. iş); banner için uygulamanın kendi kuralı geçerli, değişiklik yok |
 | 2026-12-07 | Code | Google'ın 4 reklam skill'i (google/skills 7507b18, Arrowtile ile aynı, değiştirilmeden, Apache 2.0) claude/google-ads-skills dalına eklendi; bağımsız denetim: zararlı içerik yok. validate ile AdMob denetimi (Yayın Öncesi Kontrol reklam maddesinin yerine): kimlik biçimleri doğru, Play derlemesinde test kimliği yok, aracı ağ ve ön yükleme API'si yok, SKAdNetwork uygulanmaz (yalnız Android). Bulgu: gerçek AdMob kimlikleri reklam_ayar.dart'ta depoda duruyor; kaynak notundaki 'yalnız GitHub Secrets' kuralıyla çelişiyor, karar Tuncay'da |
 | 2026-12-06 | Tuncay | 1.1.8 Android telefonda denendi, 6/6 başarılı: orkide simge ve vurgular, destek adresi, renk körü kiremit (koyu tema), satın alma (lisans testi kartı; reklamlar ve Premium kartı kalktı, yeniden açınca kaldı), silip yükleyince Premium geri geldi, Google yedeğinden ilerleme ve eyalet geri geldi. 1. madde kapandı. Not: kapalı teste ücretli ekibin Google Grubu yanında "Test Ekibimiz" e-posta listesi de seçili olmalı |
