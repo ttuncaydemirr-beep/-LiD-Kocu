@@ -9,8 +9,7 @@
 - Ekleme: Tuncay'ın isteğiyle, 7 Aralık 2026 (Code, dal `claude/google-ads-skills`).
 
 ## LiD Koçu için uyarı
-**Bu uygulama Flutter'dır, Kotlin/Unity örnekleri doğrudan uygulanmaz; uygulamanın kendi reklam kuralları önce gelir;
-gerçek reklam kimlikleri depoya yazılmaz, yalnız GitHub Secrets'ta durur.**
+**Bu uygulama Flutter'dır, Kotlin/Unity örnekleri doğrudan uygulanmaz; uygulamanın kendi reklam kuralları önce gelir; gerçek reklam kimlikleri depoya yazılmaz, yalnız GitHub Secrets'ta durur.**
 
 Ek notlar:
 - Uygulamanın reklam kuralları CLAUDE.md ("Reklam ve satın alma kuralları", "Banner kararlarından bu projeye uyanlar")
@@ -39,3 +38,4 @@ Ek notlar:
     2a1f7c9c8d6ca80a075629893f9bd95a91f326929482a9bb88295b54b83e7a76  google-mobile-ads-validate/references/application-id.md
     cdee516131593b11c9b1435779f89624655ba3ddd54ea27b7c1d3604fefacb98  google-mobile-ads-validate/references/google-skadnetwork-ids.md
     d7c1aa44487f6e31a3a3f65d1160f19036bc357755ba7fc66e0a8f8d73f02fcc  google-mobile-ads-validate/references/mediation-adapter-compatibility.md
+    cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30  LICENSE-google-skills.txt
