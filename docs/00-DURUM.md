@@ -33,7 +33,7 @@ Yeni proje sohbeti buradan devam eder. Açılış mesajı: "LiD Koçu, docs/00-D
 
 | İş | Kim | Dal | Durum |
 |---|---|---|---|
-| — | — | — | Şu an süren iş yok |
+| Google reklam skill'leri (validate, rewarded, interstitial, banner) + AdMob denetimi | Code | claude/google-ads-skills | Dal hazır, bağımsız denetim temiz; validate denetimi raporlandı. Birleştirme ve 1 bulgu (gerçek reklam kimlikleri depoda) için Tuncay'ın kararı bekleniyor |
 
 ## Sıradaki işler (öncelik sırasıyla)
 
@@ -65,6 +65,7 @@ Açık PR: yalnızca Dependabot #4–#8.
 
 | Tarih | Kim | Ne |
 |---|---|---|
+| 2026-12-07 | Code | Google'ın 4 reklam skill'i (google/skills 7507b18, Arrowtile ile aynı, değiştirilmeden, Apache 2.0) claude/google-ads-skills dalına eklendi; bağımsız denetim: zararlı içerik yok. validate ile AdMob denetimi (Yayın Öncesi Kontrol reklam maddesinin yerine): kimlik biçimleri doğru, Play derlemesinde test kimliği yok, aracı ağ ve ön yükleme API'si yok, SKAdNetwork uygulanmaz (yalnız Android). Bulgu: gerçek AdMob kimlikleri reklam_ayar.dart'ta depoda duruyor; kaynak notundaki 'yalnız GitHub Secrets' kuralıyla çelişiyor, karar Tuncay'da |
 | 2026-12-06 | Tuncay | 1.1.8 Android telefonda denendi, 6/6 başarılı: orkide simge ve vurgular, destek adresi, renk körü kiremit (koyu tema), satın alma (lisans testi kartı; reklamlar ve Premium kartı kalktı, yeniden açınca kaldı), silip yükleyince Premium geri geldi, Google yedeğinden ilerleme ve eyalet geri geldi. 1. madde kapandı. Not: kapalı teste ücretli ekibin Google Grubu yanında "Test Ekibimiz" e-posta listesi de seçili olmalı |
 | 2026-12-05 | Tuncay + Sohbet | 4. mağaza ekranı 4 dilde Play Console'a yüklendi, incelemeye gönderildi; 1.1.8'in testçilere açık olduğu doğrulandı, telefon deneme talimatı verildi |
 | 2026-12-05 | Sohbet | Tuncay onayıyla PR #14 (4. mağaza ekranı) ana dala birleştirildi; sırada Play Console'a yükleme |
