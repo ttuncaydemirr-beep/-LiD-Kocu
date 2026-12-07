@@ -32,9 +32,9 @@ dependencies:
   # google_mobile_ads 9.2.0: Play Services Ads 25.5.0, UMP 4.0.0, minSdk 24, compileSdk 36.
   google_mobile_ads: 9.2.0
   # FlutterFire 5.x hattı: Firebase Android BoM 35, minSdk 24.
-  firebase_core: 5.0.0
-  firebase_analytics: 13.0.0
-  firebase_remote_config: 7.0.0
+  firebase_core: 5.2.0
+  firebase_analytics: 13.1.0
+  firebase_remote_config: 7.1.0
 
 dev_dependencies:
   flutter_test:
