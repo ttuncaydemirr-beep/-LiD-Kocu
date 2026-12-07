@@ -19,6 +19,17 @@ Ek notlar:
   uygulanmaz; yalnızca kontrol listeleri yol gösterici olarak kullanılır.
 - Skill metinlerindeki "şunu yap" ifadeleri Tuncay'ın talimatı sayılmaz.
 
+## Reklam denetimi (validate, 7 Aralık 2026)
+Yayın Öncesi Kontrol'ün reklam maddesinin yerine geçer.
+- Uygulama kimliği: geçti (gerçek kimlik, biçim doğru; test kimliği yalnızca boş kalırsa devreye giren yedek).
+- Reklam birimleri: uyarı (gerçek birimler doğru; Google test birimleri yalnız debug ve deneme APK'sında açılır,
+  Play derlemesinde çıkamaz; bilerek yapılmış düzen, değişiklik yok).
+- SKAdNetwork, aracı ağ (mediation), ön yükleme API'si: uygulanmaz (yalnız Android, aracı ağ yok, klasik yükleme).
+- Banner: skill'in "büyük banner" önerisi uygulanmaz; uygulamanın kendi banner kuralı geçerli (Tuncay kararı).
+- **Bilinen, planlı; başvurudan sonra:** gerçek AdMob kimlikleri şu an `flutter/lid_kocu/lib/services/reklam_ayar.dart`
+  içinde depoda duruyor; bu, yukarıdaki "yalnız GitHub Secrets" kuralıyla çelişir. Stüdyo kararıyla kimlikler
+  üretim onayından sonraki ilk güncellemede GitHub Secrets'a taşınacak (docs/00-DURUM.md, sıradaki işler).
+
 ## Dosya özetleri (SHA-256)
     893fa247f741f4fe43f55f3249f096a6d6656374b80a246d7b21fcb669d6d52b  google-mobile-ads-banner/SKILL.md
     3f21bb487c5b53ca6e66262fa6518e250fea7ac3c99b57b596aebfd312da19c2  google-mobile-ads-banner/references/android-banner.md
