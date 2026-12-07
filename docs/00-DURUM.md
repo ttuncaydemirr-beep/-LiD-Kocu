@@ -33,7 +33,7 @@ Yeni proje sohbeti buradan devam eder. Açılış mesajı: "LiD Koçu, docs/00-D
 
 | İş | Kim | Dal | Durum |
 |---|---|---|---|
-| Google reklam skill'leri (validate, rewarded, interstitial, banner) + AdMob denetimi | Code | claude/google-ads-skills | Dal hazır, bağımsız denetim temiz; validate denetimi raporlandı. Birleştirme ve 1 bulgu (gerçek reklam kimlikleri depoda) için Tuncay'ın kararı bekleniyor |
+| — | — | — | Şu an süren iş yok |
 
 ## Sıradaki işler (öncelik sırasıyla)
 
@@ -47,6 +47,7 @@ Yeni proje sohbeti buradan devam eder. Açılış mesajı: "LiD Koçu, docs/00-D
 | 9 | Ücretli test ekibi ve yayın sonrası ilk yayın e-postası (her alıcıya ayrı) | Sohbet | Küçük | Yayın e-postası yalnız ilk yayında, sonra her 5 güncellemede bir |
 | 10 | Dependabot PR'ları #4–#8 (actions; flutter-kucuk; pointycastle 4 büyük sürüm, satın alma doğrulamasını etkiler) | Code | Orta | Yayından sonra, ayrı iş olarak test edilerek |
 | 11 | Türkçe ve Arapça metinleri anadil konuşuruna okutma | Tuncay | Orta | |
+| 13 | Üretim onayından sonraki ilk güncelleme: gerçek AdMob kimlikleri (uygulama kimliği + banner, geçiş, ödüllü birim) `reklam_ayar.dart`'tan GitHub Secrets'a taşınır; Play AAB'si kimlikleri oradan alır | Code (+ Tuncay Secrets'a girer) | Orta | Bilinen, planlı; başvurudan sonra (stüdyo kararı, 7 Aralık). Secrets adımları iş başlarken Tuncay'a verilir. Kimlikler depo geçmişinde kalır (geçmiş silinmez); kimlikler şifre değildir |
 | 12 | Eski dalları ve Releases'teki eski "Deneme APK" sayfasını temizleme | Tuncay onayıyla | Küçük | Aşağıdaki listeye bak |
 
 ## Dallar (28 Kasım 2026)
@@ -65,6 +66,7 @@ Açık PR: yalnızca Dependabot #4–#8.
 
 | Tarih | Kim | Ne |
 |---|---|---|
+| 2026-12-07 | Code | Tuncay onayıyla PR #15 (Google reklam skill'leri + reklam denetimi notu) ana dala birleştirildi; CI yeşil. Kararlar: gerçek AdMob kimliklerinin Secrets'a taşınması bilinen, planlı; başvurudan sonra (13. iş); banner için uygulamanın kendi kuralı geçerli, değişiklik yok |
 | 2026-12-07 | Code | Google'ın 4 reklam skill'i (google/skills 7507b18, Arrowtile ile aynı, değiştirilmeden, Apache 2.0) claude/google-ads-skills dalına eklendi; bağımsız denetim: zararlı içerik yok. validate ile AdMob denetimi (Yayın Öncesi Kontrol reklam maddesinin yerine): kimlik biçimleri doğru, Play derlemesinde test kimliği yok, aracı ağ ve ön yükleme API'si yok, SKAdNetwork uygulanmaz (yalnız Android). Bulgu: gerçek AdMob kimlikleri reklam_ayar.dart'ta depoda duruyor; kaynak notundaki 'yalnız GitHub Secrets' kuralıyla çelişiyor, karar Tuncay'da |
 | 2026-12-06 | Tuncay | 1.1.8 Android telefonda denendi, 6/6 başarılı: orkide simge ve vurgular, destek adresi, renk körü kiremit (koyu tema), satın alma (lisans testi kartı; reklamlar ve Premium kartı kalktı, yeniden açınca kaldı), silip yükleyince Premium geri geldi, Google yedeğinden ilerleme ve eyalet geri geldi. 1. madde kapandı. Not: kapalı teste ücretli ekibin Google Grubu yanında "Test Ekibimiz" e-posta listesi de seçili olmalı |
 | 2026-12-05 | Tuncay + Sohbet | 4. mağaza ekranı 4 dilde Play Console'a yüklendi, incelemeye gönderildi; 1.1.8'in testçilere açık olduğu doğrulandı, telefon deneme talimatı verildi |
