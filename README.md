@@ -1,7 +1,7 @@
 # LiD Koçu
 
 Almanya vatandaşlık testine ("Leben in Deutschland") Türkçe, İngilizce, Almanca ve Arapça hazırlık uygulaması.
-Resmî değildir; BAMF veya başka bir devlet kurumunu temsil etmez. Destek: destek@demirgamesstudio.com
+Resmî değildir; BAMF veya başka bir devlet kurumuyla bağlantılı değildir. Destek: destek@demirgamesstudio.com
 
 | Klasör | İçerik |
 |---|---|
@@ -73,6 +73,11 @@ saarland-4, brandenburg-1) resmî BAMF test merkezinde kontrol edildi, hepsi do�
 kapalı test sürümünde gerçek telefonda denendi, Premium açıldı. Mağaza kaydı 4 dilde hazır.
 
 ## Sürüm notları
+**1.1.9+12 (09.12.2026)**
+- Play yanıltıcı davranış politikası (devlet mühürleri): ilk ekrandaki ve alt bilgideki not 4 dilde "BAMF veya başka bir devlet
+  kurumuyla bağlantılı değildir" oldu (eskiden "temsil etmez"). Alt bilgideki "Resmî test merkezini aç" bağlantısının adı
+  "BAMF'ın resmî sitesi (dış bağlantı)" oldu; adres aynı. Test: `test/resmi_degil_test.dart`.
+
 **1.1.8+11 (01.12.2026)**
 - Destek e-postası destek@demirgamesstudio.com oldu.
 
