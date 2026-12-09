@@ -33,7 +33,7 @@ Yeni proje sohbeti buradan devam eder. Açılış mesajı: "LiD Koçu, docs/00-D
 
 | İş | Kim | Dal | Durum |
 |---|---|---|---|
-| 1.1.9+12: "bağlantılı değildir" notu (ilk ekran + alt bilgi, 4 dil) ve test merkezi bağlantısının adı "BAMF'nin resmî sitesi (dış bağlantı)" | Code | claude/resmi-degil-1.1.9 | Başladı (9 Aralık). Kapalı teste yüklemeden önce Tuncay'a sorulacak |
+| 1.1.9+12: "bağlantılı değildir" notu (ilk ekran + alt bilgi, 4 dil) ve test merkezi bağlantısının adı "BAMF'ın resmî sitesi (dış bağlantı)" | Code | claude/resmi-degil-1.1.9 | Kod bitti, bağımsız denetimden geçti, PR açık (CI). Main'e birleştirme ve kapalı teste yükleme Tuncay'ın onayını bekliyor |
 
 ## Sıradaki işler (öncelik sırasıyla)
 
@@ -69,6 +69,7 @@ Releases: "Deneme APK" ön sürümü (LiD-Kocu-deneme.apk) ve deneme-apk etiketi
 
 | Tarih | Kim | Ne |
 |---|---|---|
+| 2026-12-09 | Code | 1.1.9+12 (claude/resmi-degil-1.1.9): metin.json'da dis (4 dil) 'bağlantılı değildir', testCenter 'BAMF'ın resmî sitesi (dış bağlantı)' (adres aynı); yeni test resmi_degil_test.dart; README. Bağımsız denetim: kritik/önemli bulgu yok, Türkçe ek düzeltildi. PR #16 (DURUM) birleştirildi. Kalan (Sohbet): web önizleme, docs/index.html, docs/gizlilik.html ve stüdyo sitesindeki gizlilik sayfasında eski 'temsil etmez' cümlesi |
 | 2026-12-09 | Tuncay | Kararlar: uygulamadaki not güçlendirilecek (1.1.9+12, ayrı dal), cümleler onaylandı; DURUM değişiklikleri PR ile main'e |
 | 2026-12-09 | Code | Play ürün şartları (son tarih 15 Şubat 2027) kontrolü: R8 küçültme ve kaynak küçültme yayın derlemesinde açık. DEX boyutu ölçülemedi (oturum ağı CI paketini indiremiyor); tahmin 10 MB'nin altında, ölçülmedi. Android vitals bellek (P90): üretimde olmadığı için veri yok, yayından sonra Play Console'da bakılacak. İstenirse CI'a DEX boyutu adımı (13. işle birlikte) |
 | 2026-12-09 | Code | Play yanıltıcı davranış (devlet mühürleri) kontrolü: uygulamada, simgede, 16+4 mağaza görselinde ve depodaki mağaza metinlerinde arma/kartal, BAMF veya kurum logosu yok; uygulamada resim yok (arma soruları yazılı açıklamalı). 'Resmî değildir' notu: mağaza açıklamasının ilk satırı (4 dil), özellik grafikleri (4 dil), uygulamada ilk açılış ve her sayfanın alt bilgisi. Öneri (isteğe bağlı, Tuncay'ın kararı): uygulama notuna 'bağlantılı değildir' ifadesini eklemek. Play Console'daki canlı metin Tuncay'ca gözle doğrulanmalı |
