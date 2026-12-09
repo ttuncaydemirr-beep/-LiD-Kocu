@@ -1,6 +1,6 @@
 # LiD Koçu – Durum
 
-Son güncelleme: 7 Aralık 2026 (Code – eski dal temizliği listesi, silme Tuncay'da)
+Son güncelleme: 9 Aralık 2026 (Code – 1.1.9+12 main'de, AAB hazır, kapalı teste yükleme Tuncay'da)
 
 Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo kökündeki CLAUDE.md.
 
@@ -14,7 +14,7 @@ Yeni proje sohbeti buradan devam eder. Açılış mesajı: "LiD Koçu, docs/00-D
 
 | Konu | Durum |
 |---|---|
-| Depodaki son sürüm | 1.1.8+11 (versionCode 11) – Orkide (1.1.6) + renk körü Kiremit (1.1.7) + destek e-postası destek@demirgamesstudio.com (1.1.8) |
+| Depodaki son sürüm | 1.1.9+12 (versionCode 12) – Orkide (1.1.6) + renk körü Kiremit (1.1.7) + destek e-postası (1.1.8) + "BAMF ile bağlantılı değildir" notu (1.1.9) |
 | Play'deki durum | Kapalı test. 29 Kasım'da üretim başvurusu yapıldı; Google 1 Aralık'ta reddetti ("test yetersiz") ve 14 gün daha kapalı test istedi. Yeni 14 gün ~1 Aralık'ta başladı, ~15 Aralık'ta dolar |
 | Play'e yüklenmiş son sürüm | 1.1.8 (11): kapalı test kanalında 3 Aralık 19:59'dan beri test kullanıcılarına açık (Tuncay'ın ekran görüntüsü, 5 Aralık) (1.1.7 (10) 1 Aralık'ta yüklenmişti; 1.1.8 onun yerine geçer) |
 | Testçiler | "Test Ekibimiz" listesi 34 kişi; 1 Aralık'ta her birine ayrı test ricası e-postası gönderildi (haftada 2-3 açma, 1 deneme sınavı, "Geri bildirim gönder"). 3 Aralık'ta Tuncay ücretli test ekibi tuttu; ekip listeye eklendi ve İngilizce görev metni iletildi (3 Aralık, Tuncay doğruladı) |
@@ -33,7 +33,7 @@ Yeni proje sohbeti buradan devam eder. Açılış mesajı: "LiD Koçu, docs/00-D
 
 | İş | Kim | Dal | Durum |
 |---|---|---|---|
-| 1.1.9+12: "bağlantılı değildir" notu (ilk ekran + alt bilgi, 4 dil) ve test merkezi bağlantısının adı "BAMF'ın resmî sitesi (dış bağlantı)" | Code | claude/resmi-degil-1.1.9 | Kod bitti, bağımsız denetimden geçti, PR açık (CI). Main'e birleştirme ve kapalı teste yükleme Tuncay'ın onayını bekliyor |
+| 1.1.9+12: "bağlantılı değildir" notu ve "BAMF'ın resmî sitesi (dış bağlantı)" | Tuncay | – | Main'e birleşti (PR #17, Tuncay onayı). İmzalı AAB hazır (Actions çalışması 48409859881, LiD-Kocu-1.1.9-12.aab). Sırada: Tuncay kapalı teste yükler, sonra telefonda 4 adımlı deneme |
 
 ## Sıradaki işler (öncelik sırasıyla)
 
@@ -69,6 +69,7 @@ Releases: "Deneme APK" ön sürümü (LiD-Kocu-deneme.apk) ve deneme-apk etiketi
 
 | Tarih | Kim | Ne |
 |---|---|---|
+| 2026-12-09 | Code | Tuncay onayıyla PR #17 (1.1.9+12) main'e birleştirildi; CI yeşil (105 test, emülatörde açılış; ilk denemedeki Maven 429 hatası geçiciydi, yeniden çalıştırınca geçti). İmzalı AAB üretildi. Kapalı teste yükleme Tuncay'da |
 | 2026-12-09 | Code | 1.1.9+12 (claude/resmi-degil-1.1.9): metin.json'da dis (4 dil) 'bağlantılı değildir', testCenter 'BAMF'ın resmî sitesi (dış bağlantı)' (adres aynı); yeni test resmi_degil_test.dart; README. Bağımsız denetim: kritik/önemli bulgu yok, Türkçe ek düzeltildi. PR #16 (DURUM) birleştirildi. Kalan (Sohbet): web önizleme, docs/index.html, docs/gizlilik.html ve stüdyo sitesindeki gizlilik sayfasında eski 'temsil etmez' cümlesi |
 | 2026-12-09 | Tuncay | Kararlar: uygulamadaki not güçlendirilecek (1.1.9+12, ayrı dal), cümleler onaylandı; DURUM değişiklikleri PR ile main'e |
 | 2026-12-09 | Code | Play ürün şartları (son tarih 15 Şubat 2027) kontrolü: R8 küçültme ve kaynak küçültme yayın derlemesinde açık. DEX boyutu ölçülemedi (oturum ağı CI paketini indiremiyor); tahmin 10 MB'nin altında, ölçülmedi. Android vitals bellek (P90): üretimde olmadığı için veri yok, yayından sonra Play Console'da bakılacak. İstenirse CI'a DEX boyutu adımı (13. işle birlikte) |
