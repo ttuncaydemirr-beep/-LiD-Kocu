@@ -33,7 +33,7 @@ Yeni proje sohbeti buradan devam eder. Açılış mesajı: "LiD Koçu, docs/00-D
 
 | İş | Kim | Dal | Durum |
 |---|---|---|---|
-| — | — | — | Şu an süren iş yok |
+| 1.1.9+12: "bağlantılı değildir" notu (ilk ekran + alt bilgi, 4 dil) ve test merkezi bağlantısının adı "BAMF'nin resmî sitesi (dış bağlantı)" | Code | claude/resmi-degil-1.1.9 | Başladı (9 Aralık). Kapalı teste yüklemeden önce Tuncay'a sorulacak |
 
 ## Sıradaki işler (öncelik sırasıyla)
 
@@ -69,6 +69,8 @@ Releases: "Deneme APK" ön sürümü (LiD-Kocu-deneme.apk) ve deneme-apk etiketi
 
 | Tarih | Kim | Ne |
 |---|---|---|
+| 2026-12-09 | Tuncay | Kararlar: uygulamadaki not güçlendirilecek (1.1.9+12, ayrı dal), cümleler onaylandı; DURUM değişiklikleri PR ile main'e |
+| 2026-12-09 | Code | Play ürün şartları (son tarih 15 Şubat 2027) kontrolü: R8 küçültme ve kaynak küçültme yayın derlemesinde açık. DEX boyutu ölçülemedi (oturum ağı CI paketini indiremiyor); tahmin 10 MB'nin altında, ölçülmedi. Android vitals bellek (P90): üretimde olmadığı için veri yok, yayından sonra Play Console'da bakılacak. İstenirse CI'a DEX boyutu adımı (13. işle birlikte) |
 | 2026-12-09 | Code | Play yanıltıcı davranış (devlet mühürleri) kontrolü: uygulamada, simgede, 16+4 mağaza görselinde ve depodaki mağaza metinlerinde arma/kartal, BAMF veya kurum logosu yok; uygulamada resim yok (arma soruları yazılı açıklamalı). 'Resmî değildir' notu: mağaza açıklamasının ilk satırı (4 dil), özellik grafikleri (4 dil), uygulamada ilk açılış ve her sayfanın alt bilgisi. Öneri (isteğe bağlı, Tuncay'ın kararı): uygulama notuna 'bağlantılı değildir' ifadesini eklemek. Play Console'daki canlı metin Tuncay'ca gözle doğrulanmalı |
 | 2026-12-07 | Code | 12. iş: dallar yeniden kontrol edildi (21 eski dal). Tuncay onayıyla 16 dal (tamamı main'de) ve Deneme APK sayfası + deneme-apk etiketi silinecek; main'de olmayan kayıt taşıyan 4 dal kalıyor. Code oturumu silemedi (GitHub silmeye izin vermiyor); silme Tuncay'a adım adım verildi |
 | 2026-12-07 | Code | Tuncay onayıyla PR #15 (Google reklam skill'leri + reklam denetimi notu) ana dala birleştirildi; CI yeşil. Kararlar: gerçek AdMob kimliklerinin Secrets'a taşınması bilinen, planlı; başvurudan sonra (13. iş); banner için uygulamanın kendi kuralı geçerli, değişiklik yok |
