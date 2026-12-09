@@ -1,13 +1,13 @@
 # LiD Koçu – Durum
 
-Son güncelleme: 10 Aralık 2026 (Sohbet – 'bağlantılı değildir' notu web/docs/site; LiD PR #19 ve site PR #4 onay bekliyor)
+Son güncelleme: 10 Aralık 2026 (Code – LiD PR #19 ve site PR #4 Tuncay onayıyla birleşti)
 
 Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo kökündeki CLAUDE.md.
 
 ## Devir notu (3 Aralık 2026, proje sohbeti)
 
 Yeni proje sohbeti buradan devam eder. Açılış mesajı: "LiD Koçu, docs/00-DURUM.md'yi oku ve devam et."
-- Açık dal / onay bekleyen birleştirme: LiD PR #19 `sohbet/resmi-degil-notu` ve site PR #4 `sohbet/lid-resmi-degil` (resmî değil notu, onay bekliyor). Açık PR'lar yalnızca Dependabot #4–#8 (birleştirilmeyecek; 12. maddede ayrı iş).
+- Açık dal / onay bekleyen birleştirme: yok (LiD PR #19 ve site PR #4, 10 Aralık'ta birleşti). Açık PR'lar yalnızca Dependabot #4–#8 (birleştirilmeyecek; 12. maddede ayrı iş).
 - Görsel önizleme sayfası (orkide ve kiremit seçenekleri): https://claude.ai/artifact/Ku7w7GSnQaHLQACzEc6xXV
 
 ## Şu anki durum
@@ -69,6 +69,7 @@ Releases: "Deneme APK" ön sürümü (LiD-Kocu-deneme.apk) ve deneme-apk etiketi
 
 | Tarih | Kim | Ne |
 |---|---|---|
+| 2026-12-10 | Code | Tuncay onayıyla LiD PR #19 (web önizleme + docs, CI yeşil) ve site PR #4 (privacy/lid-kocu, yayın işi başarılı) birleştirildi; içerik incelendi: yalnızca onaylı cümle ve tarih değişmiş. Eski 'temsil etmez' cümlesi hiçbir yerde kalmadı |
 | 2026-12-10 | Sohbet | 'Bağlantılı değildir' notu (1.1.9 onaylı cümleler, 4 dil): web önizleme (src + dist, testler geçti), docs/index.html, docs/gizlilik.html → LiD PR #19; stüdyo sitesi privacy/lid-kocu (son güncelleme 10 Aralık 2026) → site PR #4. Mağaza açıklaması zaten uygun. Birleştirme onayı bekliyor |
 | 2026-12-09 | Code | Tuncay onayıyla PR #17 (1.1.9+12) main'e birleştirildi; CI yeşil (105 test, emülatörde açılış; ilk denemedeki Maven 429 hatası geçiciydi, yeniden çalıştırınca geçti). İmzalı AAB üretildi. Kapalı teste yükleme Tuncay'da |
 | 2026-12-09 | Code | 1.1.9+12 (claude/resmi-degil-1.1.9): metin.json'da dis (4 dil) 'bağlantılı değildir', testCenter 'BAMF'ın resmî sitesi (dış bağlantı)' (adres aynı); yeni test resmi_degil_test.dart; README. Bağımsız denetim: kritik/önemli bulgu yok, Türkçe ek düzeltildi. PR #16 (DURUM) birleştirildi. Kalan (Sohbet): web önizleme, docs/index.html, docs/gizlilik.html ve stüdyo sitesindeki gizlilik sayfasında eski 'temsil etmez' cümlesi |
