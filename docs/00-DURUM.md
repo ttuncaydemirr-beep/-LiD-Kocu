@@ -1,6 +1,6 @@
 # LiD Koçu – Durum
 
-Son güncelleme: 13 Aralık 2026 (Sohbet – başvuru metni ChatGPT GM ile MUTABIK, CEO onayı bekliyor)
+Son güncelleme: 13 Aralık 2026 (Sohbet – başvuru metni CEO onaylı, PR #23 birleşti; gönderim ~15 Aralık)
 
 Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo kökündeki CLAUDE.md.
 
@@ -72,6 +72,7 @@ Releases: "Deneme APK" ön sürümü (LiD-Kocu-deneme.apk) ve deneme-apk etiketi
 
 | Tarih | Kim | Ne |
 |---|---|---|
+| 2026-12-13 | Tuncay | Başvuru metnini onayladı, PR #23 birleştirildi (docs/uretim-basvurusu.md). Sırada: düğme açılınca (~15 Aralık) P0 kontrol listesi, sonra Tuncay formu gönderir |
 | 2026-12-13 | Sohbet + ChatGPT GM | Başvuru metni revize edildi (300 karakter sınırı, harici/kendi test ayrımı, 9–10. sorular düzeltildi); ChatGPT GM nihai kararı MUTABIK. BAMF kullanım hakkı: katalog EinbTestV Anlage 1, § 5 Abs. 1 UrhG resmî eser (avukat teyidi yok). Gönderim şartları: Play Console 14 gün doğrulaması, testçiler korunur, P0 listesi, CEO onayı |
 | 2026-12-13 | Tuncay + Sohbet | 1.1.9 telefonda denendi 4/4 (not metni TR/DE, BAMF dış bağlantı, Premium ve ilerleme korunuyor). Kontrol paneli: 12 testçi 12 gündür kesintisiz kayıtlı → düğme ~15 Aralık. Risk: sayı tam 12, kimse ayrılmamalı. Testçiler 2 Google Grubu ile (stüdyo + Testers Community); ülke 178. Başvuru taslağı: docs/uretim-basvurusu.md (ChatGPT GM gözden geçirmesi ve CEO onayı bekliyor) |
 | 2026-12-13 | Tuncay | 1.1.9 (12) kapalı testte etkin. Sırada: telefonda kısa deneme (not metni, dış bağlantı, Premium korunuyor mu) ve testçi sayısı ekranı |
