@@ -1,6 +1,6 @@
 # LiD Koçu – Durum
 
-Son güncelleme: 13 Aralık 2026 (Sohbet – test raporları değerlendirildi, ChatGPT GM ile ortak karar, CEO onayı)
+Son güncelleme: 13 Aralık 2026 (Sohbet – 1.1.9 (12) kapalı testte etkin)
 
 Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo kökündeki CLAUDE.md.
 
@@ -17,7 +17,7 @@ Yeni proje sohbeti buradan devam eder. Açılış mesajı: "LiD Koçu, docs/00-D
 |---|---|
 | Depodaki son sürüm | 1.1.9+12 (versionCode 12) – Orkide (1.1.6) + renk körü Kiremit (1.1.7) + destek e-postası (1.1.8) + "BAMF ile bağlantılı değildir" notu (1.1.9) |
 | Play'deki durum | Kapalı test. 29 Kasım'da üretim başvurusu yapıldı; Google 1 Aralık'ta reddetti ("test yetersiz") ve 14 gün daha kapalı test istedi. Yeni 14 gün ~1 Aralık'ta başladı, ~15 Aralık'ta dolar |
-| Play'e yüklenmiş son sürüm | 1.1.8 (11): kapalı test kanalında 3 Aralık 19:59'dan beri test kullanıcılarına açık (Tuncay'ın ekran görüntüsü, 5 Aralık) (1.1.7 (10) 1 Aralık'ta yüklenmişti; 1.1.8 onun yerine geçer) |
+| Play'e yüklenmiş son sürüm | 1.1.9 (12): kapalı test kanalında etkin (Tuncay, 13 Aralık) |
 | Testçiler | "Test Ekibimiz" listesi 34 kişi; 1 Aralık'ta her birine ayrı test ricası e-postası gönderildi (haftada 2-3 açma, 1 deneme sınavı, "Geri bildirim gönder"). 3 Aralık'ta Tuncay ücretli test ekibi tuttu; ekip listeye eklendi ve İngilizce görev metni iletildi (3 Aralık, Tuncay doğruladı) |
 | Mağaza kaydı | İletişim e-postası destek@demirgamesstudio.com; 4 dilde tam açıklamanın iletişim satırı 3 Aralık'ta değiştirildi (incelemede). Mağaza görselleri hâlâ eski sarı-mavi (kurala aykırı, 2. madde) |
 | %15 hizmet ücreti | Geliştirici hesabı düzeyinde başka uygulama için yapılmıştı; LiD Koçu için de geçerli (3 Aralık, Tuncay) |
@@ -72,6 +72,7 @@ Releases: "Deneme APK" ön sürümü (LiD-Kocu-deneme.apk) ve deneme-apk etiketi
 
 | Tarih | Kim | Ne |
 |---|---|---|
+| 2026-12-13 | Tuncay | 1.1.9 (12) kapalı testte etkin. Sırada: telefonda kısa deneme (not metni, dış bağlantı, Premium korunuyor mu) ve testçi sayısı ekranı |
 | 2026-12-13 | Sohbet + ChatGPT GM + Tuncay | Testers Community raporları değerlendirildi: çökme/hata yok; öneriler ASO, tanıtım turu, geri tuşu onayı. ChatGPT GM ile mutabakat, CEO onayladı: başvuruya kadar kod dondurma (1.1.9 hariç), form dürüst ve gerçek verilerle (hazır cevaplar kullanılmaz), ASO P1, geri tuşu + tanıtım turu 1.2'ye. Sırada: testçi sayısı ekranı ve 1.1.9 yükleme durumu |
 | 2026-12-10 | Code | Tuncay onayıyla LiD PR #19 (web önizleme + docs, CI yeşil) ve site PR #4 (privacy/lid-kocu, yayın işi başarılı) birleştirildi; içerik incelendi: yalnızca onaylı cümle ve tarih değişmiş. Eski 'temsil etmez' cümlesi hiçbir yerde kalmadı |
 | 2026-12-10 | Sohbet | 'Bağlantılı değildir' notu (1.1.9 onaylı cümleler, 4 dil): web önizleme (src + dist, testler geçti), docs/index.html, docs/gizlilik.html → LiD PR #19; stüdyo sitesi privacy/lid-kocu (son güncelleme 10 Aralık 2026) → site PR #4. Mağaza açıklaması zaten uygun. Birleştirme onayı bekliyor |
