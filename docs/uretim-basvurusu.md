@@ -1,6 +1,6 @@
 # Üretim erişimi başvurusu – son metin (2. başvuru)
 
-Durum: ChatGPT GM revizyonları uygulandı (13 Aralık), CEO onayı bekliyor.
+Durum: ChatGPT GM nihai kararı MUTABIK (13 Aralık). CEO onayı bekliyor.
 Gönderim: "Üretime başvur" düğmesi açılınca (~15 Aralık). Her serbest cevap Play'in yaklaşık 300 karakter sınırına göre yazıldı (hepsi ≤ 290).
 
 İlkeler: yalnız yapılmış şeyler; harici testçi bulguları ile kendi testlerimiz ayrı; ücretli hizmet açık; uydurma sayı yok; Testers Community hazır cevapları kullanılmadı.
@@ -96,7 +96,7 @@ TR: İlk incelemeden sonra 3 Aralık'ta ücretli test hizmeti ekledik, farklı A
 - S8: uygulama içi ve mağaza değişiklikleri ayrıldı. Teknik ifadeler doğrulandı: imza doğrulama `lib/services/imza_dogrula.dart`; emülatörde açılış testi `.github/workflows/derle.yml`; yedek kuralları AndroidManifest `backup_rules` / `data_extraction_rules`. ASO başvurudan önce biterse eklenir.
 - S9: 'latest version' kaldırıldı (satın alma/geri yükleme 1.1.8'de, 1.1.9'da değişiklikler kontrol edildi); 'veri güvenliği 4 dilde' kaldırıldı, yalnız gizlilik politikası 4 dilde. 14 gün cümlesi yalnız gönderim günü Play Console doğruladıysa kullanılır.
 - S10: ChatGPT GM'nin önerdiği metin kullanıldı (kesintisiz kayıt ≠ kesintisiz kullanım).
-- BAMF içeriği: soru metinleri resmî katalogdan; görselli 43 soruda fotoğraf/arma yerine PDF'teki resmî görsel açıklamaları (README > Veri). Uygulama resmî olmadığını açıkça belirtir.
+- BAMF içeriği ve kullanım hakkı: soru kataloğu Einbürgerungstestverordnung'un (EinbTestV) Anlage 1'idir (gesetze-im-internet.de/einbtestv/anlage_1.html); yönetmelik eki olarak § 5 Abs. 1 UrhG'ye göre resmî eser, telif korumasız (DPMA: kanun, yönetmelik ve resmî duyurular korunmaz). Çeviri ve açıklamalar bu projede yazıldı; BAMF logosu/arma yok; görselli 43 soruda fotoğraf yerine resmî metin açıklamaları. Not: hukuki görüş değildir, avukat teyidi alınmadı.
 
 ## Gönderim günü kontrol listesi (P0)
 
