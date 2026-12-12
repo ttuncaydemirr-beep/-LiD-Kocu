@@ -1,6 +1,6 @@
 # LiD Koçu – Durum
 
-Son güncelleme: 10 Aralık 2026 (Code – LiD PR #19 ve site PR #4 Tuncay onayıyla birleşti)
+Son güncelleme: 13 Aralık 2026 (Sohbet – test raporları değerlendirildi, ChatGPT GM ile ortak karar, CEO onayı)
 
 Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo kökündeki CLAUDE.md.
 
@@ -8,6 +8,7 @@ Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo k�
 
 Yeni proje sohbeti buradan devam eder. Açılış mesajı: "LiD Koçu, docs/00-DURUM.md'yi oku ve devam et."
 - Açık dal / onay bekleyen birleştirme: yok (LiD PR #19 ve site PR #4, 10 Aralık'ta birleşti). Açık PR'lar yalnızca Dependabot #4–#8 (birleştirilmeyecek; 12. maddede ayrı iş).
+- **Kod dondurma (13 Aralık, CEO onayı):** üretim başvurusuna kadar yeni uygulama sürümü yok. İstisna 1.1.9 (12): uyum düzeltmesi, kapalı teste yüklenir.
 - Görsel önizleme sayfası (orkide ve kiremit seçenekleri): https://claude.ai/artifact/Ku7w7GSnQaHLQACzEc6xXV
 
 ## Şu anki durum
@@ -40,8 +41,10 @@ Yeni proje sohbeti buradan devam eder. Açılış mesajı: "LiD Koçu, docs/00-D
 | # | İş | Kim | Büyüklük | Not |
 |---|---|---|---|---|
 | 2 | Mağaza görselleri: 4 dilde 3'er ekran görüntüsü + 1'er özellik grafiği (16), 512 px simge (tasarim/lid-kocu-simge-512.png) ve stüdyo sitesi kartı yeni renklerle | Sohbet (ekip) | Orta-büyük | 16 görsel hazır ve bağımsız denetimden geçti (dal sohbet/magaza-gorselleri, tasarim/magaza/play). de/ar yeniden çekildi; LiD PR #12 ve site PR #2 ana dala birleştirildi (5 Aralık), site yayında. tr/en de yeniden çekildi, 16 görsel kesin (PR #13, site PR #3 birleştirildi). Tuncay 5 Aralık'ta 4 dilde Play Console'a yükledi (orkide simge dahil) ve incelemeye gönderdi. 16 görsel + 4. ekran (4 dil, PR #14) Play Console'a yüklendi, incelemede (5 Aralık). Kalan: yalnızca Google onayı |
-| 4 | 7. gün kontrolü (~8 Aralık): Play Console'da testçi sayısı ve geri bildirimler; gerekirse kişiye özel hatırlatma e-postası | Sohbet + Tuncay | Küçük | Toplu e-posta yok |
-| 6 | Üretim başvurusunu yeniden yapmak (~15 Aralık): somut sayılar, geri bildirim örnekleri, yapılan değişiklikler; ücretli test hizmeti dürüstçe yazılır | Sohbet + Tuncay | Orta, kritik | Önceki cevaplar sohbet arşivinde |
+| 4 | P0 – Kapalı test şartı: Play Console'da en az 12 testçinin 14 gün kesintisiz katıldığını doğrulamak (7. gün kontrolü yapılmadı) | Tuncay (ekran görüntüsü) + Sohbet | Küçük | Ekranlar: Kapalı test - Alpha > Test kullanıcıları; Kalite > Kapalı test geri bildirimi. Gerekirse kişiye özel hatırlatma e-postası, toplu e-posta yok |
+| 6 | P0 – Üretim başvurusu (~15 Aralık, test şartı doğrulanınca): form gerçek verilerle, dürüst ve özgün yazılır. Testers Community'nin hazır cevapları olduğu gibi kullanılmaz (yapılmamış değişiklikleri ve yapılmamış anketi yapılmış gösteriyor, DE'yi atlıyor). Ücretli hizmet açıkça yazılır; testçilerin kullandığı özellikler, ilk retten sonra neyin değiştiği, gerçek değişiklikler (1.1.5–1.1.9) ve kendi 6/6 telefon denememiz yazılır; yıllık indirme beklentisi 1.000–10.000. Başvuru öncesi son uyum kontrolü | Sohbet taslak → ChatGPT GM ile ortak gözden geçirme → CEO onayı → Tuncay gönderir | Orta, kritik | Raporlar: Testers Community geri bildirim + üretim formu (13 Aralık, sohbette) |
+| 14 | P1 – ASO: mağaza açıklamaları 4 dilde arama kelimeleriyle, her dilde doğal (kelime listesi ChatGPT GM'den; yıllı ifade yalnız katalog o yıl için doğrulanırsa; DE başlık önerisi "Einbürgerungstest – LiD Koçu", 30 karakter sınırı kontrol edilir) | Sohbet | Orta | Uygulama kodu değişmez |
+| 15 | P2 – Üretim onayından sonra 1.2: geri tuşunda "çıkmak için tekrar bas" uyarısı + 2–3 ekranlık atlanabilir tanıtım turu (test raporu önerileri) | Code | Orta | Başvuruya kadar yapılmaz |
 | 7 | Yayın: %20 kademeli, ardından Code sürüm etiketi | Tuncay + Code | Küçük | |
 | 8 | AdMob: uygulamayı mağazaya bağlama, rakip vatandaşlık testi ve dil kursu reklamlarını engelleme | Tuncay, Sohbet adım adım | Küçük | Banner kararının ön şartı |
 | 9 | Ücretli test ekibi ve yayın sonrası ilk yayın e-postası (her alıcıya ayrı) | Sohbet | Küçük | Yayın e-postası yalnız ilk yayında, sonra her 5 güncellemede bir |
@@ -69,6 +72,7 @@ Releases: "Deneme APK" ön sürümü (LiD-Kocu-deneme.apk) ve deneme-apk etiketi
 
 | Tarih | Kim | Ne |
 |---|---|---|
+| 2026-12-13 | Sohbet + ChatGPT GM + Tuncay | Testers Community raporları değerlendirildi: çökme/hata yok; öneriler ASO, tanıtım turu, geri tuşu onayı. ChatGPT GM ile mutabakat, CEO onayladı: başvuruya kadar kod dondurma (1.1.9 hariç), form dürüst ve gerçek verilerle (hazır cevaplar kullanılmaz), ASO P1, geri tuşu + tanıtım turu 1.2'ye. Sırada: testçi sayısı ekranı ve 1.1.9 yükleme durumu |
 | 2026-12-10 | Code | Tuncay onayıyla LiD PR #19 (web önizleme + docs, CI yeşil) ve site PR #4 (privacy/lid-kocu, yayın işi başarılı) birleştirildi; içerik incelendi: yalnızca onaylı cümle ve tarih değişmiş. Eski 'temsil etmez' cümlesi hiçbir yerde kalmadı |
 | 2026-12-10 | Sohbet | 'Bağlantılı değildir' notu (1.1.9 onaylı cümleler, 4 dil): web önizleme (src + dist, testler geçti), docs/index.html, docs/gizlilik.html → LiD PR #19; stüdyo sitesi privacy/lid-kocu (son güncelleme 10 Aralık 2026) → site PR #4. Mağaza açıklaması zaten uygun. Birleştirme onayı bekliyor |
 | 2026-12-09 | Code | Tuncay onayıyla PR #17 (1.1.9+12) main'e birleştirildi; CI yeşil (105 test, emülatörde açılış; ilk denemedeki Maven 429 hatası geçiciydi, yeniden çalıştırınca geçti). İmzalı AAB üretildi. Kapalı teste yükleme Tuncay'da |
