@@ -1,6 +1,6 @@
 # LiD Koçu – Durum
 
-Son güncelleme: 13 Aralık 2026 (Sohbet – 1.1.9 (12) kapalı testte etkin)
+Son güncelleme: 13 Aralık 2026 (Sohbet – başvuru metni ChatGPT GM ile MUTABIK, CEO onayı bekliyor)
 
 Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo kökündeki CLAUDE.md.
 
@@ -72,6 +72,8 @@ Releases: "Deneme APK" ön sürümü (LiD-Kocu-deneme.apk) ve deneme-apk etiketi
 
 | Tarih | Kim | Ne |
 |---|---|---|
+| 2026-12-13 | Sohbet + ChatGPT GM | Başvuru metni revize edildi (300 karakter sınırı, harici/kendi test ayrımı, 9–10. sorular düzeltildi); ChatGPT GM nihai kararı MUTABIK. BAMF kullanım hakkı: katalog EinbTestV Anlage 1, § 5 Abs. 1 UrhG resmî eser (avukat teyidi yok). Gönderim şartları: Play Console 14 gün doğrulaması, testçiler korunur, P0 listesi, CEO onayı |
+| 2026-12-13 | Tuncay + Sohbet | 1.1.9 telefonda denendi 4/4 (not metni TR/DE, BAMF dış bağlantı, Premium ve ilerleme korunuyor). Kontrol paneli: 12 testçi 12 gündür kesintisiz kayıtlı → düğme ~15 Aralık. Risk: sayı tam 12, kimse ayrılmamalı. Testçiler 2 Google Grubu ile (stüdyo + Testers Community); ülke 178. Başvuru taslağı: docs/uretim-basvurusu.md (ChatGPT GM gözden geçirmesi ve CEO onayı bekliyor) |
 | 2026-12-13 | Tuncay | 1.1.9 (12) kapalı testte etkin. Sırada: telefonda kısa deneme (not metni, dış bağlantı, Premium korunuyor mu) ve testçi sayısı ekranı |
 | 2026-12-13 | Sohbet + ChatGPT GM + Tuncay | Testers Community raporları değerlendirildi: çökme/hata yok; öneriler ASO, tanıtım turu, geri tuşu onayı. ChatGPT GM ile mutabakat, CEO onayladı: başvuruya kadar kod dondurma (1.1.9 hariç), form dürüst ve gerçek verilerle (hazır cevaplar kullanılmaz), ASO P1, geri tuşu + tanıtım turu 1.2'ye. Sırada: testçi sayısı ekranı ve 1.1.9 yükleme durumu |
 | 2026-12-10 | Code | Tuncay onayıyla LiD PR #19 (web önizleme + docs, CI yeşil) ve site PR #4 (privacy/lid-kocu, yayın işi başarılı) birleştirildi; içerik incelendi: yalnızca onaylı cümle ve tarih değişmiş. Eski 'temsil etmez' cümlesi hiçbir yerde kalmadı |
