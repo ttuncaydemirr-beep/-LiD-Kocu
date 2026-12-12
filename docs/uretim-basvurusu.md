@@ -1,97 +1,109 @@
-# Üretim erişimi başvurusu – taslak (2. başvuru)
+# Üretim erişimi başvurusu – son metin (2. başvuru)
 
-Durum: TASLAK. 13 Aralık 2026, Sohbet. Sırada ChatGPT GM ile ortak gözden geçirme, sonra CEO onayı.
-Gönderim: "Üretime başvur" düğmesi açılınca (~15 Aralık; 13 Aralık itibarıyla 12 testçi 12 gündür kesintisiz kayıtlı).
+Durum: ChatGPT GM revizyonları uygulandı (13 Aralık), CEO onayı bekliyor.
+Gönderim: "Üretime başvur" düğmesi açılınca (~15 Aralık). Her serbest cevap Play'in yaklaşık 300 karakter sınırına göre yazıldı (hepsi ≤ 290).
 
-İlkeler (13 Aralık ortak kararı):
-- Yalnızca gerçekten yapılmış şeyler yazılır. Planlananlar "planlanan" diye ayrıca belirtilir.
-- Testers Community'nin hazır cevapları kullanılmaz. Ücretli hizmet açıkça yazılır.
-- Bilmediğimiz sayı uydurulmaz (cihaz sayısı, oturum sayısı vb.).
+İlkeler: yalnız yapılmış şeyler; harici testçi bulguları ile kendi testlerimiz ayrı; ücretli hizmet açık; uydurma sayı yok; Testers Community hazır cevapları kullanılmadı.
 
-Cevaplar İngilizce yazılır, her birinin altında Türkçe anlamı vardır.
-
-## Dayanak bilgiler
-
-- Kapalı test: 12 Kasım 2026'da başladı. İlk üretim başvurusu reddedildi (inceleme 30 Kasım: "daha fazla test gerekli"); 14 gün kuralı yeniden başladı.
-- 3 Aralık: ücretli test hizmeti (Testers Community) tutuldu. Testçiler iki Google Grubu üzerinden: stüdyonun kendi grubu ve Testers Community grubu.
-- Testers Community yazılı raporu (13 Aralık): çeşitli cihaz ve Android sürümlerinde çökme veya kritik hata yok; öneriler: mağaza açıklamasında arama kelimeleri (ASO), ilk açılışta tanıtım turu, ana ekranda geri tuşuyla çıkış onayı.
-- Kendi gerçek cihaz denemelerimiz: 6 Aralık (1.1.8, 6/6): satın alma (lisans test kartı), satın almanın geri yüklenmesi, Google yedeğinden ilerlemenin geri gelmesi, renk körü modu, destek adresi, simge. 13 Aralık (1.1.9, 4/4): not metni 2 dilde, BAMF dış bağlantısı, Premium ve ilerleme korunuyor.
-- Kapalı test sırasında yayımlanan sürümler: 1.1.0 → 1.1.9 (versionCode 3 → 12).
-
-## Sorular ve cevaplar
+## Cevaplar (kutulara İngilizce metin yapıştırılır)
 
 ### 1. How did you recruit users for your closed test?
 
-> We started the closed test on 12 November 2026 with a small group of testers we know personally. Our first production application was declined because the app needed more testing, so on 3 December we also hired a paid testing provider (Testers Community). Since then the closed test has run with two Google Groups: our own studio tester group and the provider's tester group.
+```
+We began on 12 Nov with testers we know personally. After our first application was declined for more testing, we hired a paid testing provider (Testers Community) on 3 Dec. Since then two Google Groups take part: our studio's own tester group and the provider's group.
+```
+(269 karakter)
 
-TR: 12 Kasım'da tanıdığımız küçük bir testçi grubuyla başladık. İlk başvuru "daha fazla test" gerekçesiyle reddedilince 3 Aralık'ta ücretli bir test hizmeti de tuttuk. O günden beri test iki Google Grubu ile sürüyor.
+TR: 12 Kasım'da tanıdığımız testçilerle başladık. İlk başvuru 'daha fazla test' gerekçesiyle reddedilince 3 Aralık'ta ücretli test hizmeti tuttuk. O günden beri iki Google Grubu katılıyor: stüdyonun kendi grubu ve hizmetin grubu.
 
 ### 2. How easy was it to recruit testers for your app?
 
-> Seçenek: **Difficult** (Zor)
-
-TR: Gerçekte kolay olmadı: süre bir kez baştan başladı ve ücretli hizmet gerekti.
+Seçenek: **Difficult** (Zor)
 
 ### 3. Describe the engagement you received from testers during your closed test.
 
-> Testers installed the app on a range of Android devices and OS versions and used its main features: browsing the 460 official catalogue questions with translations, taking 33-question mock exams, checking the readiness indicator on the home screen, switching between the four languages, and the Premium purchase flow. The provider delivered a written report, and we repeated the key flows ourselves on a real device after each update (purchase, restoring the purchase after reinstalling, and restoring study progress from a Google backup).
+```
+Provider testers used the app on various Android devices and versions and sent a written report. We ourselves tested purchase, purchase restore after reinstall, backup restore, colour-blind mode and four languages on a real device after recent updates (1.1.8, 1.1.9).
+```
+(267 karakter)
 
-TR: Testçiler uygulamayı farklı cihaz ve Android sürümlerinde kurup ana özellikleri kullandı (sorular ve çeviriler, 33 soruluk deneme sınavları, hazırlık göstergesi, dil değiştirme, Premium satın alma). Hizmet yazılı rapor verdi; biz de her güncellemeden sonra ana akışları gerçek cihazda tekrar denedik.
+TR: Hizmetin testçileri uygulamayı farklı Android cihaz ve sürümlerinde kullanıp yazılı rapor verdi. Satın alma, silip yükleyince geri yükleme, yedekten geri yükleme, renk körü modu ve 4 dili son güncellemelerden (1.1.8, 1.1.9) sonra gerçek cihazda biz test ettik.
 
 ### 4. Provide a summary of the feedback that you received from testers. Include how you collected the feedback.
 
-> We collected feedback in two ways: a written test report from the testing provider, and our own structured test checklists on a real device after each release. The provider found no crashes or critical bugs across the devices and Android versions they used. Their suggestions were: make the store description easier to find in search, add a short walkthrough for first-time users, and confirm before the app closes when the back button is pressed on the home screen. Earlier in the closed test our own testing found a crash at app start (fixed in 1.1.2) and areas where colour contrast could be improved for colour-blind users (fixed in 1.1.1 and 1.1.7).
+```
+Two sources: (1) the provider's written report: no crashes or critical bugs found in their testing; suggestions: better store text, first-launch walkthrough, back-button exit prompt. (2) Our own checks: a start-up crash (fixed in 1.1.2) and low contrast for colour-blind users (fixed).
+```
+(285 karakter)
 
-TR: Geri bildirimi iki yoldan topladık: hizmetin yazılı raporu ve her sürümden sonra gerçek cihazda kendi kontrol listemiz. Hizmet çökme veya kritik hata bulmadı; üç öneri verdi. Testin başında kendi denememizde açılışta çökme (1.1.2'de düzeltildi) ve renk körü kullanıcılar için kontrast sorunları (1.1.1 ve 1.1.7'de düzeltildi) bulduk.
+TR: İki kaynak: (1) hizmetin yazılı raporu: kendi testlerinde çökme veya kritik hata bulunmadı; öneriler: mağaza metni, ilk açılış turu, geri tuşu çıkış uyarısı. (2) Kendi kontrollerimiz: açılış çökmesi (1.1.2'de düzeltildi) ve renk körü kullanıcılar için düşük kontrast (düzeltildi).
 
 ### 5. Who is the intended audience for your app?
 
-> Adults living in Germany who are preparing for the German citizenship test ("Leben in Deutschland" / Einbürgerungstest). The app is available in German, Turkish, English and Arabic, so learners can read each official German question together with a translation in their own language. It is not designed for children.
+```
+Adults in Germany preparing for the Leben in Deutschland test: those taking it in the integration course and those who need it for citizenship (Einbürgerungstest). Each official German question can be read with a Turkish, English or Arabic translation. Not for children.
+```
+(270 karakter)
 
-TR: Almanya'da yaşayan ve vatandaşlık testine hazırlanan yetişkinler. Uygulama 4 dilde; her resmî Almanca soru kullanıcının diliyle birlikte okunabiliyor. Çocuklara yönelik değil.
+TR: Almanya'da Leben in Deutschland testine hazırlanan yetişkinler: testi entegrasyon kursunda girenler ve vatandaşlık için ihtiyaç duyanlar (Einbürgerungstest). Her resmî Almanca soru Türkçe, İngilizce veya Arapça çeviriyle okunabilir. Çocuklara yönelik değil.
 
 ### 6. Describe how your app provides value to the users.
 
-> LiD Koçu contains all 460 questions of the official BAMF question catalogue (300 general and 160 state-specific questions) with original translations and plain-language explanations written for this app. Users can study every question, take mock exams in the same 33-question format as the real test, see a readiness indicator based on their results, and review their mistakes. The questions and translations are free; an optional one-time Premium purchase removes ads and unlocks all explanations and unlimited mock exams. The app clearly states that it is not official and not affiliated with BAMF or any government agency.
+```
+All 460 questions of the official BAMF catalogue (300 general, 160 state) with our own translations and explanations; 33-question mock exams (30 general + 3 state) as in the real test; readiness score; mistake review. Questions are free; one-time Premium removes ads. Not official.
+```
+(281 karakter)
 
-TR: Resmî katalogdaki 460 sorunun tamamı (300 genel + 160 eyalet), uygulama için yazılmış çeviri ve açıklamalarla. Tüm soruları çalışma, gerçek sınavla aynı 33 soruluk deneme, sonuçlara göre hazırlık göstergesi, yanlışları tekrar. Sorular ve çeviriler ücretsiz; tek seferlik Premium isteğe bağlı. Resmî olmadığı açıkça yazılı.
+TR: Resmî BAMF kataloğunun 460 sorusu (300 genel, 160 eyalet), kendi çeviri ve açıklamalarımızla; gerçek sınavdaki gibi 33 soruluk denemeler (30 genel + 3 eyalet); hazırlık puanı; yanlışları tekrar. Sorular ücretsiz; tek seferlik Premium reklamları kaldırır. Resmî değil.
 
 ### 7. How many installs do you expect your app to have in your first year?
 
-> Seçenek: **1,000 – 10,000**
+Seçenek: **1,000 – 10,000**
 
 ### 8. What changes did you make to your app based on what you learned during your closed test?
 
-> During the closed test we released nine updates (1.1.1 to 1.1.9). The main changes were:
-> - Fixed a crash at app start (1.1.2) and added an automatic start-up test to our build pipeline.
-> - Improved accessibility and contrast, including a colour-blind mode (1.1.1, 1.1.7).
-> - Added verification of Google Play purchases and limited device backups to the app's own study data (1.1.3, 1.1.5).
-> - Added an in-app privacy policy link and a support e-mail address (1.1.3, 1.1.8).
-> - Made the "not official" notice clearer: the app is not affiliated with BAMF or any government agency, and the BAMF website link is clearly marked as an external link (1.1.9).
-> - Updated the store screenshots in all four languages.
-> Based on the provider's report, we have planned an improved store description, a short first-launch walkthrough and a back-button exit hint for the next update after launch.
+```
+In-app (1.1.1–1.1.9): fixed a start-up crash and added an automatic start test; colour-blind mode and contrast; Play purchase verification; backup limited to study data; privacy link, support e-mail; clearer not-affiliated-with-BAMF notice. Store: new screenshots in 4 languages.
+```
+(279 karakter)
 
-TR: Test sırasında 9 güncelleme çıkardık: açılış çökmesi düzeltmesi ve otomatik açılış testi; erişilebilirlik ve renk körü modu; satın alma doğrulaması ve yedeğin yalnızca çalışma verisiyle sınırlanması; gizlilik bağlantısı ve destek e-postası; daha açık "resmî değil" notu; 4 dilde yeni mağaza görselleri. Hizmetin önerileri (mağaza açıklaması, tanıtım turu, geri tuşu uyarısı) yayından sonraki ilk güncelleme için planlandı.
-
-> NOT (ASO P1): Mağaza açıklaması başvurudan önce yenilenirse son cümledeki "improved store description" "planned" kısmından çıkarılıp yapılanlar listesine alınır.
+TR: Uygulama içi (1.1.1–1.1.9): açılış çökmesi düzeltildi ve otomatik açılış testi eklendi; renk körü modu ve kontrast; Play satın alma doğrulaması; yedek yalnız çalışma verisiyle sınırlı; gizlilik bağlantısı, destek e-postası; daha açık 'BAMF ile bağlantılı değil' notu. Mağaza: 4 dilde yeni ekran görüntüleri.
 
 ### 9. How did you decide that your app is ready for production?
 
-> The app has been in closed testing since 12 November, and since the first review at least 12 testers have stayed enrolled for 14 days without interruption. The provider's report found no crashes or critical bugs, and our own real-device tests of the latest version passed, including the purchase, purchase restore and backup restore flows. The privacy policy, data safety form, ads consent and the "not official" notice are in place in all four languages.
+```
+Since 12 Nov in closed test; Play Console shows 12+ testers opted in for 14 days. No crashes or critical bugs in the provider's report; the start-up crash was fixed. On real devices purchase, restore and backup passed (1.1.8) and 1.1.9 changes were checked. Privacy policy in 4 languages.
+```
+(288 karakter)
 
-TR: 12 Kasım'dan beri kapalı testte; ilk incelemeden sonra en az 12 testçi 14 gün kesintisiz kaldı. Hizmet çökme ya da kritik hata bulmadı; son sürümün gerçek cihaz denemeleri (satın alma, geri yükleme, yedek) geçti. Gizlilik politikası, veri güvenliği formu, reklam rızası ve "resmî değil" notu 4 dilde hazır.
+TR: 12 Kasım'dan beri kapalı testte; Play Console 14 gündür 12+ testçinin kayıtlı olduğunu gösteriyor. Hizmetin raporunda çökme veya kritik hata yok; açılış çökmesi düzeltildi. Gerçek cihazda satın alma, geri yükleme ve yedek geçti (1.1.8), 1.1.9 değişiklikleri kontrol edildi. Gizlilik politikası 4 dilde.
 
 ### 10. What did you do differently this time?
 
-> After the first review we changed how we test: we added a paid testing provider so that a larger and more varied group of testers used the app continuously for 14 days, we received a written report covering different devices and Android versions, and we tested the purchase and restore flows on a real device after every release. We also released two more updates during this period (1.1.8 and 1.1.9) and refreshed the store listing screenshots.
+```
+After the first review we added a paid testing provider on 3 Dec, received a written report covering different Android devices and versions, did more real-device checks, released 1.1.8 and 1.1.9, updated store screenshots and documented feedback to plan usability improvements.
+```
+(277 karakter)
 
-TR: İlk incelemeden sonra test biçimini değiştirdik: ücretli hizmetle daha geniş ve çeşitli bir grup 14 gün kesintisiz kullandı, farklı cihazları kapsayan yazılı rapor aldık, her sürümden sonra satın alma ve geri yüklemeyi gerçek cihazda denedik. Bu dönemde 2 güncelleme daha çıkardık ve mağaza görsellerini yeniledik.
+TR: İlk incelemeden sonra 3 Aralık'ta ücretli test hizmeti ekledik, farklı Android cihaz ve sürümlerini kapsayan yazılı rapor aldık, ek gerçek cihaz kontrolleri yaptık, 1.1.8 ve 1.1.9'u yayımladık, mağaza görsellerini güncelledik ve kullanılabilirlik iyileştirmelerini planlamak için geri bildirimleri belgeledik.
 
-## Gönderimden önce kontrol (P0 son uyum kontrolü)
+## ChatGPT GM revizyonları ve doğrulama (13 Aralık)
 
-- [ ] Kontrol panelinde "14 gündür kesintisiz kayıtlı" ve "Üretime başvur" düğmesi açık
-- [ ] Veri güvenliği formu güncel (reklam, Analytics, Remote Config; hesap yok)
-- [ ] Gizlilik politikası adresi: https://ttuncaydemirr-beep.github.io/privacy/lid-kocu/
-- [ ] Mağaza açıklaması ve ekran görüntüleri onaylı (4 dil)
-- [ ] İçerik derecelendirmesi, hedef kitle (18+), reklam içerir = Evet
-- [ ] Cevaplar ChatGPT GM ile gözden geçirildi, CEO onayladı
+- S3: Premium satın alma yalnız bizim testimiz olarak yazıldı; 'after each update' yerine 'after recent updates (1.1.8, 1.1.9)'.
+- S4: harici rapor ile kendi bulgularımız ayrıldı; 'çökme yok' raporun kapsamıyla sınırlandı.
+- S5: entegrasyon kursunda LiD testine girenler eklendi; iki kullanım ayrı anlatıldı.
+- S6: kaynak kodla doğrulandı: deneme 30 genel + 3 eyalet (`lib/core/veri.dart`), 460 soru, ücretsiz/Premium ayrımı README ile aynı.
+- S8: uygulama içi ve mağaza değişiklikleri ayrıldı. Teknik ifadeler doğrulandı: imza doğrulama `lib/services/imza_dogrula.dart`; emülatörde açılış testi `.github/workflows/derle.yml`; yedek kuralları AndroidManifest `backup_rules` / `data_extraction_rules`. ASO başvurudan önce biterse eklenir.
+- S9: 'latest version' kaldırıldı (satın alma/geri yükleme 1.1.8'de, 1.1.9'da değişiklikler kontrol edildi); 'veri güvenliği 4 dilde' kaldırıldı, yalnız gizlilik politikası 4 dilde. 14 gün cümlesi yalnız gönderim günü Play Console doğruladıysa kullanılır.
+- S10: ChatGPT GM'nin önerdiği metin kullanıldı (kesintisiz kayıt ≠ kesintisiz kullanım).
+- BAMF içeriği: soru metinleri resmî katalogdan; görselli 43 soruda fotoğraf/arma yerine PDF'teki resmî görsel açıklamaları (README > Veri). Uygulama resmî olmadığını açıkça belirtir.
+
+## Gönderim günü kontrol listesi (P0)
+
+- [ ] Kontrol paneli: "14 gündür kesintisiz kayıtlı" ve "Üretime başvur" düğmesi açık (değilse 9. cevaptaki 14 gün cümlesi kullanılmaz, başvuru beklenir)
+- [ ] Testçiler başvuru incelemesi bitene kadar gruptan çıkmaz
+- [ ] Veri güvenliği formu SDK'larla uyumlu (AdMob, Firebase Analytics, Remote Config; hesap yok; reklam içerir = Evet)
+- [ ] Gizlilik politikası: https://ttuncaydemirr-beep.github.io/privacy/lid-kocu/
+- [ ] Hedef kitle 18+, içerik derecelendirmesi tamam
+- [ ] Her kutu ≤ 300 karakter (Play kabul etmezse Sohbet kısaltır)
+- [ ] CEO onayı
