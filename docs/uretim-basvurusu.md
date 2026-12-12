@@ -1,6 +1,6 @@
 # Üretim erişimi başvurusu – son metin (2. başvuru)
 
-Durum: ChatGPT GM nihai kararı MUTABIK (13 Aralık). CEO onayı bekliyor.
+Durum: ChatGPT GM nihai kararı MUTABIK, CEO onayladı (13 Aralık, PR #23).
 Gönderim: "Üretime başvur" düğmesi açılınca (~15 Aralık). Her serbest cevap Play'in yaklaşık 300 karakter sınırına göre yazıldı (hepsi ≤ 290).
 
 İlkeler: yalnız yapılmış şeyler; harici testçi bulguları ile kendi testlerimiz ayrı; ücretli hizmet açık; uydurma sayı yok; Testers Community hazır cevapları kullanılmadı.
@@ -67,6 +67,15 @@ In-app (1.1.1–1.1.9): fixed a start-up crash and added an automatic start test
 ```
 (279 karakter)
 
+**ASO onaylanırsa kullanılacak 8. cevap** (mağaza metinleri gönderim gününden önce Google'dan onay alırsa; onay yoksa yukarıdaki metin kalır):
+
+```
+In-app (1.1.1–1.1.9): fixed a start-up crash and added an automatic start test; colour-blind mode and contrast; Play purchase verification; backup limited to study data; privacy link, support e-mail; clearer not-affiliated-with-BAMF notice. Store: new screenshots and texts in 4 languages.
+```
+(289 karakter)
+
+TR: … Mağaza: 4 dilde yeni ekran görüntüleri ve metinler.
+
 TR: Uygulama içi (1.1.1–1.1.9): açılış çökmesi düzeltildi ve otomatik açılış testi eklendi; renk körü modu ve kontrast; Play satın alma doğrulaması; yedek yalnız çalışma verisiyle sınırlı; gizlilik bağlantısı, destek e-postası; daha açık 'BAMF ile bağlantılı değil' notu. Mağaza: 4 dilde yeni ekran görüntüleri.
 
 ### 9. How did you decide that your app is ready for production?
@@ -106,4 +115,5 @@ TR: İlk incelemeden sonra 3 Aralık'ta ücretli test hizmeti ekledik, farklı A
 - [ ] Gizlilik politikası: https://ttuncaydemirr-beep.github.io/privacy/lid-kocu/
 - [ ] Hedef kitle 18+, içerik derecelendirmesi tamam
 - [ ] Her kutu ≤ 300 karakter (Play kabul etmezse Sohbet kısaltır)
+- [ ] 8. cevap: Play Console'da mağaza metni onaylı mı? Onaylıysa "ASO onaylanırsa" metni, değilse ilk metin
 - [ ] CEO onayı
