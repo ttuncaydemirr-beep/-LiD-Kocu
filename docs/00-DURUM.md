@@ -1,6 +1,6 @@
 # LiD Koçu – Durum
 
-Son güncelleme: 13 Aralık 2026 (Sohbet – ASO metni CEO onaylı, PR #25; Play Console'a girilecek)
+Son güncelleme: 13 Aralık 2026 (Sohbet – ASO metni Play Console'a girildi, incelemede; başvuru ~15 Aralık)
 
 Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo kökündeki CLAUDE.md.
 
@@ -43,7 +43,7 @@ Yeni proje sohbeti buradan devam eder. Açılış mesajı: "LiD Koçu, docs/00-D
 | 2 | Mağaza görselleri: 4 dilde 3'er ekran görüntüsü + 1'er özellik grafiği (16), 512 px simge (tasarim/lid-kocu-simge-512.png) ve stüdyo sitesi kartı yeni renklerle | Sohbet (ekip) | Orta-büyük | 16 görsel hazır ve bağımsız denetimden geçti (dal sohbet/magaza-gorselleri, tasarim/magaza/play). de/ar yeniden çekildi; LiD PR #12 ve site PR #2 ana dala birleştirildi (5 Aralık), site yayında. tr/en de yeniden çekildi, 16 görsel kesin (PR #13, site PR #3 birleştirildi). Tuncay 5 Aralık'ta 4 dilde Play Console'a yükledi (orkide simge dahil) ve incelemeye gönderdi. 16 görsel + 4. ekran (4 dil, PR #14) Play Console'a yüklendi, incelemede (5 Aralık). Kalan: yalnızca Google onayı |
 | 4 | P0 – Kapalı test şartı: Play Console'da en az 12 testçinin 14 gün kesintisiz katıldığını doğrulamak (7. gün kontrolü yapılmadı) | Tuncay (ekran görüntüsü) + Sohbet | Küçük | Ekranlar: Kapalı test - Alpha > Test kullanıcıları; Kalite > Kapalı test geri bildirimi. Gerekirse kişiye özel hatırlatma e-postası, toplu e-posta yok |
 | 6 | P0 – Üretim başvurusu (~15 Aralık, test şartı doğrulanınca): form gerçek verilerle, dürüst ve özgün yazılır. Testers Community'nin hazır cevapları olduğu gibi kullanılmaz (yapılmamış değişiklikleri ve yapılmamış anketi yapılmış gösteriyor, DE'yi atlıyor). Ücretli hizmet açıkça yazılır; testçilerin kullandığı özellikler, ilk retten sonra neyin değiştiği, gerçek değişiklikler (1.1.5–1.1.9) ve kendi 6/6 telefon denememiz yazılır; yıllık indirme beklentisi 1.000–10.000. Başvuru öncesi son uyum kontrolü | Sohbet taslak → ChatGPT GM ile ortak gözden geçirme → CEO onayı → Tuncay gönderir | Orta, kritik | Raporlar: Testers Community geri bildirim + üretim formu (13 Aralık, sohbette) |
-| 14 | P1 – ASO: mağaza açıklamaları 4 dilde arama kelimeleriyle, her dilde doğal (kelime listesi ChatGPT GM'den; yıllı ifade yalnız katalog o yıl için doğrulanırsa; DE başlık önerisi "Einbürgerungstest – LiD Koçu", 30 karakter sınırı kontrol edilir) | Sohbet | Orta | Metin hazır, ChatGPT GM MUTABIK, CEO onayladı (13 Aralık): docs/magaza-aso.md ve magaza-kaydi.md 1–4. Sırada: Tuncay Play Console'a girer; başvuruyu geciktirirse beklenmez |
+| 14 | P1 – ASO: mağaza açıklamaları 4 dilde arama kelimeleriyle, her dilde doğal (kelime listesi ChatGPT GM'den; yıllı ifade yalnız katalog o yıl için doğrulanırsa; DE başlık önerisi "Einbürgerungstest – LiD Koçu", 30 karakter sınırı kontrol edilir) | Sohbet | Orta | Metin hazır, ChatGPT GM MUTABIK, CEO onayladı (13 Aralık): docs/magaza-aso.md ve magaza-kaydi.md 1–4. Tuncay 13 Aralık'ta Play Console'a girdi, incelemeye gönderdi. Onaylanırsa başvuru 8. cevabına eklenir; başvuruyu geciktirirse beklenmez |
 | 15 | P2 – Üretim onayından sonra 1.2: geri tuşunda "çıkmak için tekrar bas" uyarısı + 2–3 ekranlık atlanabilir tanıtım turu (test raporu önerileri) | Code | Orta | Başvuruya kadar yapılmaz |
 | 7 | Yayın: %20 kademeli, ardından Code sürüm etiketi | Tuncay + Code | Küçük | |
 | 8 | AdMob: uygulamayı mağazaya bağlama, rakip vatandaşlık testi ve dil kursu reklamlarını engelleme | Tuncay, Sohbet adım adım | Küçük | Banner kararının ön şartı |
@@ -72,6 +72,7 @@ Releases: "Deneme APK" ön sürümü (LiD-Kocu-deneme.apk) ve deneme-apk etiketi
 
 | Tarih | Kim | Ne |
 |---|---|---|
+| 2026-12-13 | Tuncay | ASO metinleri 4 dilde Play Console'a girildi, incelemeye gönderildi |
 | 2026-12-13 | Sohbet + ChatGPT GM + Tuncay | ASO: 4 dilde kısa ve tam açıklama yenilendi (iki sınav ayrı, 17 yalnız geçme eşiği, gösterge garanti değil, internetsiz kapsam sınırlı, TTS açık; 15 eşiği doğrulanmadığı için yok; başlıklar aynı). ChatGPT GM küçük revizyonlarla MUTABIK, CEO onayladı, PR #25 |
 | 2026-12-13 | Tuncay | Başvuru metnini onayladı, PR #23 birleştirildi (docs/uretim-basvurusu.md). Sırada: düğme açılınca (~15 Aralık) P0 kontrol listesi, sonra Tuncay formu gönderir |
 | 2026-12-13 | Sohbet + ChatGPT GM | Başvuru metni revize edildi (300 karakter sınırı, harici/kendi test ayrımı, 9–10. sorular düzeltildi); ChatGPT GM nihai kararı MUTABIK. BAMF kullanım hakkı: katalog EinbTestV Anlage 1, § 5 Abs. 1 UrhG resmî eser (avukat teyidi yok). Gönderim şartları: Play Console 14 gün doğrulaması, testçiler korunur, P0 listesi, CEO onayı |
