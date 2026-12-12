@@ -1,6 +1,6 @@
 # LiD Koçu – Durum
 
-Son güncelleme: 13 Aralık 2026 (Sohbet – ASO metni Play Console'a girildi, incelemede; başvuru ~15 Aralık)
+Son güncelleme: 13 Aralık 2026 (Sohbet – başvuru belgesine ASO'lu 8. cevap seçeneği eklendi, PR bekliyor; başvuru ~15 Aralık)
 
 Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo kökündeki CLAUDE.md.
 
@@ -72,6 +72,7 @@ Releases: "Deneme APK" ön sürümü (LiD-Kocu-deneme.apk) ve deneme-apk etiketi
 
 | Tarih | Kim | Ne |
 |---|---|---|
+| 2026-12-13 | Sohbet | Başvuru belgesi hazırlığı (dal sohbet/basvuru-hazirlik): bütün cevaplar yeniden sayıldı (hepsi ≤ 289 karakter); ASO onaylanırsa kullanılacak 8. cevap (289 karakter) ve P0 listesine 'mağaza metni onaylı mı' maddesi eklendi; eski 'CEO onayı bekliyor' satırı düzeltildi. Birleştirme onayı bekliyor |
 | 2026-12-13 | Tuncay | ASO metinleri 4 dilde Play Console'a girildi, incelemeye gönderildi |
 | 2026-12-13 | Sohbet + ChatGPT GM + Tuncay | ASO: 4 dilde kısa ve tam açıklama yenilendi (iki sınav ayrı, 17 yalnız geçme eşiği, gösterge garanti değil, internetsiz kapsam sınırlı, TTS açık; 15 eşiği doğrulanmadığı için yok; başlıklar aynı). ChatGPT GM küçük revizyonlarla MUTABIK, CEO onayladı, PR #25 |
 | 2026-12-13 | Tuncay | Başvuru metnini onayladı, PR #23 birleştirildi (docs/uretim-basvurusu.md). Sırada: düğme açılınca (~15 Aralık) P0 kontrol listesi, sonra Tuncay formu gönderir |
