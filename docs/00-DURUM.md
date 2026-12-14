@@ -1,6 +1,6 @@
 # LiD Koçu – Durum
 
-Son güncelleme: 14 Aralık 2026 (Sohbet – "Üretime başvur" düğmesi açıldı, 3 şart da tamam; form gönderimi Tuncay'da)
+Son güncelleme: 14 Aralık 2026 (Sohbet – üretim başvurusu gönderildi, Google incelemesi bekleniyor)
 
 Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo kökündeki CLAUDE.md.
 
@@ -16,7 +16,7 @@ Yeni proje sohbeti buradan devam eder. Açılış mesajı: "LiD Koçu, docs/00-D
 | Konu | Durum |
 |---|---|
 | Depodaki son sürüm | 1.1.9+12 (versionCode 12) – Orkide (1.1.6) + renk körü Kiremit (1.1.7) + destek e-postası (1.1.8) + "BAMF ile bağlantılı değildir" notu (1.1.9) |
-| Play'deki durum | Kapalı test. 29 Kasım'da üretim başvurusu yapıldı; Google 1 Aralık'ta reddetti ("test yetersiz") ve 14 gün daha kapalı test istedi. Yeni 14 gün ~1 Aralık'ta başladı, ~15 Aralık'ta dolar |
+| Play'deki durum | Kapalı test. 14 Aralık'ta 2. üretim başvurusu gönderildi, inceleme bekleniyor. 29 Kasım'da üretim başvurusu yapıldı; Google 1 Aralık'ta reddetti ("test yetersiz") ve 14 gün daha kapalı test istedi. Yeni 14 gün ~1 Aralık'ta başladı, ~15 Aralık'ta dolar |
 | Play'e yüklenmiş son sürüm | 1.1.9 (12): kapalı test kanalında etkin (Tuncay, 13 Aralık) |
 | Testçiler | "Test Ekibimiz" listesi 34 kişi; 1 Aralık'ta her birine ayrı test ricası e-postası gönderildi (haftada 2-3 açma, 1 deneme sınavı, "Geri bildirim gönder"). 3 Aralık'ta Tuncay ücretli test ekibi tuttu; ekip listeye eklendi ve İngilizce görev metni iletildi (3 Aralık, Tuncay doğruladı) |
 | Mağaza kaydı | İletişim e-postası destek@demirgamesstudio.com; 4 dilde tam açıklamanın iletişim satırı 3 Aralık'ta değiştirildi (incelemede). Mağaza görselleri hâlâ eski sarı-mavi (kurala aykırı, 2. madde) |
@@ -72,6 +72,7 @@ Releases: "Deneme APK" ön sürümü (LiD-Kocu-deneme.apk) ve deneme-apk etiketi
 
 | Tarih | Kim | Ne |
 |---|---|---|
+| 2026-12-14 | Tuncay | 2. üretim başvurusu gönderildi (docs/uretim-basvurusu.md metni; 8. cevapta mağaza metni yayınlandığı için 'and texts' hali; 2: Difficult, 7: 1.000–10.000). Sırada: Google cevabı; onaylanırsa %20 kademeli yayın + Code sürüm etiketi; testçiler inceleme bitene kadar grupta kalır |
 | 2026-12-14 | Tuncay + Sohbet | Kontrol paneli: 3 şartın üçü de tamam (12+ testçi, inceleme tarihinden itibaren 14 gün), "Üretime başvur" düğmesi açık. P0: gizlilik sayfası açılıyor (4 dil, AdMob/Firebase anılıyor, destek adresi doğru); SDK değişmediği için veri güvenliği formu 28 Kasım kontrolüyle uyumlu; karakterler ≤ 289. Kalan: 8. cevap seçimi (mağaza metni onayı), Tuncay formu gönderir |
 | 2026-12-13 | Sohbet | Başvuru belgesi hazırlığı (dal sohbet/basvuru-hazirlik): bütün cevaplar yeniden sayıldı (hepsi ≤ 289 karakter); ASO onaylanırsa kullanılacak 8. cevap (289 karakter) ve P0 listesine 'mağaza metni onaylı mı' maddesi eklendi; eski 'CEO onayı bekliyor' satırı düzeltildi. Birleştirme onayı bekliyor |
 | 2026-12-13 | Tuncay | ASO metinleri 4 dilde Play Console'a girildi, incelemeye gönderildi |
