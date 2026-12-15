@@ -1,6 +1,6 @@
 # LiD Koçu – Durum
 
-Son güncelleme: 15 Aralık 2026 (Sohbet – üretim erişimi onaylandı; ilk üretim sürümü 1.1.9 (12) Tuncay'da)
+Son güncelleme: 16 Aralık 2026 (Sohbet – LiD Koçu 1.1.9 (12) Google Play'de yayında)
 
 Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo kökündeki CLAUDE.md.
 
@@ -16,7 +16,7 @@ Yeni proje sohbeti buradan devam eder. Açılış mesajı: "LiD Koçu, docs/00-D
 | Konu | Durum |
 |---|---|
 | Depodaki son sürüm | 1.1.9+12 (versionCode 12) – Orkide (1.1.6) + renk körü Kiremit (1.1.7) + destek e-postası (1.1.8) + "BAMF ile bağlantılı değildir" notu (1.1.9) |
-| Play'deki durum | Kapalı test. 14 Aralık'ta 2. üretim başvurusu gönderildi, inceleme bekleniyor. 29 Kasım'da üretim başvurusu yapıldı; Google 1 Aralık'ta reddetti ("test yetersiz") ve 14 gün daha kapalı test istedi. Yeni 14 gün ~1 Aralık'ta başladı, ~15 Aralık'ta dolar |
+| Play'deki durum | **Yayında (16 Aralık 2026), 1.1.9 (12), %100** (ilk yayında kademeli açma yok). Önceki: Kapalı test. 14 Aralık'ta 2. üretim başvurusu gönderildi, inceleme bekleniyor. 29 Kasım'da üretim başvurusu yapıldı; Google 1 Aralık'ta reddetti ("test yetersiz") ve 14 gün daha kapalı test istedi. Yeni 14 gün ~1 Aralık'ta başladı, ~15 Aralık'ta dolar |
 | Play'e yüklenmiş son sürüm | 1.1.9 (12): kapalı test kanalında etkin (Tuncay, 13 Aralık) |
 | Testçiler | "Test Ekibimiz" listesi 34 kişi; 1 Aralık'ta her birine ayrı test ricası e-postası gönderildi (haftada 2-3 açma, 1 deneme sınavı, "Geri bildirim gönder"). 3 Aralık'ta Tuncay ücretli test ekibi tuttu; ekip listeye eklendi ve İngilizce görev metni iletildi (3 Aralık, Tuncay doğruladı) |
 | Mağaza kaydı | İletişim e-postası destek@demirgamesstudio.com; 4 dilde tam açıklamanın iletişim satırı 3 Aralık'ta değiştirildi (incelemede). Mağaza görselleri hâlâ eski sarı-mavi (kurala aykırı, 2. madde) |
@@ -72,6 +72,7 @@ Releases: "Deneme APK" ön sürümü (LiD-Kocu-deneme.apk) ve deneme-apk etiketi
 
 | Tarih | Kim | Ne |
 |---|---|---|
+| 2026-12-16 | Tuncay + Sohbet | LiD Koçu 1.1.9 (12) yayında; mağaza sayfası açılıyor (Demir Games Studio, yükle düğmesi, 'Contains ads', 'In-app purchases'). Sırada: Code v1.1.9 etiketi; AdMob mağaza bağlantısı + rakip reklam engeli (Tuncay, Sohbet adım adım); ilk yayın e-postası (her alıcıya ayrı); ilk günlerde Android vitals ve yorum takibi; sonra 13. iş (AdMob kimlikleri Secrets'a) ve 1.2 (%20 kademeli) |
 | 2026-12-15 | Tuncay + Sohbet | Google üretim erişimini onayladı. İlk üretim sürümü: kapalı testteki 1.1.9 (12) kitaplıktan eklenir, 4 dilde sürüm notu. Not: Google ilk yayında kademeli açmaya izin vermiyor (yalnız güncellemelerde), bu yüzden ilk yayın %100; %20 kuralı ilk güncellemeden itibaren uygulanır. Yayından sonra: Code v1.1.9 etiketi, AdMob mağaza bağlantısı, ilk yayın e-postası (her alıcıya ayrı) |
 | 2026-12-14 | Tuncay | 2. üretim başvurusu gönderildi (docs/uretim-basvurusu.md metni; 8. cevapta mağaza metni yayınlandığı için 'and texts' hali; 2: Difficult, 7: 1.000–10.000). Sırada: Google cevabı; onaylanırsa %20 kademeli yayın + Code sürüm etiketi; testçiler inceleme bitene kadar grupta kalır |
 | 2026-12-14 | Tuncay + Sohbet | Kontrol paneli: 3 şartın üçü de tamam (12+ testçi, inceleme tarihinden itibaren 14 gün), "Üretime başvur" düğmesi açık. P0: gizlilik sayfası açılıyor (4 dil, AdMob/Firebase anılıyor, destek adresi doğru); SDK değişmediği için veri güvenliği formu 28 Kasım kontrolüyle uyumlu; karakterler ≤ 289. Kalan: 8. cevap seçimi (mağaza metni onayı), Tuncay formu gönderir |
