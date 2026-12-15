@@ -1,6 +1,6 @@
 # LiD Koçu – Durum
 
-Son güncelleme: 14 Aralık 2026 (Sohbet – üretim başvurusu gönderildi, Google incelemesi bekleniyor)
+Son güncelleme: 15 Aralık 2026 (Sohbet – üretim erişimi onaylandı; ilk üretim sürümü 1.1.9 (12) Tuncay'da)
 
 Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo kökündeki CLAUDE.md.
 
@@ -72,6 +72,7 @@ Releases: "Deneme APK" ön sürümü (LiD-Kocu-deneme.apk) ve deneme-apk etiketi
 
 | Tarih | Kim | Ne |
 |---|---|---|
+| 2026-12-15 | Tuncay + Sohbet | Google üretim erişimini onayladı. İlk üretim sürümü: kapalı testteki 1.1.9 (12) kitaplıktan eklenir, 4 dilde sürüm notu. Not: Google ilk yayında kademeli açmaya izin vermiyor (yalnız güncellemelerde), bu yüzden ilk yayın %100; %20 kuralı ilk güncellemeden itibaren uygulanır. Yayından sonra: Code v1.1.9 etiketi, AdMob mağaza bağlantısı, ilk yayın e-postası (her alıcıya ayrı) |
 | 2026-12-14 | Tuncay | 2. üretim başvurusu gönderildi (docs/uretim-basvurusu.md metni; 8. cevapta mağaza metni yayınlandığı için 'and texts' hali; 2: Difficult, 7: 1.000–10.000). Sırada: Google cevabı; onaylanırsa %20 kademeli yayın + Code sürüm etiketi; testçiler inceleme bitene kadar grupta kalır |
 | 2026-12-14 | Tuncay + Sohbet | Kontrol paneli: 3 şartın üçü de tamam (12+ testçi, inceleme tarihinden itibaren 14 gün), "Üretime başvur" düğmesi açık. P0: gizlilik sayfası açılıyor (4 dil, AdMob/Firebase anılıyor, destek adresi doğru); SDK değişmediği için veri güvenliği formu 28 Kasım kontrolüyle uyumlu; karakterler ≤ 289. Kalan: 8. cevap seçimi (mağaza metni onayı), Tuncay formu gönderir |
 | 2026-12-13 | Sohbet | Başvuru belgesi hazırlığı (dal sohbet/basvuru-hazirlik): bütün cevaplar yeniden sayıldı (hepsi ≤ 289 karakter); ASO onaylanırsa kullanılacak 8. cevap (289 karakter) ve P0 listesine 'mağaza metni onaylı mı' maddesi eklendi; eski 'CEO onayı bekliyor' satırı düzeltildi. Birleştirme onayı bekliyor |
