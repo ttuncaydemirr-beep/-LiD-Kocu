@@ -1,6 +1,6 @@
 # LiD Koçu – Durum
 
-Son güncelleme: 16 Aralık 2026 (Sohbet – LiD Koçu 1.1.9 (12) Google Play'de yayında)
+Son güncelleme: 16 Aralık 2026 (Code – v1.1.9 etiketi için kayıt belirlendi, etiketi Tuncay koyacak)
 
 Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo kökündeki CLAUDE.md.
 
@@ -27,7 +27,7 @@ Yeni proje sohbeti buradan devam eder. Açılış mesajı: "LiD Koçu, docs/00-D
 | AdMob | Gerçek kimlikler girildi (12 Kasım). Uygulama yayınlanınca mağazaya bağlanacak |
 | Firebase | Analytics + Remote Config (%50 reklamsız kontrol grubu). Crashlytics yok. Storage/Firestore yok, ücretsiz plan. API anahtarı kısıtlı |
 | Satın alma imza doğrulaması | 1.1.5'ten beri kodda; 6 Aralık'ta 1.1.8 ile telefonda test kartıyla denendi, çalışıyor |
-| Sürüm etiketleri | Yok. 1.1.5–1.1.7 hiç yayınlanmadı; yayınlanan ilk sürüm etiketlenecek |
+| Sürüm etiketleri | v1.1.9 → `d646311` (PR #17 birleştirmesi; Play'deki AAB, Actions çalışması 48409859881, bu kayıttan derlendi; sonraki main kayıtları yalnız docs/web). Code oturumu etiket yazamıyor (GitHub izin vermiyor); etiketi Tuncay GitHub sitesinden koyacak, konunca bu satır "konuldu" diye güncellenir |
 | Dal koruması (main) | Açık (ruleset "main-koruma": silme ve force push engelli). Yalnızca DURUM.md doğrudan main'e gidebilir |
 
 ## Süren işler
@@ -72,6 +72,7 @@ Releases: "Deneme APK" ön sürümü (LiD-Kocu-deneme.apk) ve deneme-apk etiketi
 
 | Tarih | Kim | Ne |
 |---|---|---|
+| 2026-12-16 | Code | 1.1.9 (12) yayında (Tuncay, ilk yayın %100; Play ilk üretim sürümünde kademeli açmaya izin vermez). v1.1.9 etiketi için kayıt doğrulandı: `d6463113f9bda23b61162c74bffc7a5de3398ab6` (PR #17 birleştirmesi, sürüm 1.1.9+12, AAB'yi üreten Actions çalışması 48409859881). Etiket bu oturumdan konamadı (git push ve API 403); Tuncay'a site üzerinden adımlar verildi |
 | 2026-12-16 | Tuncay + Sohbet | LiD Koçu 1.1.9 (12) yayında; mağaza sayfası açılıyor (Demir Games Studio, yükle düğmesi, 'Contains ads', 'In-app purchases'). Sırada: Code v1.1.9 etiketi; AdMob mağaza bağlantısı + rakip reklam engeli (Tuncay, Sohbet adım adım); ilk yayın e-postası (her alıcıya ayrı); ilk günlerde Android vitals ve yorum takibi; sonra 13. iş (AdMob kimlikleri Secrets'a) ve 1.2 (%20 kademeli) |
 | 2026-12-15 | Tuncay + Sohbet | Google üretim erişimini onayladı. İlk üretim sürümü: kapalı testteki 1.1.9 (12) kitaplıktan eklenir, 4 dilde sürüm notu. Not: Google ilk yayında kademeli açmaya izin vermiyor (yalnız güncellemelerde), bu yüzden ilk yayın %100; %20 kuralı ilk güncellemeden itibaren uygulanır. Yayından sonra: Code v1.1.9 etiketi, AdMob mağaza bağlantısı, ilk yayın e-postası (her alıcıya ayrı) |
 | 2026-12-14 | Tuncay | 2. üretim başvurusu gönderildi (docs/uretim-basvurusu.md metni; 8. cevapta mağaza metni yayınlandığı için 'and texts' hali; 2: Difficult, 7: 1.000–10.000). Sırada: Google cevabı; onaylanırsa %20 kademeli yayın + Code sürüm etiketi; testçiler inceleme bitene kadar grupta kalır |
