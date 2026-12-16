@@ -1,6 +1,6 @@
 # LiD Koçu – Durum
 
-Son güncelleme: 16 Aralık 2026 (Code – v1.1.9 etiketi konuldu ve doğrulandı)
+Son güncelleme: 16 Aralık 2026 (Sohbet – AdMob mağazaya bağlandı, rakip reklam engeli yapıldı)
 
 Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo kökündeki CLAUDE.md.
 
@@ -24,7 +24,7 @@ Yeni proje sohbeti buradan devam eder. Açılış mesajı: "LiD Koçu, docs/00-D
 | Veri güvenliği formu | 28 Kasım'da Code'un envanteriyle karşılaştırıldı, uyumlu; değişiklik gerekmedi |
 | Diller | Türkçe, İngilizce, Almanca, Arapça |
 | Gelir modeli | Tek seferlik Premium (`premium`, reklamsız) + AdMob: isteğe bağlı ödüllü, sınav sonu geçiş, ana sayfa banner'ı (yalnız ücretsiz kullanıcı) |
-| AdMob | Gerçek kimlikler girildi (12 Kasım). Uygulama yayınlanınca mağazaya bağlanacak |
+| AdMob | Gerçek kimlikler girildi (12 Kasım). 16 Aralık: Google Play'e bağlandı, doğrulandı, onay durumu 'Hazırlanıyor'. Uygulama yükleme reklamı engeli: 'Einbürgerungstest' ve 'Leben in Deutschland' aramalarındaki tüm Google Play uygulamaları + 'Deutsch lernen'in ~%75'i; 500 engel sınırı doldu |
 | Firebase | Analytics + Remote Config (%50 reklamsız kontrol grubu). Crashlytics yok. Storage/Firestore yok, ücretsiz plan. API anahtarı kısıtlı |
 | Satın alma imza doğrulaması | 1.1.5'ten beri kodda; 6 Aralık'ta 1.1.8 ile telefonda test kartıyla denendi, çalışıyor |
 | Sürüm etiketleri | v1.1.9 → `d646311` konuldu (16.12.2026, Tuncay GitHub sitesinden yayın sayfasıyla; Code doğruladı: etiket `d6463113f9bda23b61162c74bffc7a5de3398ab6` kaydında, Play'deki AAB bu kayıttan derlendi, Actions 48409859881). Code oturumu etiket yazamıyor; sonraki etiketler de aynı yolla konur: kayda geçici dal aç → yayın sayfasında o dalı hedef seç → dalı sil |
@@ -74,6 +74,7 @@ Releases: "Deneme APK" ön sürümü (LiD-Kocu-deneme.apk) ve deneme-apk etiketi
 |---|---|---|
 | 2026-12-16 | Code | v1.1.9 etiketi konuldu (Tuncay, geçici `etiket-v1.1.9` dalı üzerinden GitHub yayın sayfası) ve doğrulandı: `refs/tags/v1.1.9` → `d6463113f9bda23b61162c74bffc7a5de3398ab6`. Geçici dal `etiket-v1.1.9` silinebilir (Tuncay) |
 | 2026-12-16 | Code | 1.1.9 (12) yayında (Tuncay, ilk yayın %100; Play ilk üretim sürümünde kademeli açmaya izin vermez). v1.1.9 etiketi için kayıt doğrulandı: `d6463113f9bda23b61162c74bffc7a5de3398ab6` (PR #17 birleştirmesi, sürüm 1.1.9+12, AAB'yi üreten Actions çalışması 48409859881). Etiket bu oturumdan konamadı (git push ve API 403); Tuncay'a site üzerinden adımlar verildi |
+| 2026-12-16 | Tuncay | AdMob: uygulama Google Play'e bağlandı (doğrulandı, onay 'Hazırlanıyor'); rakip uygulama yükleme reklamları engellendi, 500 sınırı doldu. 8. iş kapandı. Ölçüm: 2–4 hafta sonra reklam geliri düşükse 'Deutsch lernen' engelleri gözden geçirilir |
 | 2026-12-16 | Tuncay | Karar: ilk yayın e-postası gönderilmeyecek (9. iş kapandı). AdMob adımları verildi: mağazaya bağlama + rakip vatandaşlık testi ve dil kursu uygulama reklamlarının engellenmesi |
 | 2026-12-16 | Tuncay + Sohbet | LiD Koçu 1.1.9 (12) yayında; mağaza sayfası açılıyor (Demir Games Studio, yükle düğmesi, 'Contains ads', 'In-app purchases'). Sırada: Code v1.1.9 etiketi; AdMob mağaza bağlantısı + rakip reklam engeli (Tuncay, Sohbet adım adım); ilk yayın e-postası (her alıcıya ayrı); ilk günlerde Android vitals ve yorum takibi; sonra 13. iş (AdMob kimlikleri Secrets'a) ve 1.2 (%20 kademeli) |
 | 2026-12-15 | Tuncay + Sohbet | Google üretim erişimini onayladı. İlk üretim sürümü: kapalı testteki 1.1.9 (12) kitaplıktan eklenir, 4 dilde sürüm notu. Not: Google ilk yayında kademeli açmaya izin vermiyor (yalnız güncellemelerde), bu yüzden ilk yayın %100; %20 kuralı ilk güncellemeden itibaren uygulanır. Yayından sonra: Code v1.1.9 etiketi, AdMob mağaza bağlantısı, ilk yayın e-postası (her alıcıya ayrı) |
