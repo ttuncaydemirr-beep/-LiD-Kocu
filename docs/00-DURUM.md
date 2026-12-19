@@ -1,6 +1,6 @@
 # LiD Koçu – Durum
 
-Son güncelleme: 16 Aralık 2026 (Sohbet – AdMob mağazaya bağlandı, rakip reklam engeli yapıldı)
+Son güncelleme: 19 Aralık 2026 (Sohbet – yayın sonrası devir notu; kod dondurma kalktı)
 
 Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo kökündeki CLAUDE.md.
 
@@ -8,7 +8,7 @@ Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo k�
 
 Yeni proje sohbeti buradan devam eder. Açılış mesajı: "LiD Koçu, docs/00-DURUM.md'yi oku ve devam et."
 - Açık dal / onay bekleyen birleştirme: yok (LiD PR #19 ve site PR #4, 10 Aralık'ta birleşti). Açık PR'lar yalnızca Dependabot #4–#8 (birleştirilmeyecek; 12. maddede ayrı iş).
-- **Kod dondurma (13 Aralık, CEO onayı):** üretim başvurusuna kadar yeni uygulama sürümü yok. İstisna 1.1.9 (12): uyum düzeltmesi, kapalı teste yüklenir.
+- **Yayın sonrası devir (19 Aralık):** 1.1.9 (12) 16 Aralık'tan beri yayında, v1.1.9 etiketi konuldu, AdMob bağlandı. Kod dondurma kalktı. Önerilen sıra: (a) 13. iş AdMob kimlikleri Secrets'a (Code), (b) 1.2: geri tuşu uyarısı + tanıtım turu + 'Bizi değerlendir' (Code, %20 kademeli yayın), (c) 10. iş Dependabot. Geçici 'etiket-v1.1.9' dalı Tuncay'ca silinecek. Ölçüm: AdMob 2–4 hafta sonra, Android vitals ve yorumlar ilk haftalarda.
 - Görsel önizleme sayfası (orkide ve kiremit seçenekleri): https://claude.ai/artifact/Ku7w7GSnQaHLQACzEc6xXV
 
 ## Şu anki durum
