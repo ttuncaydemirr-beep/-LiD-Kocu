@@ -131,10 +131,17 @@ void main() {
 
   group('analytics rizasi (Consent Mode v2)', () {
     const ret = AnalyticsRizasi.hepsiRed;
-    const onay = AnalyticsRizasi.hepsiOnay;
+    const onay = AnalyticsRizasi(
+      analyticsStorage: true,
+      adStorage: true,
+      adUserData: true,
+      adPersonalization: true,
+    );
 
-    test('riza gerekmiyorsa hepsi granted', () {
-      expect(analyticsRizasi(durum: RizaDurumu.gerekmiyor, tcfAmaclar: null, premium: false), onay);
+    test('riza gerekmiyorsa (Türkiye dahil) reklam kisisellestirme denied, digerleri granted', () {
+      final r = analyticsRizasi(durum: RizaDurumu.gerekmiyor, tcfAmaclar: null, premium: false);
+      expect(r, const AnalyticsRizasi(analyticsStorage: true, adStorage: true, adUserData: true));
+      expect(r.adPersonalization, isFalse);
     });
 
     test('riza gerekli/bilinmiyor ise hepsi denied', () {
