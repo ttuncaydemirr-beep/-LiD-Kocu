@@ -7,6 +7,7 @@ import '../services/reklam.dart';
 import '../services/reklam_karar.dart' show OdulluSonuc, odulluMesaji;
 import 'durum.dart';
 import 'tema.dart';
+import '../services/ad_personalization.dart';
 
 /// Banner'ın üstünde bırakılan boşluk (en az 24 dp; üstteki sütun aralığına ek olarak).
 const double bannerUstBosluk = 24;
@@ -34,7 +35,7 @@ class _ReklamBannerDurumu extends State<ReklamBanner> {
     final ad = BannerAd(
       adUnitId: id,
       size: boyut,
-      request: const AdRequest(),
+      request: AdPersonalization.request(),
       listener: BannerAdListener(
         onAdLoaded: (a) {
           if (!mounted) {
