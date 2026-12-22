@@ -1,6 +1,6 @@
 # LiD Koçu – Durum
 
-Son güncelleme: 22 Aralık 2026 (Genel Müdür – 1.1.10+13 kişiselleştirilmemiş reklam ana dalda; kapalı test yüklemesi yetki eksikliğinde durdu)
+Son güncelleme: 22 Aralık 2026 (Genel Müdür – 1.1.10+13 kişiselleştirilmemiş reklam ana dalda; kapalı teste yüklendi)
 
 Bu dosyayı her oturumun başında oku, iş bitince güncelle. Kurallar: depo kökündeki CLAUDE.md.
 
@@ -17,7 +17,7 @@ Yeni proje sohbeti buradan devam eder. Açılış mesajı: "LiD Koçu, docs/00-D
 |---|---|
 | Depodaki son sürüm | **1.1.10+13 (versionCode 13)**, 22 Aralık: izin formu çıkmayan ülkelerde (Türkiye dahil) reklam ve Analytics sinyali kişiselleştirilmez. Dal `claude/npa`, CEO "birleştir" dedi; CI yeşil (https://github.com/ttuncaydemirr-beep/-LiD-Kocu/actions/runs/50922210709), bağımsız denetim uygun, telefonda denenmeli. Play'e yüklenmedi; sırada CEO yayın onayı, ilk aşama en fazla %20. Önceki: 1.1.9+12 (versionCode 12) – Orkide (1.1.6) + renk körü Kiremit (1.1.7) + destek e-postası (1.1.8) + "BAMF ile bağlantılı değildir" notu (1.1.9) |
 | Play'deki durum | **Yayında (16 Aralık 2026), 1.1.9 (12), %100** (ilk yayında kademeli açma yok). Önceki: Kapalı test. 14 Aralık'ta 2. üretim başvurusu gönderildi, inceleme bekleniyor. 29 Kasım'da üretim başvurusu yapıldı; Google 1 Aralık'ta reddetti ("test yetersiz") ve 14 gün daha kapalı test istedi. Yeni 14 gün ~1 Aralık'ta başladı, ~15 Aralık'ta dolar |
-| 1.1.10 kapalı test yüklemesi | 22 Aralık, CEO "yükle" dedi. Yükleme adımı `claude/play-yukleme` dalında (birleşmedi). Çalışma #141 son adımda 403 verdi: hizmet hesabının LiD Koçu için test kanalına yayınlama izni yok. Play'de değişiklik olmadı. Sırada: CEO izin onayı, sonra `play` işini yeniden çalıştırmak (https://github.com/ttuncaydemirr-beep/-LiD-Kocu/actions/runs/50995869651) |
+| 1.1.10 kapalı test yüklemesi | 22 Aralık 11:31: 1.1.10 (13) Alpha kanalına yüklendi, Google ön kontrolünde. CEO onayıyla `play-upload` hesabına yalnız LiD Koçu için "test kanallarına yayınlama" izni verildi (üretim izni yok). Yükleme adımı `claude/play-yukleme` dalında, "birleştir" onayı bekliyor. Üretim 1.1.9 (12). Sırada: telefonda deneme, sonra üretim için ayrı onay (https://github.com/ttuncaydemirr-beep/-LiD-Kocu/actions/runs/50995869651) |
 | Play'e yüklenmiş son sürüm | 1.1.9 (12): kapalı test kanalında etkin (Tuncay, 13 Aralık) |
 | Testçiler | "Test Ekibimiz" listesi 34 kişi; 1 Aralık'ta her birine ayrı test ricası e-postası gönderildi (haftada 2-3 açma, 1 deneme sınavı, "Geri bildirim gönder"). 3 Aralık'ta Tuncay ücretli test ekibi tuttu; ekip listeye eklendi ve İngilizce görev metni iletildi (3 Aralık, Tuncay doğruladı) |
 | Mağaza kaydı | İletişim e-postası destek@demirgamesstudio.com; 4 dilde tam açıklamanın iletişim satırı 3 Aralık'ta değiştirildi (incelemede). Mağaza görselleri hâlâ eski sarı-mavi (kurala aykırı, 2. madde) |
