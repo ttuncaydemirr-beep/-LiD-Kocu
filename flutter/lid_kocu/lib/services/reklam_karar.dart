@@ -142,8 +142,9 @@ class AnalyticsRizasi {
   });
 
   static const AnalyticsRizasi hepsiRed = AnalyticsRizasi();
-  static const AnalyticsRizasi hepsiOnay =
-      AnalyticsRizasi(analyticsStorage: true, adStorage: true, adUserData: true, adPersonalization: true);
+
+  /// UMP formu olmayan ülkeler (Türkiye dahil): ölçüm açık, reklam kişiselleştirme kapalı.
+  static const AnalyticsRizasi kisiselsiz = AnalyticsRizasi(analyticsStorage: true, adStorage: true, adUserData: true);
 
   @override
   bool operator ==(Object other) =>
@@ -166,7 +167,7 @@ bool tcfAmacOnayli(String? amaclar, int no) =>
     amaclar != null && no >= 1 && amaclar.length >= no && amaclar[no - 1] == '1';
 
 /// UMP sonucuna göre Analytics rızası.
-///  - Rıza gerekmiyor (AEA dışı): hepsi granted. Premium'da yalnızca analytics_storage (reklam yok).
+///  - Rıza gerekmiyor (AEA dışı): ad_personalization hariç granted (açık rıza alınmadı). Premium'da yalnızca analytics_storage (reklam yok).
 ///  - Rıza alındı: TCF amaçları — 1: analytics_storage + ad_storage, 3 ve 4: ad_personalization, 7: ad_user_data.
 ///  - Gerekli ama alınmadı veya bilinmiyor (bölge bilinmiyor): hepsi denied.
 AnalyticsRizasi analyticsRizasi({
@@ -176,7 +177,7 @@ AnalyticsRizasi analyticsRizasi({
 }) {
   switch (durum) {
     case RizaDurumu.gerekmiyor:
-      return premium ? const AnalyticsRizasi(analyticsStorage: true) : AnalyticsRizasi.hepsiOnay;
+      return premium ? const AnalyticsRizasi(analyticsStorage: true) : AnalyticsRizasi.kisiselsiz;
     case RizaDurumu.alindi:
       final a1 = tcfAmacOnayli(tcfAmaclar, 1);
       return AnalyticsRizasi(

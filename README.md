@@ -73,6 +73,10 @@ saarland-4, brandenburg-1) resmî BAMF test merkezinde kontrol edildi, hepsi do�
 kapalı test sürümünde gerçek telefonda denendi, Premium açıldı. Mağaza kaydı 4 dilde hazır.
 
 ## Sürüm notları
+**1.1.10+13 (22.12.2026)**
+- Google izin formunun çıkmadığı ülkelerde (Türkiye dahil) reklam istekleri kişiselleştirilmez
+  (`lib/services/ad_personalization.dart`); Analytics'in reklam kişiselleştirme sinyali de kapalı (`reklam_karar.dart`).
+
 **1.1.9+12 (09.12.2026)**
 - Play yanıltıcı davranış politikası (devlet mühürleri): ilk ekrandaki ve alt bilgideki not 4 dilde "BAMF veya başka bir devlet
   kurumuyla bağlantılı değildir" oldu (eskiden "temsil etmez"). Alt bilgideki "Resmî test merkezini aç" bağlantısının adı

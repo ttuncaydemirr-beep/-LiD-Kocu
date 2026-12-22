@@ -14,6 +14,7 @@ import 'package:shared_preferences_android/shared_preferences_android.dart';
 import 'olcum.dart';
 import 'reklam_ayar.dart';
 import 'reklam_karar.dart';
+import 'ad_personalization.dart';
 
 export 'reklam_karar.dart' show ReklamTuru;
 
@@ -180,6 +181,7 @@ class Reklam {
     try {
       final ci = ConsentInformation.instance;
       // Önceki oturumda rıza alındıysa reklamlar güncellemeyi beklemeden hazırlanır.
+      await AdPersonalization.refresh(); // reklam isteğinden önce
       if (await ci.canRequestAds()) {
         _rizaTamam = true;
         unawaited(_sdkBaslat());
@@ -205,6 +207,7 @@ class Reklam {
         },
       );
       await bitti.future;
+      await AdPersonalization.refresh();
       _rizaTamam = await ci.canRequestAds();
       _gizlilikGerekli =
           await ci.getPrivacyOptionsRequirementStatus() == PrivacyOptionsRequirementStatus.required;
@@ -284,7 +287,7 @@ class Reklam {
     _gecisYukleniyor = true;
     InterstitialAd.load(
       adUnitId: id,
-      request: const AdRequest(),
+      request: AdPersonalization.request(),
       adLoadCallback: InterstitialAdLoadCallback(
         onAdLoaded: (ad) {
           _gecisYukleniyor = false;
@@ -312,7 +315,7 @@ class Reklam {
     _odulluYukleniyor = true;
     RewardedAd.load(
       adUnitId: id,
-      request: const AdRequest(),
+      request: AdPersonalization.request(),
       rewardedAdLoadCallback: RewardedAdLoadCallback(
         onAdLoaded: (ad) {
           _odulluYukleniyor = false;
@@ -420,6 +423,7 @@ class Reklam {
         if (e != null && kDebugMode) debugPrint('Gizlilik formu: ${e.message}');
       });
       final ci = ConsentInformation.instance;
+      await AdPersonalization.refresh();
       _rizaTamam = await ci.canRequestAds();
       _gizlilikGerekli =
           await ci.getPrivacyOptionsRequirementStatus() == PrivacyOptionsRequirementStatus.required;
