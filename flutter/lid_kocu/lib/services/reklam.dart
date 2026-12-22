@@ -14,6 +14,7 @@ import 'package:shared_preferences_android/shared_preferences_android.dart';
 import 'olcum.dart';
 import 'reklam_ayar.dart';
 import 'reklam_karar.dart';
+import 'reklam_siniri.dart';
 import 'ad_personalization.dart';
 
 export 'reklam_karar.dart' show ReklamTuru;
@@ -222,6 +223,7 @@ class Reklam {
 
   Future<void> _sdkBaslat() => _sdk ??= () async {
         try {
+          await reklamSiniriniUygula(); // önce içerik sınırı; uygulanamazsa reklam başlamaz
           await MobileAds.instance.initialize();
         } catch (e) {
           if (kDebugMode) debugPrint('MobileAds.initialize: $e');
