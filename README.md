@@ -73,6 +73,9 @@ saarland-4, brandenburg-1) resmî BAMF test merkezinde kontrol edildi, hepsi do�
 kapalı test sürümünde gerçek telefonda denendi, Premium açıldı. Mağaza kaydı 4 dilde hazır.
 
 ## Sürüm notları
+**1.1.11+14 (22.12.2026, yayınlanmadı)**
+- Reklam içeriği üst sınırı G: reklam SDK'sı başlamadan önce uygulanır, uygulanamazsa reklam açılmaz (`lib/services/reklam_siniri.dart`).
+
 **1.1.10+13 (22.12.2026)**
 - Google izin formunun çıkmadığı ülkelerde (Türkiye dahil) reklam istekleri kişiselleştirilmez
   (`lib/services/ad_personalization.dart`); Analytics'in reklam kişiselleştirme sinyali de kapalı (`reklam_karar.dart`).
