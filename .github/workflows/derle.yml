@@ -20,10 +20,16 @@ on:
     branches: [main]
   pull_request:
   workflow_dispatch:
+    inputs:
+      play_calisma:
+        description: "Kapalı teste yükle: ana dalda başarılı biten Derle çalışmasının numarası (boş = yalnız derle/test)"
+        type: string
+        default: ""
 
 jobs:
   veri:
     name: Veri ve web önizleme
+    if: ${{ !inputs.play_calisma }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
@@ -39,6 +45,7 @@ jobs:
 
   flutter:
     name: Flutter analiz, test ve derleme
+    if: ${{ !inputs.play_calisma }}
     runs-on: ubuntu-latest
     defaults:
       run:
@@ -105,6 +112,7 @@ jobs:
   # google-services.json) APK derlenir ve Android 14 emülatöründe açılır. 15 sn içinde çökerse iş kırmızı olur.
   acilis:
     name: Emülatörde açılış (API 34)
+    if: ${{ !inputs.play_calisma }}
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -249,3 +257,35 @@ jobs:
           name: lid-kocu-play-aab
           path: flutter/lid_kocu/LiD-Kocu-*.aab
           retention-days: 30
+
+  # Play kapalı test yüklemesi: yalnız elle, çalışma numarası verilirse. Yeniden derlemez; ana dalda imzalanmış AAB'yi
+  # olduğu gibi gönderir (imza anahtarına erişmez). Üretime yüklemez.
+  play:
+    name: Play kapalı teste yükle
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.play_calisma }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+      - name: Ana daldaki imzalı AAB'yi al
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CALISMA: ${{ inputs.play_calisma }}
+        run: |
+          case "$CALISMA" in *[!0-9]*) echo "::error::Çalışma numarası yalnız rakam olmalı"; exit 1;; esac
+          D=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$CALISMA" --jq '[.head_branch,.event,.conclusion,.path] | join(" ")')
+          echo "$D"
+          [ "$D" = "main push success .github/workflows/derle.yml" ] || { echo "::error::Çalışma ana dalda başarılı bir Derle değil"; exit 1; }
+          gh run download "$CALISMA" -R "$GITHUB_REPOSITORY" -n lid-kocu-play-aab -D aab
+          ls -l aab
+      - name: Kapalı teste yükle
+        env:
+          PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+        run: |
+          pip install --quiet google-auth google-api-python-client
+          python3 .github/scripts/play_yukle.py aab/LiD-Kocu-*.aab
